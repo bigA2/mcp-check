@@ -196,7 +196,8 @@ def probe_local(row):
         except Exception as e: last = {'state': 'dead', 'why': 'bundle: ' + type(e).__name__}; continue
         if not cmd: last = {'state': why}; continue
         for t in LOCAL_T:
-            res = dict(stdio_probe(cmd, t), cmd=cmd)
+            try: res = dict(stdio_probe(cmd, t), cmd=cmd)
+            except Exception as e: res = {'state': 'dead', 'why': 'cannot start: ' + type(e).__name__, 'cmd': cmd}   # e.g. a Windows-only .exe
             if res['state'] in ('open', 'auth'): return res
             last = res
     return last
@@ -215,8 +216,11 @@ def cmd_probe(k, n):
             if i % 200 == 0: save()
     save()
     print('shard', k, 'remote', len(rem), 'open', sum(v['state'] == 'open' for v in res.values()), flush=True)
+    def safe_local(r):
+        try: return probe_local(r)
+        except Exception as e: return {'state': 'dead', 'why': 'checker error: ' + type(e).__name__}
     with cf.ThreadPoolExecutor(8) as ex:
-        for i, (r, x) in enumerate(zip(loc, ex.map(probe_local, loc))):
+        for i, (r, x) in enumerate(zip(loc, ex.map(safe_local, loc))):
             res[r['name']] = x
             if i % 25 == 0: print('local', i, '/', len(loc), flush=True); save()
     json.dump(res, open('out/res_%d.json' % k, 'w'))
