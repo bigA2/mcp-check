@@ -171,7 +171,7 @@ def probe_local(row):
     for p in row['packages']:
         cmd, why = command(p)
         if not cmd: last = {'state': why}; continue
-        for t in (150, 240):
+        for t in (180,):
             res = dict(stdio_probe(cmd, t), cmd=cmd)
             if res['state'] in ('open', 'auth'): return res
             last = res
@@ -181,13 +181,17 @@ def cmd_probe(k, n):
     rows = [r for i, r in enumerate(json.load(open('out/list.json'))) if i % n == k]
     rem = [r for r in rows if r['kind'] == 'remote']; loc = [r for r in rows if r['kind'] == 'local']
     res = {}
-    with cf.ThreadPoolExecutor(48) as ex:
-        for r, x in zip(rem, ex.map(probe_remote, rem)): res[r['name']] = x
+    save = lambda: json.dump(res, open('out/res_%d.json' % k, 'w'))
+    with cf.ThreadPoolExecutor(64) as ex:
+        for i, (r, x) in enumerate(zip(rem, ex.map(probe_remote, rem))):
+            res[r['name']] = x
+            if i % 200 == 0: save()
+    save()
     print('shard', k, 'remote', len(rem), 'open', sum(v['state'] == 'open' for v in res.values()), flush=True)
-    with cf.ThreadPoolExecutor(6) as ex:
+    with cf.ThreadPoolExecutor(8) as ex:
         for i, (r, x) in enumerate(zip(loc, ex.map(probe_local, loc))):
             res[r['name']] = x
-            if i % 50 == 0: print('local', i, '/', len(loc), flush=True)
+            if i % 25 == 0: print('local', i, '/', len(loc), flush=True); save()
     json.dump(res, open('out/res_%d.json' % k, 'w'))
     from collections import Counter
     print('shard', k, dict(Counter(v['state'] for v in res.values())), flush=True)
