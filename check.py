@@ -6,7 +6,7 @@
                                      tools/list), 3 tries. Local package: start it in this throwaway runner (npx / uvx /
                                      docker), same handshake over stdin/stdout, 2 tries. Records the real tool list.
 No credentials are ever sent; nothing runs on the requester's own computer."""
-import json, os, subprocess, sys, threading, time, urllib.error, urllib.request, concurrent.futures as cf
+import json, os, subprocess, sys, tempfile, threading, time, urllib.error, urllib.request, concurrent.futures as cf
 REG = 'https://registry.modelcontextprotocol.io/v0/servers'
 UA = {'user-agent': 'mcp-check/1.0 (public research; no credentials)'}
 INIT = {'jsonrpc': '2.0', 'id': 1, 'method': 'initialize', 'params': {'protocolVersion': '2025-06-18', 'capabilities': {}, 'clientInfo': {'name': 'mcp-check', 'version': '1.0'}}}
@@ -143,7 +143,8 @@ def command(p):
     return None, 'unsupported:' + str(t)
 
 def stdio_probe(cmd, t):
-    p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, start_new_session=True,
+    box = tempfile.mkdtemp(prefix='box_')   # each package starts in its own empty folder, away from our files
+    p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, start_new_session=True, cwd=box,
                          env=dict(os.environ, npm_config_yes='true', CI='1'))
     got = {}
     def reader():

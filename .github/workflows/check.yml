@@ -35,10 +35,10 @@ jobs:
         if: always()
         run: |
           test -f out/res_${{ matrix.shard }}.json || echo '{}' > out/res_${{ matrix.shard }}.json
-          openssl rand -out k.bin 32
-          openssl enc -aes-256-cbc -pbkdf2 -salt -in out/res_${{ matrix.shard }}.json -out res.enc -pass file:k.bin
-          openssl pkeyutl -encrypt -pubin -inkey pubkey.pem -in k.bin -out k.enc
-          rm -f k.bin out/res_*.json
+          K=$RUNNER_TEMP/k.bin; openssl rand -out $K 32
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in out/res_${{ matrix.shard }}.json -out res.enc -pass file:$K
+          openssl pkeyutl -encrypt -pubin -inkey pubkey.pem -in $K -out k.enc
+          rm -f $K out/res_*.json
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: 'res-${{ matrix.shard }}', retention-days: 3, path: "res.enc\nk.enc" }
