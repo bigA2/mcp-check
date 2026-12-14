@@ -43,10 +43,15 @@ def cmd_list():
             rows.append(dict(base, kind='remote', remotes=[{'type': r['type'], 'url': r['url']} for r in rem])); continue
         pk = [p for p in s.get('packages') or [] if not secret(p.get('environmentVariables'))
               and (p.get('transport') or {}).get('type', 'stdio') == 'stdio']
-        if pk: rows.append(dict(base, kind='local', packages=pk))
+        if pk: rows.append(dict(base, kind='local', packages=pk)); continue
+        # needs a sign-in (required/secret header or env var): kept aside with full details, not probed
+        sr = [{'type': r.get('type'), 'url': r.get('url'), 'headers': [h.get('name') for h in r.get('headers') or []]} for r in s.get('remotes') or [] if r.get('url')]
+        sp = [{'registryType': p.get('registryType'), 'identifier': p.get('identifier'), 'version': p.get('version'),
+               'env': [e.get('name') for e in p.get('environmentVariables') or []]} for p in s.get('packages') or []]
+        if sr or sp: rows.append(dict(base, kind='signin', remotes=sr, packages=sp))
     os.makedirs('out', exist_ok=True)
     json.dump(rows, open('out/list.json', 'w'))
-    print('registry', len(out), 'no-sign-in candidates', len(rows), 'remote', sum(r['kind'] == 'remote' for r in rows), flush=True)
+    print('registry', len(out), 'rows', len(rows), 'remote', sum(r['kind'] == 'remote' for r in rows), 'local', sum(r['kind'] == 'local' for r in rows), 'signin', sum(r['kind'] == 'signin' for r in rows), flush=True)
 
 # ---------- remote ----------
 def rpc(url, body, sid=None, t=15):
@@ -167,19 +172,23 @@ def stdio_probe(cmd, t):
     if 1 not in got: return {'state': 'dead', 'why': 'no answer' if p.poll() is None else 'exited %s' % p.returncode}
     return judge(got[1], got.get(2, {}))
 
+LOCAL_T = (180,)
 def probe_local(row):
     last = {'state': 'dead'}
     for p in row['packages']:
         cmd, why = command(p)
         if not cmd: last = {'state': why}; continue
-        for t in (180,):
+        for t in LOCAL_T:
             res = dict(stdio_probe(cmd, t), cmd=cmd)
             if res['state'] in ('open', 'auth'): return res
             last = res
     return last
 
 def cmd_probe(k, n):
-    rows = [r for i, r in enumerate(json.load(open('out/list.json'))) if i % n == k]
+    allrows = json.load(open('out/list.json'))
+    if os.path.exists('retry.json'):   # retry run: only the servers that did not answer last time, with more time each
+        want = set(json.load(open('retry.json'))); allrows = [r for r in allrows if r['name'] in want]; global LOCAL_T; LOCAL_T = (300,)
+    rows = [r for i, r in enumerate(allrows) if i % n == k]
     rem = [r for r in rows if r['kind'] == 'remote']; loc = [r for r in rows if r['kind'] == 'local']
     res = {}
     save = lambda: json.dump(res, open('out/res_%d.json' % k, 'w'))
