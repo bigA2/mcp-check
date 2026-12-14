@@ -21,6 +21,27 @@ def get(url, t=30):
 
 def secret(xs): return any(x.get('isRequired') or x.get('isSecret') for x in xs or [])
 
+def npm_rows(known):
+    """npm packages that call themselves MCP servers but are not in the official registry. Each one is then started
+    and must answer the MCP handshake WITHOUT any key to count."""
+    seen = {}
+    for q in ('keywords:mcp-server', 'keywords:mcp', 'keywords:modelcontextprotocol', 'keywords:model-context-protocol', 'mcp-server', 'mcp server'):
+        for frm in range(0, 20000, 250):
+            try: d = get('https://registry.npmjs.org/-/v1/search?text=%s&size=250&from=%d' % (urllib.parse.quote(q), frm), 30)
+            except Exception: break
+            objs = d.get('objects') or []
+            for o in objs:
+                p = o.get('package') or {}; n = p.get('name')
+                if n and n not in known and n not in seen: seen[n] = p
+            if len(objs) < 250: break
+            time.sleep(0.5)
+    rows = []
+    for n, p in seen.items():
+        rows.append({'name': 'npm:' + n, 'title': n, 'desc': (p.get('description') or '')[:300], 'version': p.get('version'),
+                     'site': (p.get('links') or {}).get('homepage') or (p.get('links') or {}).get('repository'), 'kind': 'local', 'source': 'npm',
+                     'packages': [{'registryType': 'npm', 'identifier': n, 'version': p.get('version'), 'transport': {'type': 'stdio'}}]})
+    return rows
+
 def cmd_list():
     out, cur = {}, None
     while True:
@@ -49,6 +70,9 @@ def cmd_list():
         sp = [{'registryType': p.get('registryType'), 'identifier': p.get('identifier'), 'version': p.get('version'),
                'env': [e.get('name') for e in p.get('environmentVariables') or []]} for p in s.get('packages') or []]
         if sr or sp: rows.append(dict(base, kind='signin', remotes=sr, packages=sp))
+    if os.environ.get('SOURCE') == 'npm':   # second source: only npm packages the registry does not already list
+        known = {p.get('identifier') for s2 in out.values() for p in s2.get('packages') or [] if p.get('registryType') == 'npm'}
+        rows = npm_rows(known)
     os.makedirs('out', exist_ok=True)
     json.dump(rows, open('out/list.json', 'w'))
     print('registry', len(out), 'rows', len(rows), 'remote', sum(r['kind'] == 'remote' for r in rows), 'local', sum(r['kind'] == 'local' for r in rows), 'signin', sum(r['kind'] == 'signin' for r in rows), flush=True)
@@ -205,7 +229,7 @@ def probe_local(row):
 def cmd_probe(k, n):
     allrows = json.load(open('out/list.json'))
     if os.path.exists('retry.json'):   # retry run: only the servers that did not answer last time, with more time each
-        want = set(json.load(open('retry.json'))); allrows = [r for r in allrows if r['name'] in want]; global LOCAL_T; LOCAL_T = (300,)
+        want = set(json.load(open('retry.json'))); allrows = [r for r in allrows if r['name'] in want or r.get('source') == 'npm']; global LOCAL_T; LOCAL_T = (300,)
     rows = [r for i, r in enumerate(allrows) if i % n == k]
     rem = [r for r in rows if r['kind'] == 'remote']; loc = [r for r in rows if r['kind'] == 'local']
     res = {}

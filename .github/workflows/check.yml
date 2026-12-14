@@ -1,5 +1,8 @@
 name: check
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      source: { description: 'registry or npm', default: 'registry' }
 permissions: {}
 jobs:
   list:
@@ -10,6 +13,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: python check.py list
+        env: { SOURCE: '${{ inputs.source }}' }
       - uses: actions/upload-artifact@v4
         with: { name: list, path: out/list.json, retention-days: 1 }
   probe:
