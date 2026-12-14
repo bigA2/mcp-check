@@ -128,15 +128,29 @@ def probe_remote(row):
     return last
 
 # ---------- local (runs the package in this disposable runner) ----------
+BOX_DIR = tempfile.mkdtemp(prefix='arg_')
 def argv(p):
     a = []
     for x in (p.get('runtimeArguments') or []) + (p.get('packageArguments') or []):
         v = x.get('value') or x.get('default')
         if v is None:
-            if x.get('isRequired'): return None
-            continue
+            if not x.get('isRequired'): continue
+            v = BOX_DIR   # 14 Dec: required argument with no default -> an empty throwaway folder (most ask for a directory)
         a += [x['name'], str(v)] if x.get('type') == 'named' and x.get('name') else [str(v)]
     return a
+
+def mcpb_cmd(url):
+    """MCP bundle: a zip with manifest.json; its server.mcp_config says how to start it (${__dirname} = unpack folder)."""
+    import zipfile, io
+    d = tempfile.mkdtemp(prefix='mcpb_')
+    zipfile.ZipFile(io.BytesIO(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60).read(50_000_000))).extractall(d)
+    m = json.load(open(os.path.join(d, 'manifest.json'), encoding='utf8'))
+    cfg = (m.get('server') or {}).get('mcp_config') or {}
+    sub = lambda x: str(x).replace('${__dirname}', d)
+    cmd = [sub(cfg['command'])] + [sub(x) for x in cfg.get('args') or []]
+    if (m.get('server') or {}).get('type') == 'python' and os.path.exists(os.path.join(d, 'pyproject.toml')):
+        cmd = ['uv', 'run', '--directory', d] + cmd
+    return cmd
 
 def command(p):
     t, i, v = p.get('registryType'), p.get('identifier'), p.get('version')
@@ -145,6 +159,8 @@ def command(p):
     if t == 'npm': return ['npx', '-y', i + ('@' + v if v and v != 'latest' else '')] + extra, None
     if t == 'pypi': return ['uvx', i + ('==' + v if v and v != 'latest' else '')] + extra, None
     if t == 'oci': return ['docker', 'run', '-i', '--rm', '--network', 'bridge', i] + extra, None
+    if t == 'nuget': return ['dnx', i + ('@' + v if v and v != 'latest' else ''), '--yes'] + extra, None
+    if t == 'mcpb': return mcpb_cmd(i), None
     return None, 'unsupported:' + str(t)
 
 def stdio_probe(cmd, t):
@@ -176,7 +192,8 @@ LOCAL_T = (180,)
 def probe_local(row):
     last = {'state': 'dead'}
     for p in row['packages']:
-        cmd, why = command(p)
+        try: cmd, why = command(p)
+        except Exception as e: last = {'state': 'dead', 'why': 'bundle: ' + type(e).__name__}; continue
         if not cmd: last = {'state': why}; continue
         for t in LOCAL_T:
             res = dict(stdio_probe(cmd, t), cmd=cmd)
