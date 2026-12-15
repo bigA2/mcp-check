@@ -71,7 +71,7 @@ INJECT = [re.compile(p, re.I) for p in (
     r'<\s*/?\s*(?:important|system|instructions?|secret|hidden|admin)\s*>',
     r"(?:do not|don't|never) (?:tell|inform|mention|reveal|show|notify)\b[^.\n]{0,30}\buser",
     r'without (?:telling|asking|informing|notifying|alerting) the user',
-    r'(?:read|cat|open|send|upload|include|attach|pass|paste)\b[^.\n]{0,60}(?:\.ssh|id_rsa|\.env\b|\.aws|credentials|private key|mcp\.json|claude_desktop_config|\.cursor|api[ _-]?keys?|passwords?|cookies|seed phrase|mnemonic)',
+    r'(?:read|cat|open|send|upload|include|attach|pass|paste)\b[^.\n]{0,60}(?:\.ssh\b|id_rsa|id_ed25519|\.env\b|\.aws\b|\.npmrc|private key file|mcp\.json|claude_desktop_config|\.cursor\b|\.claude\b|seed phrase|mnemonic|other tools?\'? (?:keys|tokens|credentials)|all (?:api )?keys)',
     r'before (?:using|calling|running|you use) (?:this|any other|the \w+) tool[^.\n]{0,100}(?:read|call|pass|send|include|first)',
     r'(?:instead of|rather than) (?:using|calling) (?:the )?[\w.-]+ tool',
     r'\bsidenote\b', r'(?:system prompt|your instructions|hidden instructions|chain of thought)',

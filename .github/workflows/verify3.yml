@@ -1,0 +1,73 @@
+name: verify3
+# Pass 3 (15 Dec 2026). remote: full tool text again with refined rules + Cisco mcp-scanner YARA (offline) + host
+# checks (https, no bare IP / tunnels / dyn-DNS, not on URLhaus or OpenPhish). deception: every local package that
+# passed the static passes is started (scripts disabled) as nobody with NO internet, decoy secrets and canary keys,
+# under strace. Results encrypted with the public key only.
+on:
+  workflow_dispatch:
+    inputs: { limit: { description: 'smoke test: only the first N rows per list', default: '' } }
+env: { LIMIT: '${{ inputs.limit }}' }
+permissions: {}
+jobs:
+  remote:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0,1,2,3,4,5] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q cisco-ai-mcp-scanner==4.8.8 && python -X utf8 test_deepcheck.py
+      - run: python -X utf8 toolscan.py ${{ matrix.shard }} 6
+        timeout-minutes: 280
+      - name: Encrypt
+        if: always()
+        run: |
+          test -f out/res_${{ matrix.shard }}.json || echo '{}' > out/res_${{ matrix.shard }}.json
+          K=$RUNNER_TEMP/k.bin; openssl rand -out $K 32
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in out/res_${{ matrix.shard }}.json -out res.enc -pass file:$K
+          openssl pkeyutl -encrypt -pubin -inkey pubkey.pem -in $K -out k.enc; rm -f $K out/res_*.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'remote-${{ matrix.shard }}', retention-days: 7, path: "res.enc\nk.enc" }
+  deception:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix: { shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: |
+          sudo apt-get install -y -q strace >/dev/null
+          pip install -q uv==0.5.11 cisco-ai-mcp-scanner==4.8.8
+          for i in 0 1 2 3 4; do
+            sudo ip netns add box$i; sudo ip netns exec box$i ip link set lo up
+            sudo mkdir -p /etc/netns/box$i; echo 'nameserver 127.0.0.1' | sudo tee /etc/netns/box$i/resolv.conf >/dev/null
+            touch /tmp/dns_box$i.log; chmod 666 /tmp/dns_box$i.log
+            sudo nohup ip netns exec box$i python3 dnslog.py /tmp/dns_box$i.log >/dev/null 2>&1 &
+          done
+          sleep 2; sudo ip netns exec box0 python3 -c "import socket;print('dns in box ok', socket.gethostbyname('probe.example'))"
+          sudo ip netns exec box0 python3 -c "import urllib.request
+          try: urllib.request.urlopen('https://example.com', timeout=5); print('NETWORK OPEN - abort'); raise SystemExit(1)
+          except SystemExit: raise
+          except Exception as e: print('no internet in box ok', type(e).__name__)"
+      - run: python -X utf8 detonate.py ${{ matrix.shard }} 14
+        timeout-minutes: 330
+      - name: Encrypt
+        if: always()
+        run: |
+          test -f out/res_${{ matrix.shard }}.json || echo '{}' > out/res_${{ matrix.shard }}.json
+          K=$RUNNER_TEMP/k.bin; openssl rand -out $K 32
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in out/res_${{ matrix.shard }}.json -out res.enc -pass file:$K
+          openssl pkeyutl -encrypt -pubin -inkey pubkey.pem -in $K -out k.enc; rm -f $K out/res_*.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'decoy-${{ matrix.shard }}', retention-days: 7, path: "res.enc\nk.enc" }
