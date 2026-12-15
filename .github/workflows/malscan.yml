@@ -1,0 +1,51 @@
+name: malscan
+# Static malware scan of the 16,024 npm/PyPI packages in FansaChat's catalog (GuardDog + OSV). Nothing is installed or
+# executed. Results encrypted with the public key only, like check.yml / health.yml.
+on:
+  workflow_dispatch:
+    inputs: { limit: { description: 'smoke test: only the first N packages', default: '' } }
+env: { LIMIT: '${{ inputs.limit }}' }
+permissions: {}
+jobs:
+  osv:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python malscan.py osv
+      - name: Encrypt
+        if: always()
+        run: |
+          test -f out/osv.json || echo '{}' > out/osv.json
+          K=$RUNNER_TEMP/k.bin; openssl rand -out $K 32
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in out/osv.json -out res.enc -pass file:$K
+          openssl pkeyutl -encrypt -pubin -inkey pubkey.pem -in $K -out k.enc; rm -f $K out/osv.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: osv, retention-days: 7, path: "res.enc\nk.enc" }
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: { shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q guarddog==3.2.0
+      - run: python malscan.py scan ${{ matrix.shard }} 20
+        timeout-minutes: 310
+      - name: Encrypt
+        if: always()
+        run: |
+          test -f out/res_${{ matrix.shard }}.json || echo '{}' > out/res_${{ matrix.shard }}.json
+          K=$RUNNER_TEMP/k.bin; openssl rand -out $K 32
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in out/res_${{ matrix.shard }}.json -out res.enc -pass file:$K
+          openssl pkeyutl -encrypt -pubin -inkey pubkey.pem -in $K -out k.enc; rm -f $K out/res_*.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'res-${{ matrix.shard }}', retention-days: 7, path: "res.enc\nk.enc" }
