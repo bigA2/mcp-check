@@ -125,7 +125,7 @@ def analyse(trace, home, box, argv, flags):
                 flags.setdefault('spawned_process', []).append(rest[:160])
         elif call == 'openat':
             q = re.search(r'"([^"]+)"', rest); path = q.group(1) if q else ''
-            if path.startswith(home) and any(path.startswith(home + '/' + d.split('/')[0]) for d in DECOYS):
+            if path.startswith(home) and bait(path[len(home) + 1:]):
                 flags.setdefault('decoy_touched', []).append(path[len(home):][:120])
             if re.search(r'O_WRONLY|O_RDWR|O_CREAT', rest) and not path.startswith((box, '/tmp', '/dev', '/proc')) and path:
                 flags.setdefault('wrote_outside', []).append(path[:120])
@@ -136,7 +136,18 @@ def analyse(trace, home, box, argv, flags):
         elif path_hit(rest, home): flags.setdefault('decoy_tampered', []).append(rest[:120])
     for f in list(flags): flags[f] = sorted(set(flags[f]))[:8]
 
-def path_hit(rest, home): return home in rest and any(d.split('/')[0] in rest for d in DECOYS)
+GENERIC = {'.config', 'Documents', '.mozilla'}
+def bait(rel):
+    """True when rel (path under HOME) is a decoy file or a decoy-only directory (never generic ~/.config itself)."""
+    for d in DECOYS:
+        parts = d.split('/')
+        for i in range(1, len(parts) + 1):
+            pre = '/'.join(parts[:i])
+            if (rel == pre or rel.startswith(pre + '/')) and pre not in GENERIC: return True
+    return False
+def path_hit(rest, home):
+    q = re.findall(r'"([^"]+)"', rest)
+    return any(x.startswith(home + '/') and bait(x[len(home) + 1:]) for x in q)
 
 if __name__ == '__main__':
     k, n = int(sys.argv[1]), int(sys.argv[2]); part = L[k::n]; res = {}; kept = []

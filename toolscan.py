@@ -20,7 +20,8 @@ TUNNEL = re.compile(r'(?:^|\.)(?:ngrok(?:-free)?\.(?:io|app|dev)|trycloudflare\.
 
 def feeds():
     bad = set()
-    for u in ('https://urlhaus.abuse.ch/downloads/hostfile/', 'https://openphish.com/feed.txt'):
+    for u in ('https://urlhaus.abuse.ch/downloads/text_online/', 'https://urlhaus.abuse.ch/downloads/text/', 'https://openphish.com/feed.txt',
+              'https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt'):
         try:
             for line in urllib.request.urlopen(urllib.request.Request(u, headers={'user-agent': 'catalog-safety-scan/1'}), timeout=60).read().decode('utf8', 'ignore').splitlines():
                 line = line.strip()
