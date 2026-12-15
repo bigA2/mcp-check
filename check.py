@@ -189,6 +189,11 @@ def command(p):
 
 def stdio_probe(cmd, t):
     box = tempfile.mkdtemp(prefix='box_')   # each package starts in its own empty folder, away from our files
+    iso = ISOLATE and cmd[0] != 'docker'   # retry runs: the package runs as user 'nobody', so a package that kills every process can only kill its own
+    if iso:
+        os.chmod(box, 0o777)
+        cmd = ['sudo', '-n', '-u', 'nobody', 'env', 'HOME=' + box, 'PATH=' + os.environ.get('PATH', ''), 'npm_config_cache=' + box + '/.npm',
+               'UV_CACHE_DIR=' + box + '/.uv', 'DOTNET_CLI_HOME=' + box, 'npm_config_yes=true', 'CI=1'] + cmd
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, start_new_session=True, cwd=box,
                          env=dict(os.environ, npm_config_yes='true', CI='1'))
     got = {}
@@ -209,10 +214,12 @@ def stdio_probe(cmd, t):
     finally:
         try: os.killpg(p.pid, 9)
         except Exception: pass
+        if iso: subprocess.run(['sudo', '-n', 'kill', '-9', '--', '-%d' % p.pid], capture_output=True)
     if 1 not in got: return {'state': 'dead', 'why': 'no answer' if p.poll() is None else 'exited %s' % p.returncode}
     return judge(got[1], got.get(2, {}))
 
 LOCAL_T = (180,)
+ISOLATE = False
 def probe_local(row):
     last = {'state': 'dead'}
     for p in row['packages']:
@@ -229,7 +236,7 @@ def probe_local(row):
 def cmd_probe(k, n):
     allrows = json.load(open('out/list.json'))
     if os.path.exists('retry.json'):   # retry run: only the servers that did not answer last time, with more time each
-        want = set(json.load(open('retry.json'))); allrows = [r for r in allrows if r['name'] in want or r.get('source') == 'npm']; global LOCAL_T; LOCAL_T = (300,)
+        want = set(json.load(open('retry.json'))); allrows = [r for r in allrows if r['name'] in want]; global LOCAL_T, ISOLATE; LOCAL_T = (300,); ISOLATE = True
     rows = [r for i, r in enumerate(allrows) if i % n == k]
     rem = [r for r in rows if r['kind'] == 'remote']; loc = [r for r in rows if r['kind'] == 'local']
     res = {}
