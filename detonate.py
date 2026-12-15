@@ -72,7 +72,7 @@ def run(r, w, k):
         trace = box + '/trace'
         cmd = ['sudo', '-n', 'ip', 'netns', 'exec', 'box%d' % w, 'sudo', '-n', '-u', 'nobody', 'env', '-i'] + env + \
               ['strace', '-f', '-qq', '-s', '256', '-e', 'trace=execve,openat,connect,unlink,unlinkat,rename,renameat2', '-o', trace] + argv
-        p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE, start_new_session=True, cwd=box)
+        p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE, start_new_session=True, cwd=box, text=True, bufsize=1, errors='replace')
         got, err = {}, []
         def rd():
             for line in p.stdout:

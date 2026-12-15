@@ -27,6 +27,7 @@ def feeds():
                 if not line or line.startswith('#'): continue
                 h = urllib.parse.urlparse(line).hostname if '://' in line else line.split()[-1]
                 if h: bad.add(h.lower())
+            print('feed', u, 'total hosts so far', len(bad))
         except Exception as e: print('feed failed', u, e)
     print('threat-feed hosts', len(bad)); return bad
 BAD = feeds()
