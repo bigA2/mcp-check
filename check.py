@@ -43,6 +43,9 @@ def npm_rows(known):
     return rows
 
 def cmd_list():
+    if os.environ.get('SOURCE') == 'health':   # phase 2 canary: re-check the servers already in our catalog (health_list.json)
+        os.makedirs('out', exist_ok=True); rows = json.load(open('health_list.json'))
+        json.dump(rows, open('out/list.json', 'w')); print('health rows', len(rows), flush=True); return
     out, cur = {}, None
     while True:
         d = get(REG + '?limit=100' + ('&cursor=' + urllib.parse.quote(cur) if cur else ''))
@@ -233,20 +236,32 @@ def probe_local(row):
             last = res
     return last
 
+def health_of(row, x):
+    """Canary verdict vs the catalog copy: up | tools_changed | auth | down. Tools are kept only when they changed."""
+    import hashlib
+    st = x.get('state')
+    if st == 'open':
+        sig = hashlib.sha1('|'.join(sorted(t.get('name') or '' for t in x.get('tools') or [])).encode()).hexdigest()[:12]
+        if sig == row['sig']: return {'health': 'up'}
+        return {'health': 'tools_changed', 'sig': sig, 'tools': x.get('tools')}
+    return {'health': 'auth' if st == 'auth' else 'down', 'why': x.get('why') or x.get('code')}
+
 def cmd_probe(k, n):
     allrows = json.load(open('out/list.json'))
-    if os.path.exists('retry.json'):   # retry run: only the servers that did not answer last time, with more time each
+    if os.path.exists('retry.json') and not (allrows and 'sig' in allrows[0]):   # retry run: only the servers that did not answer last time, with more time each
         want = set(json.load(open('retry.json'))); allrows = [r for r in allrows if r['name'] in want]; global LOCAL_T, ISOLATE; LOCAL_T = (300,); ISOLATE = True
+    health = bool(allrows) and 'sig' in allrows[0]
     rows = [r for i, r in enumerate(allrows) if i % n == k]
     rem = [r for r in rows if r['kind'] == 'remote']; loc = [r for r in rows if r['kind'] == 'local']
     res = {}
     save = lambda: json.dump(res, open('out/res_%d.json' % k, 'w'))
     with cf.ThreadPoolExecutor(64) as ex:
         for i, (r, x) in enumerate(zip(rem, ex.map(probe_remote, rem))):
+            if health: x = health_of(r, x)
             res[r['name']] = x
             if i % 200 == 0: save()
     save()
-    print('shard', k, 'remote', len(rem), 'open', sum(v['state'] == 'open' for v in res.values()), flush=True)
+    print('shard', k, 'remote', len(rem), 'open', sum(v.get('state', v.get('health')) in ('open', 'up') for v in res.values()), flush=True)
     def safe_local(r):
         try: return probe_local(r)
         except Exception as e: return {'state': 'dead', 'why': 'checker error: ' + type(e).__name__}
@@ -256,7 +271,7 @@ def cmd_probe(k, n):
             if i % 25 == 0: print('local', i, '/', len(loc), flush=True); save()
     json.dump(res, open('out/res_%d.json' % k, 'w'))
     from collections import Counter
-    print('shard', k, dict(Counter(v['state'] for v in res.values())), flush=True)
+    print('shard', k, dict(Counter(v.get('state', v.get('health')) for v in res.values())), flush=True)
 
 if __name__ == '__main__':
     import urllib.parse
