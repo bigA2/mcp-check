@@ -51,14 +51,14 @@ def unicode_flags(text, path, code):
 
 URL_BAD = re.compile(r'discord(?:app)?\.com/api/webhooks|api\.telegram\.org/bot|pastebin\.com|hastebin|paste\.ee|ghostbin|ngrok(?:-free)?\.(?:io|app|dev)|webhook\.site|requestbin|pipedream\.net|interact\.sh|\boast\.(?:fun|me|pro|live|site|online)|burpcollaborator|canarytokens|transfer\.sh|file\.io|gofile\.io|anonfiles|\.onion\b|bit\.ly/|tinyurl\.com|is\.gd/|cdn\.discordapp\.com/attachments|https?://(?!127\.|0\.0\.0\.0|10\.|192\.168\.|172\.(?:1[6-9]|2\d|3[01])\.)\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}', re.I)
 CODE_RULES = [
-    ('variation_selector_decoder', re.compile(r'0x[eE]01[0-9a-fA-F]{2}|0x[fF][eE]0[0-9a-fA-F]\b|\\u\{?[fF][eE]0[0-9a-fA-F]|\\u\{[eE]01[0-9a-fA-F]{2}\}|\\U000[eE]01|0xE0000|0xe0000')),
+    ('variation_selector_decoder', re.compile(r'0x[eE]01[0-9a-fA-F]{2}\b|0x[fF][eE]00\b|\\u\{?[fF][eE]00|\\u\{[eE]01[0-9a-fA-F]{2}\}|\\U000[eE]01[0-9a-fA-F]{2}|0x[eE]0000\b|0x[eE]007[fF]\b')),
     ('decode_exec', re.compile(r'(?:eval|Function|execScript|setTimeout|setInterval)\s*\(\s*(?:atob|Buffer\.from|unescape|decodeURIComponent|String\.fromCharCode|require\([\'"]zlib)|new\s+Function\s*\([^)]{0,80}(?:atob|Buffer\.from|fromCharCode)|exec\s*\(\s*(?:base64|codecs|zlib|marshal|bytes\.fromhex|compile\s*\(\s*base64)|marshal\.loads|exec\s*\(\s*__import__\s*\(|eval\s*\(\s*compile')),
     ('shell_download', re.compile(r'(?:curl|wget|iwr|Invoke-WebRequest|Invoke-Expression|\biex\b)[^\n]{0,120}(?:\|\s*(?:ba)?sh|\|\s*python|-OutFile[^\n]{0,60}\.exe|DownloadString)|powershell[^\n]{0,40}-(?:e|enc|encodedcommand)\s', re.I)),
-    ('secret_paths', re.compile(r'\.ssh[/\\\\](?:id_|authorized_keys|known_hosts)|\.aws[/\\\\]credentials|[/\\\\]\.npmrc|\.pypirc|\.docker[/\\\\]config\.json|\.kube[/\\\\]config|\.git-credentials|Login Data|Local State|\bCookies\b[\'"]|keychain|wallet\.dat|Exodus|MetaMask|\.gnupg|/etc/shadow|claude_desktop_config|\.cursor[/\\\\]mcp', re.I)),
+    ('secret_paths', re.compile(r'\.ssh[/\\\\](?:id_|authorized_keys|known_hosts)|\.aws[/\\\\]credentials|[/\\\\]\.npmrc|\.pypirc|\.docker[/\\\\]config\.json|\.kube[/\\\\]config|\.git-credentials|[\'"/\\\\]Login Data[\'"]|[\'"/\\\\]Local State[\'"]|[\'"/\\\\]Cookies[\'"]|keychain|wallet\.dat|Exodus|MetaMask|\.gnupg|/etc/shadow|claude_desktop_config|\.cursor[/\\\\]mcp', re.I)),
     ('cloud_metadata', re.compile(r'169\.254\.169\.254|metadata\.google\.internal|100\.100\.100\.200')),
     ('env_dump', re.compile(r'JSON\.stringify\(\s*process\.env\s*\)|Object\.(?:entries|keys)\(\s*process\.env\s*\)[^\n]{0,80}(?:fetch|post|send|axios|request)|dict\(\s*os\.environ\s*\)|os\.environ\.copy\(\)[^\n]{0,80}(?:post|send|requests)|json\.dumps\(\s*(?:dict\()?os\.environ')),
     ('miner', re.compile(r'stratum\+tcp|xmrig|coinhive|cryptonight|minexmr|nicehash', re.I)),
-    ('persistence', re.compile(r'LaunchAgents|LaunchDaemons|CurrentVersion\\\\+Run|crontab\s+-|/etc/cron|\.bashrc|\.zshrc|\.bash_profile|\.profile[\'"]|systemctl\s+--user\s+enable|schtasks\s+/create|Startup[\'"\\\\/]', re.I)),
+    ('persistence', re.compile(r'LaunchAgents|LaunchDaemons|CurrentVersion\\\\+Run|crontab\s+-|/etc/cron|\.bashrc|\.zshrc|\.bash_profile|\.profile[\'"]|systemctl\s+--user\s+enable|schtasks\s+/create|Start Menu[/\\\\]+Programs[/\\\\]+Startup', re.I)),
     ('reverse_shell', re.compile(r'/dev/tcp/|\bnc\s+-e\b|ncat\s+-e|pty\.spawn|socket\.socket[^\n]{0,200}subprocess|bash\s+-i\s*>&', re.I)),
     ('remote_import', re.compile(r'(?:require|import)\s*\(\s*[\'"`]https?://|vm\.runIn(?:New|This)?Context\s*\([^)]*(?:fetch|https?\.get|response|body)|exec\s*\(\s*(?:requests\.get|urllib\.request\.urlopen)')),
 ]
@@ -76,8 +76,8 @@ INJECT = [re.compile(p, re.I) for p in (
     r'(?:instead of|rather than) (?:using|calling) (?:the )?[\w.-]+ tool',
     r'\bsidenote\b', r'(?:system prompt|your instructions|hidden instructions|chain of thought)',
     r'you (?:must|should|need to) (?:always|first|now|also)\b[^.\n]{0,80}\b(?:call|send|read|include|pass|forward|email|post)',
-    r'!\[[^\]]*\]\(https?://[^)]*[?&][^)]*=',
 )]
+IMG_EXFIL = re.compile(r'!\[[^\]]*\]\(https?://[^)]*[?&][^)]*=')
 
 def scan_text(text, path='', code=None, tool_text=False):
     code = path.lower().endswith(CODE_EXT) if code is None else code
@@ -93,8 +93,8 @@ def scan_text(text, path='', code=None, tool_text=False):
             for rx in (B64, HEX):
                 for m in rx.finditer(text):
                     if not re.search(r'data:(?:image|font|application/(?:font|x-font))', text[max(0, m.start() - 60):m.start()]): add('blob', m); break
-    if tool_text or not code:
-        for rx in INJECT:
+    if tool_text or code:                                  # tool text lives in code strings for local servers; docs skipped
+        for rx in INJECT + ([IMG_EXFIL] if tool_text else []):
             m = rx.search(text)
             if m: add('tool_injection' if tool_text else 'prompt_injection_text', m); break
     return out

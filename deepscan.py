@@ -14,7 +14,11 @@ NOW = time.time()
 MAGIC = (b'\x7fELF', b'MZ', b'\xcf\xfa\xed\xfe', b'\xce\xfa\xed\xfe', b'\xca\xfe\xba\xbe', b'\x00asm', b'PK\x03\x04')
 BIN_EXT = ('.node', '.wasm', '.exe', '.dll', '.so', '.dylib', '.pyd', '.jar', '.class', '.pyc', '.bin', '.dat')
 TEXT_EXT = ('.js', '.mjs', '.cjs', '.ts', '.mts', '.cts', '.jsx', '.tsx', '.json', '.md', '.txt', '.py', '.pth', '.sh', '.ps1',
-            '.bat', '.cmd', '.yml', '.yaml', '.toml', '.cfg', '.ini', '.html', '.css', '.map', '.d.ts', '')
+            '.bat', '.cmd', '.yml', '.yaml', '.toml', '.cfg', '.ini', '.html', '.css', '.map', '.d.ts')
+MEDIA = {'.png': (b'\x89PNG',), '.jpg': (b'\xff\xd8\xff',), '.jpeg': (b'\xff\xd8\xff',), '.gif': (b'GIF8',), '.webp': (b'RIFF',),
+         '.ico': (b'\x00\x00\x01\x00',), '.woff': (b'wOFF',), '.woff2': (b'wOF2',), '.ttf': (b'\x00\x01\x00\x00', b'true'),
+         '.otf': (b'OTTO',), '.eot': (b'',), '.mp3': (b'ID3', b'\xff\xfb', b'\xff\xf3'), '.wav': (b'RIFF',)}
+PACKED = ('.gz', '.tgz', '.zip', '.7z', '.xz', '.br', '.bz2', '.zst', '.rar', '.lz4')
 
 def get(url, raw=False, t=60):
     for a in range(3):
@@ -35,6 +39,12 @@ def scan_files(files, flags, notes):
     """files: iterable of (path, bytes)."""
     for path, data in files:
         low = path.lower()
+        if low.endswith(PACKED): flags.setdefault('packed_archive', []).append(path); continue     # contents can't be checked
+        media = next((sig for ext, sig in MEDIA.items() if low.endswith(ext)), None)
+        if media is not None:
+            if not any(data.startswith(s) for s in media) and not (low.endswith('.webp') and data[8:12] == b'WEBP'):
+                flags.setdefault('disguised_file', []).append(path)                           # says image/font, is not
+            continue
         if low.endswith(BIN_EXT) or data[:4].startswith(MAGIC[:6]) or any(data.startswith(m) for m in MAGIC[:6]):
             flags.setdefault('binary', []).append(path); continue
         if not low.endswith(TEXT_EXT) and b'\x00' in data[:4000]: flags.setdefault('binary', []).append(path); continue
