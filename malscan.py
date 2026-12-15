@@ -36,10 +36,11 @@ def one(r):
         for rule, f in (j.get('results') or {}).items():
             if not f: continue
             n = len(f) if isinstance(f, list) else 1; rules[rule] = n
+            if not rule.startswith('threat-'): continue          # capability-* = what it can do, kept as counts only
             if isinstance(f, list):
                 for x in f[:3]: ev.append({'rule': rule, 'loc': str(x.get('location', ''))[-120:], 'code': str(x.get('code', ''))[:300]})
             else: ev.append({'rule': rule, 'msg': str(f)[:300]})
-        return r['name'], {'rules': rules, 'ev': ev[:12], 'err': str(j.get('errors') or '')[:300] or None}
+        return r['name'], {'rules': rules, 'ev': ev[:15], 'err': str(j.get('errors') or '')[:300] or None}
     except subprocess.TimeoutExpired: return r['name'], {'err': 'timeout'}
     except Exception as e: return r['name'], {'err': str(e)[:300]}
 
