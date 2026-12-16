@@ -1,0 +1,3998 @@
+[
+{
+"app": "compute.googleapis.com",
+"url": "https://compute.googleapis.com/mcp"
+},
+{
+"app": "stitch.googleapis.com",
+"url": "https://stitch.googleapis.com/mcp"
+},
+{
+"app": "monitoring.googleapis.com",
+"url": "https://monitoring.googleapis.com/mcp"
+},
+{
+"app": "cmr.earthdata.nasa.gov",
+"url": "https://cmr.earthdata.nasa.gov/mcp/v1"
+},
+{
+"app": "hugedomains.com",
+"url": "https://api.hugedomains.com/public/v1/mcp"
+},
+{
+"app": "unpkg.com",
+"url": "https://mcp.unpkg.com/mcp"
+},
+{
+"app": "siemens.com",
+"url": "https://mcp.siemens.com/mcp"
+},
+{
+"app": "clerk.com",
+"url": "https://mcp.clerk.com/mcp"
+},
+{
+"app": "platform.claude.com",
+"url": "https://platform.claude.com/docs/mcp"
+},
+{
+"app": "oxylabs.io",
+"url": "https://mcp.oxylabs.io/mcp"
+},
+{
+"app": "dc.library.northwestern.edu",
+"url": "https://api.dc.library.northwestern.edu/api/v2/mcp"
+},
+{
+"app": "domaindetails.com",
+"url": "https://mcp.domaindetails.com/mcp"
+},
+{
+"app": "canelib.erc.monash.edu",
+"url": "https://canelib.erc.monash.edu/mcp"
+},
+{
+"app": "agent-os-mcp.alpha.studocu.com",
+"url": "https://agent-os-mcp.alpha.studocu.com/mcp"
+},
+{
+"app": "producthunt.com",
+"url": "https://mcp.producthunt.com/mcp"
+},
+{
+"app": "mcp-dev.bitrix24.com",
+"url": "https://mcp-dev.bitrix24.com/mcp"
+},
+{
+"app": "catalog.skool.com",
+"url": "https://catalog.skool.com/mcp"
+},
+{
+"app": "haveibeenpwned.com",
+"url": "https://haveibeenpwned.com/mcp"
+},
+{
+"app": "learnosity.com",
+"url": "https://mcp.learnosity.com/build/build-aide"
+},
+{
+"app": "dm.de",
+"url": "https://mcp.dm.de/mcp"
+},
+{
+"app": "travel.paytm.com",
+"url": "https://travel.paytm.com/mcp/mcp"
+},
+{
+"app": "pciconcursos.com.br",
+"url": "https://mcp.pciconcursos.com.br/mcp"
+},
+{
+"app": "jobs.workable.com",
+"url": "https://jobs.workable.com/mcp"
+},
+{
+"app": "ebi.ac.uk",
+"url": "https://www.ebi.ac.uk/ebisearch/mcp"
+},
+{
+"app": "ankr.com",
+"url": "https://mcp.ankr.com/rpc"
+},
+{
+"app": "bitcoin.com",
+"url": "https://www.bitcoin.com/api/explorer/mcp/"
+},
+{
+"app": "wego.com",
+"url": "https://mcp.wego.com/public-app/v1/mcp"
+},
+{
+"app": "divctor.cc.cd",
+"url": "https://divctor.cc.cd/mcp"
+},
+{
+"app": "metexplore.toulouse.inrae.fr",
+"url": "https://metexplore.toulouse.inrae.fr/metexplore-mcp/mcp"
+},
+{
+"app": "creativemarket.com",
+"url": "https://mcp.creativemarket.com/mcp"
+},
+{
+"app": "ipapi.is",
+"url": "https://mcp.ipapi.is/mcp"
+},
+{
+"app": "setup-agent.ezoic.com",
+"url": "https://setup-agent.ezoic.com/mcp"
+},
+{
+"app": "bestprice.gr",
+"url": "https://mcp.bestprice.gr/mcp"
+},
+{
+"app": "pleso-mcp--product-team-products.europe-west4.hosted.app",
+"url": "https://pleso-mcp--product-team-products.europe-west4.hosted.app/mcp"
+},
+{
+"app": "open-agent.liepin.com",
+"url": "https://open-agent.liepin.com/mcp/user"
+},
+{
+"app": "moltnode.ag",
+"url": "https://moltnode.ag/mcp"
+},
+{
+"app": "tipranks.com",
+"url": "https://mcp.tipranks.com/mcp/"
+},
+{
+"app": "builtwith.com",
+"url": "https://api.builtwith.com/mcp"
+},
+{
+"app": "proz.com",
+"url": "https://www.proz.com/mcp"
+},
+{
+"app": "pvl.app.n8n.cloud",
+"url": "https://pvl.app.n8n.cloud/mcp/blankas-mcp"
+},
+{
+"app": "1stdibs.com",
+"url": "https://www.1stdibs.com/soa/mcp/"
+},
+{
+"app": "openapi.gmgn.ai",
+"url": "https://openapi.gmgn.ai/mcp/public"
+},
+{
+"app": "opensubtitles.com",
+"url": "https://mcp.opensubtitles.com/mcp"
+},
+{
+"app": "build.avax.network",
+"url": "https://build.avax.network/api/mcp"
+},
+{
+"app": "fark.com",
+"url": "https://www.fark.com/mcp"
+},
+{
+"app": "einvoice.ae.org",
+"url": "https://einvoice.ae.org/mcp"
+},
+{
+"app": "trend.az",
+"url": "https://api.trend.az/mcp"
+},
+{
+"app": "reqres.in",
+"url": "https://reqres.in/mcp"
+},
+{
+"app": "api-v2.hearthis.at",
+"url": "https://api-v2.hearthis.at/mcp/"
+},
+{
+"app": "signaturemcp.selise.biz",
+"url": "https://signaturemcp.selise.biz/mcp"
+},
+{
+"app": "talkjs.com",
+"url": "https://mcp.talkjs.com/mcp"
+},
+{
+"app": "dicebear.com",
+"url": "https://api.dicebear.com/mcp"
+},
+{
+"app": "draw.io",
+"url": "https://mcp.draw.io/mcp"
+},
+{
+"app": "riddle.com",
+"url": "https://www.riddle.com/creator/api/v3/mcp"
+},
+{
+"app": "voiceflow.com",
+"url": "https://www.voiceflow.com/docs/mcp"
+},
+{
+"app": "icecat.biz",
+"url": "https://mcp.icecat.biz"
+},
+{
+"app": "peek.com",
+"url": "https://mcp.peek.com"
+},
+{
+"app": "somon.tj",
+"url": "https://mcp.somon.tj/mcp"
+},
+{
+"app": "gamedev.net",
+"url": "https://gamedev.net/mcp/"
+},
+{
+"app": "levels.fyi",
+"url": "https://mcp.levels.fyi/"
+},
+{
+"app": "string-db.org",
+"url": "https://mcp.string-db.org/"
+},
+{
+"app": "web3auth.io",
+"url": "https://mcp.web3auth.io"
+},
+{
+"app": "libertycity.net",
+"url": "https://libertycity.net/agent/mcp"
+},
+{
+"app": "agent.cryptopolitan.com",
+"url": "https://agent.cryptopolitan.com/mcp"
+},
+{
+"app": "elfhosted.com",
+"url": "https://mcp.elfhosted.com/mcp"
+},
+{
+"app": "funding.tech.eu",
+"url": "https://funding.tech.eu/api/mcp"
+},
+{
+"app": "whatjobs.com",
+"url": "https://mcp.whatjobs.com/mcp"
+},
+{
+"app": "rota-nacional.ia.br",
+"url": "https://rota-nacional.ia.br/mcp"
+},
+{
+"app": "politicai.ia.br",
+"url": "https://politicai.ia.br/mcp/"
+},
+{
+"app": "swen.ia.br",
+"url": "https://swen.ia.br/api/mcp"
+},
+{
+"app": "frankfurter.dev",
+"url": "https://mcp.frankfurter.dev/"
+},
+{
+"app": "langfuse.com",
+"url": "https://langfuse.com/api/mcp"
+},
+{
+"app": "magichour.ai",
+"url": "https://mcp.magichour.ai/"
+},
+{
+"app": "kari.com",
+"url": "https://mcp.kari.com/mcp"
+},
+{
+"app": "worldweatheronline.com",
+"url": "https://mcp.worldweatheronline.com/mcp"
+},
+{
+"app": "sochain.com",
+"url": "https://sochain.com/mcp"
+},
+{
+"app": "bazaraki.com",
+"url": "https://mcp.bazaraki.com/mcp"
+},
+{
+"app": "taxact.com",
+"url": "https://mcp.taxact.com/mcp"
+},
+{
+"app": "openarchieven.nl",
+"url": "https://mcp.openarchieven.nl/"
+},
+{
+"app": "direct.wahooart.com",
+"url": "https://direct.wahooart.com/mcp/"
+},
+{
+"app": "helloaxel.com",
+"url": "https://helloaxel.com/mcp"
+},
+{
+"app": "geonode.com",
+"url": "https://mcp.geonode.com/mcp"
+},
+{
+"app": "fiveable.me",
+"url": "https://fiveable.me/api/mcp"
+},
+{
+"app": "clauseai.exe.xyz",
+"url": "https://clauseai.exe.xyz/mcp"
+},
+{
+"app": "biletyna.pl",
+"url": "https://biletyna.pl/mcp"
+},
+{
+"app": "alphagrowth.io",
+"url": "https://alphagrowth.io/mcp"
+},
+{
+"app": "robtex.com",
+"url": "https://mcp.robtex.com/mcp"
+},
+{
+"app": "windowsforum.com",
+"url": "https://mcp.windowsforum.com/"
+},
+{
+"app": "tasteray.com",
+"url": "https://api.tasteray.com/mcp"
+},
+{
+"app": "guidetoiceland.is",
+"url": "https://mcp.guidetoiceland.is/mcp"
+},
+{
+"app": "next.moonbeam.network",
+"url": "https://next.moonbeam.network/api/acp/x402/seller/log-proof/mcp"
+},
+{
+"app": "finn.com",
+"url": "https://www.finn.com/api/mcp"
+},
+{
+"app": "hebcal.com",
+"url": "https://www.hebcal.com/mcp"
+},
+{
+"app": "waxpeer.com",
+"url": "https://mcp.waxpeer.com/mcp"
+},
+{
+"app": "nsnlookup.com",
+"url": "https://api.nsnlookup.com/mcp"
+},
+{
+"app": "stockbloc.ai.studio",
+"url": "https://stockbloc.ai.studio/api/mcp/rpc"
+},
+{
+"app": "theglobalfund.org",
+"url": "https://mcp.theglobalfund.org/mcp"
+},
+{
+"app": "logishotels.com",
+"url": "https://mcp.logishotels.com/mcp"
+},
+{
+"app": "caredge.com",
+"url": "https://mcp.caredge.com/mcp"
+},
+{
+"app": "whoppah.com",
+"url": "https://mcp.whoppah.com/mcp"
+},
+{
+"app": "apistead.qd.je",
+"url": "https://apistead.qd.je/mcp"
+},
+{
+"app": "mcp-api-01.makeupar.com",
+"url": "https://mcp-api-01.makeupar.com/mcp/fashion"
+},
+{
+"app": "authorized.by",
+"url": "https://app.authorized.by/api/public/mcp"
+},
+{
+"app": "godbolt.org",
+"url": "https://godbolt.org/mcp"
+},
+{
+"app": "gaugedb.com",
+"url": "https://gaugedb.com/integrations/public-games/mcp"
+},
+{
+"app": "listafirme.ro",
+"url": "https://mcp.listafirme.ro/"
+},
+{
+"app": "http--forest-gas-station-mainnet--lcjl27p8lmjs.code.run",
+"url": "https://http--forest-gas-station-mainnet--lcjl27p8lmjs.code.run/mcp"
+},
+{
+"app": "public-api.streamlinehq.com",
+"url": "https://public-api.streamlinehq.com/mcp"
+},
+{
+"app": "resemble.ai",
+"url": "https://mcp.resemble.ai/mcp"
+},
+{
+"app": "onlinealarmkur.com",
+"url": "https://mcp.onlinealarmkur.com/"
+},
+{
+"app": "evendo.com",
+"url": "https://mcp.evendo.com/mcp"
+},
+{
+"app": "manofmany.com",
+"url": "https://mcp.manofmany.com/mcp"
+},
+{
+"app": "hitprace.cz",
+"url": "https://www.hitprace.cz/api/v1/mcp"
+},
+{
+"app": "123elec.com",
+"url": "https://mcp.123elec.com/mcp"
+},
+{
+"app": "nomads.com",
+"url": "https://nomads.com/mcp"
+},
+{
+"app": "lmk.today",
+"url": "https://lmk.today/api/ucp/mcp"
+},
+{
+"app": "openheritage.online",
+"url": "https://openheritage.online/mcp"
+},
+{
+"app": "x402.celo.org",
+"url": "https://api.x402.celo.org/mcp"
+},
+{
+"app": "elartcom.eu",
+"url": "https://mcp.elartcom.eu/mcp"
+},
+{
+"app": "quantisnow.com",
+"url": "https://www.quantisnow.com/api/v1/mcp"
+},
+{
+"app": "andro.io",
+"url": "https://mcp.andro.io/mcp"
+},
+{
+"app": "livre-rare-book.com",
+"url": "https://mcp.livre-rare-book.com/"
+},
+{
+"app": "gdacs.org",
+"url": "https://api.gdacs.org/mcp"
+},
+{
+"app": "rentoplan.com",
+"url": "https://mcp.rentoplan.com/mcp"
+},
+{
+"app": "halaltrip.com",
+"url": "https://www.halaltrip.com/api/mcp"
+},
+{
+"app": "b2bhint.com",
+"url": "https://b2bhint.com/api/mcp"
+},
+{
+"app": "remoterocketship.com",
+"url": "https://www.remoterocketship.com/api/openclaw/mcp/"
+},
+{
+"app": "dextrading.com",
+"url": "https://dextrading.com/api/mcp"
+},
+{
+"app": "barcodereport.com",
+"url": "https://barcodereport.com/api/mcp"
+},
+{
+"app": "startup.jobs",
+"url": "https://api.startup.jobs/mcp"
+},
+{
+"app": "varnatraffic.com",
+"url": "https://www.varnatraffic.com/mcp"
+},
+{
+"app": "lakpura.com",
+"url": "https://mcp.lakpura.com"
+},
+{
+"app": "vdb.ai.kr",
+"url": "https://vdb.ai.kr/mcp"
+},
+{
+"app": "elements.mcp.eox.at",
+"url": "https://elements.mcp.eox.at"
+},
+{
+"app": "novalabs.bot.cd",
+"url": "https://novalabs.bot.cd/mcp"
+},
+{
+"app": "dogechain.com",
+"url": "https://dogechain.com/mcp"
+},
+{
+"app": "bookpal.com",
+"url": "https://mcp.bookpal.com/mcp"
+},
+{
+"app": "peerspot.com",
+"url": "https://www.peerspot.com/mcp"
+},
+{
+"app": "callstay.com",
+"url": "https://callstay.com/api/mcp"
+},
+{
+"app": "direct.artsdot.com",
+"url": "https://direct.artsdot.com/mcp/"
+},
+{
+"app": "publicwww.com",
+"url": "https://api.publicwww.com/mcp"
+},
+{
+"app": "fchq.io",
+"url": "https://mcp.fchq.io/mcp"
+},
+{
+"app": "morpho.org",
+"url": "https://mcp.morpho.org/"
+},
+{
+"app": "syfert.com",
+"url": "https://mcp.syfert.com/mcp"
+},
+{
+"app": "manifold.markets",
+"url": "https://api.manifold.markets/v0/mcp"
+},
+{
+"app": "ticketfairy.com",
+"url": "https://www.ticketfairy.com/agentic/mcp"
+},
+{
+"app": "airportia.com",
+"url": "https://www.airportia.com/mcp"
+},
+{
+"app": "netstate.co",
+"url": "https://netstate.co/mcp"
+},
+{
+"app": "noroxi.com",
+"url": "https://noroxi.com/api/mcp"
+},
+{
+"app": "openai-ads-mcp.trakkr.ai",
+"url": "https://openai-ads-mcp.trakkr.ai/mcp"
+},
+{
+"app": "steamanalyst.com",
+"url": "https://api.steamanalyst.com/mcp"
+},
+{
+"app": "ninjatransfers.com",
+"url": "https://mcp.ninjatransfers.com/mcp"
+},
+{
+"app": "unegui.mn",
+"url": "https://mcp.unegui.mn/mcp"
+},
+{
+"app": "bulliontradingllc.com",
+"url": "https://mcp.bulliontradingllc.com/mcp"
+},
+{
+"app": "linklyhq.com",
+"url": "https://mcp.linklyhq.com"
+},
+{
+"app": "jobiba.com",
+"url": "https://jobiba.com/mcp/hiring"
+},
+{
+"app": "pyth.network",
+"url": "https://mcp.pyth.network/mcp"
+},
+{
+"app": "easyappsecom.com",
+"url": "https://mcp.easyappsecom.com/mcp"
+},
+{
+"app": "propecto.eu",
+"url": "https://api.propecto.eu/mcp"
+},
+{
+"app": "kodyrabatowe.cleanwhale.pl",
+"url": "https://kodyrabatowe.cleanwhale.pl/api/mcp"
+},
+{
+"app": "cheapestinindia.com",
+"url": "https://mcp.cheapestinindia.com/mcp"
+},
+{
+"app": "skillmd.com",
+"url": "https://api.skillmd.com/mcp"
+},
+{
+"app": "masjidbox.com",
+"url": "https://mcp.masjidbox.com/public"
+},
+{
+"app": "budgetpixel.com",
+"url": "https://mcp.budgetpixel.com/mcp"
+},
+{
+"app": "camdentools.com",
+"url": "https://camdentools.com/mcp"
+},
+{
+"app": "uscodex.org",
+"url": "https://uscodex.org/mcp"
+},
+{
+"app": "theahg.co.za",
+"url": "https://mcp.theahg.co.za/public/mcp"
+},
+{
+"app": "steamgpt.net",
+"url": "https://steamgpt.net/mcp"
+},
+{
+"app": "rushordertees.com",
+"url": "https://mcp.rushordertees.com/mcp/print"
+},
+{
+"app": "simpleswap.io",
+"url": "https://mcp.simpleswap.io/mcp"
+},
+{
+"app": "firmy.ai",
+"url": "https://firmy.ai/mcp"
+},
+{
+"app": "statsnet.co",
+"url": "https://statsnet.co/mcp"
+},
+{
+"app": "ondacast.com",
+"url": "https://ondacast.com/mcp"
+},
+{
+"app": "finder.work",
+"url": "https://mcp.finder.work/mcp"
+},
+{
+"app": "recht.nulegal.eu",
+"url": "https://recht.nulegal.eu/anwaelte/mcp"
+},
+{
+"app": "aiapply.co",
+"url": "https://aiapply.co/mcp"
+},
+{
+"app": "arcat.com",
+"url": "https://mcp.arcat.com/mcp"
+},
+{
+"app": "boxicons.com",
+"url": "https://mcp.boxicons.com/mcp"
+},
+{
+"app": "smm.guide",
+"url": "https://smm.guide/mcp"
+},
+{
+"app": "realistimo.com",
+"url": "https://realistimo.com/mcp"
+},
+{
+"app": "aislesinventory.com",
+"url": "https://aislesinventory.com/mcp"
+},
+{
+"app": "mcp-hotel.bestwestern.fr",
+"url": "https://mcp-hotel.bestwestern.fr/mcp"
+},
+{
+"app": "twitterapi.io",
+"url": "https://mcp.twitterapi.io/v1/mcp"
+},
+{
+"app": "6ix.com",
+"url": "https://mcp.6ix.com/mcp"
+},
+{
+"app": "direct.wikioo.org",
+"url": "https://direct.wikioo.org/mcp/"
+},
+{
+"app": "oneuptime.com",
+"url": "https://oneuptime.com/mcp"
+},
+{
+"app": "startuphub.ai",
+"url": "https://www.startuphub.ai/api/v1/mcp"
+},
+{
+"app": "nas.com",
+"url": "https://mcp.nas.com/mcp"
+},
+{
+"app": "ghostswap.io",
+"url": "https://mcp.ghostswap.io/mcp"
+},
+{
+"app": "recoup-iq.tech",
+"url": "https://recoup-iq.tech/mcp"
+},
+{
+"app": "gumlet.com",
+"url": "https://mcp.gumlet.com/mcp/v1"
+},
+{
+"app": "jobs.evolc.com",
+"url": "https://jobs.evolc.com/mcp"
+},
+{
+"app": "whoisfreaks.com",
+"url": "https://mcp.whoisfreaks.com/mcp"
+},
+{
+"app": "sk33p.pwa.pit.world",
+"url": "https://sk33p.pwa.pit.world/mcp"
+},
+{
+"app": "search.peptides.pit.world",
+"url": "https://search.peptides.pit.world/mcp"
+},
+{
+"app": "beeimg.com",
+"url": "https://beeimg.com/mcp"
+},
+{
+"app": "hosco.com",
+"url": "https://mcp.hosco.com/mcp/public"
+},
+{
+"app": "ajel.sa",
+"url": "https://mcp.ajel.sa/mcp"
+},
+{
+"app": "lacuna.tiptreesystems.com",
+"url": "https://lacuna.tiptreesystems.com/api/mcp"
+},
+{
+"app": "lexray.simmons-simmons.com",
+"url": "https://lexray.simmons-simmons.com/mcp/"
+},
+{
+"app": "direct.originaluniqueart.com",
+"url": "https://direct.originaluniqueart.com/mcp/"
+},
+{
+"app": "openigloo.com",
+"url": "https://mcp.openigloo.com/mcp"
+},
+{
+"app": "phishdestroy.io",
+"url": "https://phishdestroy.io/api/mcp.php"
+},
+{
+"app": "trillboards.com",
+"url": "https://api.trillboards.com/mcp"
+},
+{
+"app": "fairwhere.com",
+"url": "https://www.fairwhere.com/mcp"
+},
+{
+"app": "printpal.io",
+"url": "https://printpal.io/mcp"
+},
+{
+"app": "gobob.xyz",
+"url": "https://mcp.gobob.xyz/mcp"
+},
+{
+"app": "winkelstraat.nl",
+"url": "https://www.winkelstraat.nl/mcp"
+},
+{
+"app": "neonlive.appwrite.network",
+"url": "https://neonlive.appwrite.network/mcp"
+},
+{
+"app": "diariobitcoin.com",
+"url": "https://www.diariobitcoin.com/mcp"
+},
+{
+"app": "scrapingbee.com",
+"url": "https://mcp.scrapingbee.com/mcp"
+},
+{
+"app": "findstack.com",
+"url": "https://findstack.com/mcp"
+},
+{
+"app": "bouncewatch.com",
+"url": "https://api.bouncewatch.com/api/v1/mcp"
+},
+{
+"app": "yruz.one",
+"url": "https://yruz.one/mcp/x402"
+},
+{
+"app": "santiment.net",
+"url": "https://api.santiment.net/mcp"
+},
+{
+"app": "supp.co",
+"url": "https://api.supp.co/mcp"
+},
+{
+"app": "nslookup.io",
+"url": "https://mcp.nslookup.io/mcp"
+},
+{
+"app": "kirupa.com",
+"url": "https://www.kirupa.com/mcp/"
+},
+{
+"app": "via-router.floot.app",
+"url": "https://via-router.floot.app/_api/mcp"
+},
+{
+"app": "signallayer.floot.app",
+"url": "https://signallayer.floot.app/_api/mcp"
+},
+{
+"app": "metaintro.com",
+"url": "https://www.metaintro.com/api/mcp/public"
+},
+{
+"app": "smspva.com",
+"url": "https://mcp.smspva.com/docs"
+},
+{
+"app": "metalcharts.org",
+"url": "https://api.metalcharts.org/mcp"
+},
+{
+"app": "tarteel.ai",
+"url": "https://mcp.tarteel.ai/mcp"
+},
+{
+"app": "foodeist.com",
+"url": "https://foodeist.com/mcp"
+},
+{
+"app": "nobi.ai",
+"url": "https://api.nobi.ai/v1/shop/mcp?source=mcp_registry"
+},
+{
+"app": "bitcoinwiki.org",
+"url": "https://bitcoinwiki.org/mcp"
+},
+{
+"app": "agentic-api.atly.com",
+"url": "https://agentic-api.atly.com/mcp"
+},
+{
+"app": "open-exam-prep.com",
+"url": "https://mcp.open-exam-prep.com/mcp"
+},
+{
+"app": "chat.jewelrybysweetpea.com",
+"url": "https://chat.jewelrybysweetpea.com/mcp"
+},
+{
+"app": "soundiiz.com",
+"url": "https://soundiiz.com/mcp"
+},
+{
+"app": "ship24.com",
+"url": "https://api.ship24.com/mcp"
+},
+{
+"app": "faredice.com",
+"url": "https://faredice.com/mcp"
+},
+{
+"app": "jobicy.com",
+"url": "https://jobicy.com/mcp"
+},
+{
+"app": "fame.am",
+"url": "https://fame.am/api/mcp"
+},
+{
+"app": "scento.com",
+"url": "https://www.scento.com/mcp"
+},
+{
+"app": "host.al",
+"url": "https://host.al/mcp"
+},
+{
+"app": "carathunter.com",
+"url": "https://carathunter.com/mcp"
+},
+{
+"app": "predictstats.com",
+"url": "https://api.predictstats.com/mcp"
+},
+{
+"app": "edgepedia.org",
+"url": "https://www.edgepedia.org/mcp"
+},
+{
+"app": "hawaii-guide.com",
+"url": "https://mcp.hawaii-guide.com/mcp"
+},
+{
+"app": "vornamen.opendata.ch",
+"url": "https://vornamen.opendata.ch/mcp"
+},
+{
+"app": "transport.opendata.ch",
+"url": "https://transport.opendata.ch/mcp"
+},
+{
+"app": "arcade.dev",
+"url": "https://www.arcade.dev/mcp"
+},
+{
+"app": "auregistre.fr",
+"url": "https://auregistre.fr/mcp"
+},
+{
+"app": "neptunecigar.com",
+"url": "https://mcp.neptunecigar.com/mcp"
+},
+{
+"app": "analizafirm.pl",
+"url": "https://analizafirm.pl/mcp"
+},
+{
+"app": "shopsavvy.com",
+"url": "https://api.shopsavvy.com/mcp"
+},
+{
+"app": "collegegrad.com",
+"url": "https://collegegrad.com/api/mcp"
+},
+{
+"app": "docs.branchapp.com",
+"url": "https://docs.branchapp.com/mcp"
+},
+{
+"app": "teamcalendar.com",
+"url": "https://teamcalendar.com/api/mcp"
+},
+{
+"app": "poplidays.com",
+"url": "https://mcp.poplidays.com/mcp"
+},
+{
+"app": "stealth.net",
+"url": "https://stealth.net/mcp"
+},
+{
+"app": "libraryofalexandria.com",
+"url": "https://mcp.libraryofalexandria.com/mcp"
+},
+{
+"app": "globaltradeplaza.com",
+"url": "https://mcp.globaltradeplaza.com/mcp"
+},
+{
+"app": "imidaily.com",
+"url": "https://www.imidaily.com/mcp"
+},
+{
+"app": "guidedoc.tv",
+"url": "https://guidedoc.tv/mcp"
+},
+{
+"app": "modulit.eu",
+"url": "https://www.modulit.eu/mcp"
+},
+{
+"app": "gangwaze.com",
+"url": "https://gangwaze.com/api/mcp"
+},
+{
+"app": "runonflux.com",
+"url": "https://mcp.runonflux.com/mcp"
+},
+{
+"app": "ls.graphics",
+"url": "https://mcp.ls.graphics/mcp"
+},
+{
+"app": "backroom.sites.tab.bot",
+"url": "https://backroom.sites.tab.bot/mcp"
+},
+{
+"app": "appraisily.com",
+"url": "https://mcp.appraisily.com/mcp"
+},
+{
+"app": "geloky.com",
+"url": "https://geloky.com/mcp"
+},
+{
+"app": "api-v2.appdeploy.ai",
+"url": "https://api-v2.appdeploy.ai/app/qwen3-8-free-gateway-n995yy/api/mcp"
+},
+{
+"app": "helena.bio",
+"url": "https://api.helena.bio/ask/v1/mcp"
+},
+{
+"app": "4dayweek.io",
+"url": "https://4dayweek.io/api/mcp"
+},
+{
+"app": "icos-cp.eu",
+"url": "https://mcp.icos-cp.eu/mcp"
+},
+{
+"app": "memory.agentage.io",
+"url": "https://memory.agentage.io/mcp"
+},
+{
+"app": "rpc.swiftnodes.io",
+"url": "https://rpc.swiftnodes.io/mcp"
+},
+{
+"app": "data.charitysense.com",
+"url": "https://data.charitysense.com/mcp"
+},
+{
+"app": "mostrecommendedbooks.com",
+"url": "https://mostrecommendedbooks.com/api/mcp"
+},
+{
+"app": "ffraud.com",
+"url": "https://ffraud.com/api/mcp"
+},
+{
+"app": "fedsalary.com",
+"url": "https://fedsalary.com/api/mcp"
+},
+{
+"app": "alertasubastas.com",
+"url": "https://alertasubastas.com/mcp"
+},
+{
+"app": "getclera.com",
+"url": "https://mcp.getclera.com"
+},
+{
+"app": "vesremont.com",
+"url": "https://vesremont.com/mcp"
+},
+{
+"app": "radar.offseq.com",
+"url": "https://radar.offseq.com/mcp"
+},
+{
+"app": "ip-api.io",
+"url": "https://ip-api.io/mcp"
+},
+{
+"app": "eduscope.uk",
+"url": "https://mcp.eduscope.uk/mcp"
+},
+{
+"app": "preview.nativescript.org",
+"url": "https://preview.nativescript.org/p/mcp"
+},
+{
+"app": "zacatrus.es",
+"url": "https://zacatrus.es/mcp"
+},
+{
+"app": "flatio.com",
+"url": "https://www.flatio.com/mcp"
+},
+{
+"app": "equibles.com",
+"url": "https://mcp.equibles.com/mcp"
+},
+{
+"app": "everloot.app",
+"url": "https://everloot.app/mcp/public"
+},
+{
+"app": "trychannel3.com",
+"url": "https://mcp.trychannel3.com/"
+},
+{
+"app": "selltostate.com",
+"url": "https://app.selltostate.com/api/mcp"
+},
+{
+"app": "teclazo.com",
+"url": "https://teclazo.com/mcp"
+},
+{
+"app": "thaipropertiesnetwork.com",
+"url": "https://api.thaipropertiesnetwork.com/mcp"
+},
+{
+"app": "zephior.com",
+"url": "https://mcp.zephior.com/mcp"
+},
+{
+"app": "bringmethat.com",
+"url": "https://mcp.bringmethat.com/mcp"
+},
+{
+"app": "vedaword.com",
+"url": "https://mcp.vedaword.com"
+},
+{
+"app": "factanker.com",
+"url": "https://factanker.com/mcp"
+},
+{
+"app": "brickfact.com",
+"url": "https://mcp.brickfact.com/mcp"
+},
+{
+"app": "calculatorlib.com",
+"url": "https://calculatorlib.com/mcp"
+},
+{
+"app": "li.quest",
+"url": "https://mcp.li.quest/mcp"
+},
+{
+"app": "prompts-mcp.xpay.sh",
+"url": "https://prompts-mcp.xpay.sh/mcp"
+},
+{
+"app": "pexafy.com",
+"url": "https://mcp.pexafy.com/mcp"
+},
+{
+"app": "fru-api.freerateupdate.com",
+"url": "https://fru-api.freerateupdate.com/mcp"
+},
+{
+"app": "toolradar.com",
+"url": "https://toolradar.com/api/mcp"
+},
+{
+"app": "ocean.sig.ai",
+"url": "https://ocean.sig.ai/api/mcp"
+},
+{
+"app": "cancersupport.sig.ai",
+"url": "https://cancersupport.sig.ai/api/mcp"
+},
+{
+"app": "theartofservice.com",
+"url": "https://api.theartofservice.com/mcp"
+},
+{
+"app": "vivideo.ai",
+"url": "https://api.vivideo.ai/mcp"
+},
+{
+"app": "tonzar.com",
+"url": "https://tonzar.com/mcp"
+},
+{
+"app": "rozklad.compabase.com",
+"url": "https://rozklad.compabase.com/mcp"
+},
+{
+"app": "ceny.compabase.com",
+"url": "https://ceny.compabase.com/mcp"
+},
+{
+"app": "microburbs.com.au",
+"url": "https://api.microburbs.com.au/mcp"
+},
+{
+"app": "searchcode.com",
+"url": "https://api.searchcode.com/v1/mcp"
+},
+{
+"app": "docs.medusajs.com",
+"url": "https://docs.medusajs.com/mcp"
+},
+{
+"app": "3speak.tv",
+"url": "https://mcp.3speak.tv/mcp/directory"
+},
+{
+"app": "getcheapgames.com",
+"url": "https://mcp.getcheapgames.com"
+},
+{
+"app": "pos.do",
+"url": "https://pos.do/mcp"
+},
+{
+"app": "solentic.theblueprint.xyz",
+"url": "https://solentic.theblueprint.xyz/mcp"
+},
+{
+"app": "divisi.africa",
+"url": "https://divisi.africa/mcp"
+},
+{
+"app": "watchfaces.co",
+"url": "https://watchfaces.co/mcp"
+},
+{
+"app": "direct.most-famous-paintings.com",
+"url": "https://direct.most-famous-paintings.com/mcp/"
+},
+{
+"app": "1322.io",
+"url": "https://1322.io/mcp"
+},
+{
+"app": "gocdkeys.com",
+"url": "https://gocdkeys.com/agent/mcp"
+},
+{
+"app": "allover.art",
+"url": "https://allover.art/mcp"
+},
+{
+"app": "direct.topimpressionists.com",
+"url": "https://direct.topimpressionists.com/mcp/"
+},
+{
+"app": "leadstrategist.dk",
+"url": "https://leadstrategist.dk/mcp"
+},
+{
+"app": "uneed.best",
+"url": "https://mcp.uneed.best/mcp"
+},
+{
+"app": "orderly.network",
+"url": "https://mcp.orderly.network/"
+},
+{
+"app": "scentverdict.com",
+"url": "https://scentverdict.com/mcp"
+},
+{
+"app": "portal.sqd.dev",
+"url": "https://portal.sqd.dev/mcp"
+},
+{
+"app": "trackpodcasts.com",
+"url": "https://trackpodcasts.com/api/mcp"
+},
+{
+"app": "poa.net",
+"url": "https://poa.net/mcp"
+},
+{
+"app": "inite.ai",
+"url": "https://inite.ai/api/mcp/directory"
+},
+{
+"app": "brain.inite.ai",
+"url": "https://brain.inite.ai/mcp"
+},
+{
+"app": "pollar.news",
+"url": "https://mcp.pollar.news/mcp"
+},
+{
+"app": "wavedash.com",
+"url": "https://mcp.wavedash.com/mcp"
+},
+{
+"app": "peerpush.com",
+"url": "https://peerpush.com/api/mcp"
+},
+{
+"app": "hottub.news",
+"url": "https://hottub.news/mcp"
+},
+{
+"app": "disdex.io",
+"url": "https://disdex.io/mcp"
+},
+{
+"app": "echowave.io",
+"url": "https://echowave.io/mcp"
+},
+{
+"app": "ltdfacts.co.uk",
+"url": "https://ltdfacts.co.uk/mcp"
+},
+{
+"app": "productionlist.com",
+"url": "https://api.productionlist.com/mcp"
+},
+{
+"app": "parksy.com",
+"url": "https://mcp.parksy.com/mcp"
+},
+{
+"app": "myproduct.guru",
+"url": "https://myproduct.guru/mcp"
+},
+{
+"app": "motorsingh.com",
+"url": "https://www.motorsingh.com/mcp"
+},
+{
+"app": "spotify-proxy.checkleaked.cc",
+"url": "https://spotify-proxy.checkleaked.cc/mcp"
+},
+{
+"app": "monitorbankrates.com",
+"url": "https://mcp.monitorbankrates.com/mcp"
+},
+{
+"app": "jyotish-api.bda.ai",
+"url": "https://jyotish-api.bda.ai/mcp"
+},
+{
+"app": "agent.parse.gl",
+"url": "https://agent.parse.gl/mcp"
+},
+{
+"app": "tieredtravel.com",
+"url": "https://tieredtravel.com/mcp"
+},
+{
+"app": "dreamworkhq.com",
+"url": "https://mcp.dreamworkhq.com/mcp"
+},
+{
+"app": "zaturnava.runasp.net",
+"url": "https://zaturnava.runasp.net/mcp"
+},
+{
+"app": "gauvendi.com",
+"url": "https://mcp.gauvendi.com/mcp"
+},
+{
+"app": "icon.horse",
+"url": "https://icon.horse/mcp"
+},
+{
+"app": "contentum.com",
+"url": "https://contentum.com/mcp"
+},
+{
+"app": "tabak-brucker.de",
+"url": "https://mcp.tabak-brucker.de/mcp"
+},
+{
+"app": "pin.tt",
+"url": "https://mcp.pin.tt/mcp"
+},
+{
+"app": "arammayhem.com",
+"url": "https://arammayhem.com/mcp"
+},
+{
+"app": "islam.museum",
+"url": "https://api.islam.museum/v1/graph/mcp"
+},
+{
+"app": "trackdiff.com",
+"url": "https://trackdiff.com/mcp"
+},
+{
+"app": "svtr.ai",
+"url": "https://svtr.ai/api/mcp"
+},
+{
+"app": "agp.hcompany.ai",
+"url": "https://agp.hcompany.ai/mcp"
+},
+{
+"app": "docs.developerhub.io",
+"url": "https://docs.developerhub.io/mcp"
+},
+{
+"app": "api-ninjas.com",
+"url": "https://mcp.api-ninjas.com/mcp"
+},
+{
+"app": "dealmachine.com",
+"url": "https://mcp.dealmachine.com"
+},
+{
+"app": "songlinks.io",
+"url": "https://songlinks.io/mcp"
+},
+{
+"app": "developers.marketcheck.com",
+"url": "https://developers.marketcheck.com/api/mcp"
+},
+{
+"app": "moviescenemap.com",
+"url": "https://moviescenemap.com/mcp"
+},
+{
+"app": "jacars.net",
+"url": "https://mcp.jacars.net/mcp"
+},
+{
+"app": "indiarestros.com",
+"url": "https://indiarestros.com/mcp"
+},
+{
+"app": "bold-cloud-h4u6s.run.mcp-use.com",
+"url": "https://bold-cloud-h4u6s.run.mcp-use.com/mcp"
+},
+{
+"app": "nobleblocks.com",
+"url": "https://mcp.nobleblocks.com/mcp"
+},
+{
+"app": "npiwho.com",
+"url": "https://npiwho.com/mcp"
+},
+{
+"app": "outscraper.com",
+"url": "https://api.outscraper.com/mcp"
+},
+{
+"app": "netactuate.com",
+"url": "https://netactuate.com/mcp"
+},
+{
+"app": "anahana.com",
+"url": "https://www.anahana.com/mcp"
+},
+{
+"app": "classicalbot.com",
+"url": "https://classicalbot.com/mcp"
+},
+{
+"app": "artnap.com",
+"url": "https://artnap.com/mcp"
+},
+{
+"app": "wearewarp.com",
+"url": "https://mcp.wearewarp.com/api/mcp"
+},
+{
+"app": "57hours.com",
+"url": "https://mcp.57hours.com/trips"
+},
+{
+"app": "govgazette.com",
+"url": "https://govgazette.com/api/v1/mcp"
+},
+{
+"app": "vooks.com",
+"url": "https://www.vooks.com/mcp"
+},
+{
+"app": "dunked.com",
+"url": "https://dunked.com/mcp"
+},
+{
+"app": "regnskapsbasen.no",
+"url": "https://regnskapsbasen.no/mcp"
+},
+{
+"app": "litmind.com",
+"url": "https://litmind.com/mcp"
+},
+{
+"app": "cryptowisser.com",
+"url": "https://www.cryptowisser.com/mcp/server"
+},
+{
+"app": "clstr.news",
+"url": "https://mcp.clstr.news/mcp"
+},
+{
+"app": "koenig-solutions.com",
+"url": "https://www.koenig-solutions.com/koenig-mcp"
+},
+{
+"app": "openlaborproject.com",
+"url": "https://openlaborproject.com/api/mcp"
+},
+{
+"app": "equivista.be",
+"url": "https://equivista.be/mcp"
+},
+{
+"app": "stork.ai",
+"url": "https://mcp.stork.ai/core"
+},
+{
+"app": "ctc-stays-booking-xnpfw.sevalla.app",
+"url": "https://ctc-stays-booking-xnpfw.sevalla.app/mcp"
+},
+{
+"app": "proxies.sx",
+"url": "https://api.proxies.sx/mcp"
+},
+{
+"app": "quotewise.io",
+"url": "https://mcp.quotewise.io/"
+},
+{
+"app": "olfastory.com",
+"url": "https://www.olfastory.com/mcp"
+},
+{
+"app": "jimin.io.kr",
+"url": "https://mcp.jimin.io.kr/mcp"
+},
+{
+"app": "almirall.com",
+"url": "https://mcp.almirall.com/mcp"
+},
+{
+"app": "airtreks.com",
+"url": "https://mcp.airtreks.com/mcp"
+},
+{
+"app": "api2.globalfinreg.com",
+"url": "https://api2.globalfinreg.com/mcp"
+},
+{
+"app": "quran.is",
+"url": "https://www.quran.is/mcp"
+},
+{
+"app": "bjj.space",
+"url": "https://bjj.space/mcp"
+},
+{
+"app": "fundz.net",
+"url": "https://mcp.fundz.net"
+},
+{
+"app": "nowfound.app",
+"url": "https://nowfound.app/mcp"
+},
+{
+"app": "pkgseek.com",
+"url": "https://api.pkgseek.com/mcp"
+},
+{
+"app": "qorpiq.com",
+"url": "https://mcp.qorpiq.com/mcp"
+},
+{
+"app": "bizmoon.ai",
+"url": "https://bizmoon.ai/api/mcp"
+},
+{
+"app": "epicpxls.com",
+"url": "https://www.epicpxls.com/mcp"
+},
+{
+"app": "coinmarketcal.com",
+"url": "https://coinmarketcal.com/mcp"
+},
+{
+"app": "agentwares.higgsfield.app",
+"url": "https://agentwares.higgsfield.app/mcp"
+},
+{
+"app": "newhomesearch.co.uk",
+"url": "https://newhomesearch.co.uk/mcp"
+},
+{
+"app": "noozra.com",
+"url": "https://noozra.com/mcp"
+},
+{
+"app": "direct.allpaintingsstore.com",
+"url": "https://direct.allpaintingsstore.com/mcp/"
+},
+{
+"app": "humanlineage.org",
+"url": "https://humanlineage.org/api/mcp"
+},
+{
+"app": "webtic.it",
+"url": "https://mcp.webtic.it/mcp"
+},
+{
+"app": "planetrack.ai",
+"url": "https://planetrack.ai/mcp"
+},
+{
+"app": "secure.digitalsignage.com",
+"url": "https://secure.digitalsignage.com/mcp"
+},
+{
+"app": "apexcharts.com",
+"url": "https://mcp.apexcharts.com/mcp"
+},
+{
+"app": "dipscout.com",
+"url": "https://dipscout.com/api/mcp"
+},
+{
+"app": "sports.bzzoiro.com",
+"url": "https://sports.bzzoiro.com/mcp"
+},
+{
+"app": "hovercode.com",
+"url": "https://hovercode.com/mcp/"
+},
+{
+"app": "bottleyourbrand.com",
+"url": "https://mcp.bottleyourbrand.com/mcp"
+},
+{
+"app": "studyqa.com",
+"url": "https://studyqa.com/api/mcp"
+},
+{
+"app": "salsavida.com",
+"url": "https://mcp.salsavida.com/mcp"
+},
+{
+"app": "thefacereport.com",
+"url": "https://thefacereport.com/api/mcp"
+},
+{
+"app": "themeparks.wiki",
+"url": "https://api.themeparks.wiki/mcp"
+},
+{
+"app": "empresskorea.com",
+"url": "https://empresskorea.com/kb-agent-network/mcp"
+},
+{
+"app": "mightytravels.com",
+"url": "https://www.mightytravels.com/mcp"
+},
+{
+"app": "flevy.com",
+"url": "https://flevy.com/mcp"
+},
+{
+"app": "yourimageshare.com",
+"url": "https://yourimageshare.com/mcp"
+},
+{
+"app": "kindora.co",
+"url": "https://mcp.kindora.co/mcp"
+},
+{
+"app": "costbench.com",
+"url": "https://costbench.com/mcp"
+},
+{
+"app": "nutrition.prospre.io",
+"url": "https://nutrition.prospre.io/mcp"
+},
+{
+"app": "oldcarsdata.com",
+"url": "https://api.oldcarsdata.com/mcp"
+},
+{
+"app": "verifiedhandles.org",
+"url": "https://verifiedhandles.org/mcp"
+},
+{
+"app": "chaiz.com",
+"url": "https://mcp.chaiz.com/mcp"
+},
+{
+"app": "jobsglitch.com",
+"url": "https://jobsglitch.com/mcp"
+},
+{
+"app": "tienda.luxurypetsglobal.com",
+"url": "https://tienda.luxurypetsglobal.com/mcp-guias"
+},
+{
+"app": "lineupatlas.com",
+"url": "https://lineupatlas.com/api/mcp"
+},
+{
+"app": "eximnext.com",
+"url": "https://mcp.eximnext.com/mcp"
+},
+{
+"app": "skiclub.co.uk",
+"url": "https://mcp.skiclub.co.uk/mcp"
+},
+{
+"app": "4over4.com",
+"url": "https://www.4over4.com/appsapi/mcp"
+},
+{
+"app": "10ml.com",
+"url": "https://mcp.10ml.com/mcp"
+},
+{
+"app": "govauctions.app",
+"url": "https://govauctions.app/api/mcp"
+},
+{
+"app": "voxelrank.com",
+"url": "https://voxelrank.com/api/mcp"
+},
+{
+"app": "veritahire.com",
+"url": "https://veritahire.com/mcp/employers"
+},
+{
+"app": "ccpedia.xyz",
+"url": "https://ccpedia.xyz/mcp"
+},
+{
+"app": "trisport.ro",
+"url": "https://www.trisport.ro/mcp"
+},
+{
+"app": "blog2social.com",
+"url": "https://api.blog2social.com/mcp"
+},
+{
+"app": "upgrow.com",
+"url": "https://www.upgrow.com/mcp"
+},
+{
+"app": "meltvalue.com",
+"url": "https://meltvalue.com/mcp"
+},
+{
+"app": "crnojaje.hr",
+"url": "https://www.crnojaje.hr/mcp"
+},
+{
+"app": "portal.axel.trade",
+"url": "https://portal.axel.trade/api/mcp/public"
+},
+{
+"app": "companydata.com",
+"url": "https://companydata.com/mcp/"
+},
+{
+"app": "nontoxicnook.com",
+"url": "https://api.nontoxicnook.com/api/mcp"
+},
+{
+"app": "skillfoxx.ru",
+"url": "https://skillfoxx.ru/api/mcp"
+},
+{
+"app": "beatandraise.com",
+"url": "https://beatandraise.com/mcp"
+},
+{
+"app": "translayte.com",
+"url": "https://translayte.com/mcp"
+},
+{
+"app": "vcbacked.co",
+"url": "https://app.vcbacked.co/api/mcp/companies"
+},
+{
+"app": "ais.openwaters.io",
+"url": "https://ais.openwaters.io/mcp"
+},
+{
+"app": "trycommonplace.com",
+"url": "https://trycommonplace.com/mcp"
+},
+{
+"app": "huggingbay.xyz",
+"url": "https://huggingbay.xyz/api/mcp"
+},
+{
+"app": "bedrocknews.com",
+"url": "https://api.bedrocknews.com/api/mcp"
+},
+{
+"app": "infrascan.soldevelo.com",
+"url": "https://infrascan.soldevelo.com/cloud/api/mcp"
+},
+{
+"app": "conferencedatabase.com",
+"url": "https://conferencedatabase.com/api/mcp"
+},
+{
+"app": "connect.meowapps.com",
+"url": "https://connect.meowapps.com/mcp"
+},
+{
+"app": "vitalsvault.com",
+"url": "https://mcp.vitalsvault.com/mcp"
+},
+{
+"app": "greetwell.com",
+"url": "https://mcp.greetwell.com/mcp/"
+},
+{
+"app": "fininfostation.com",
+"url": "https://fininfostation.com/mcp"
+},
+{
+"app": "wadifa-info.com",
+"url": "https://www.wadifa-info.com/mcp"
+},
+{
+"app": "assistant247.net",
+"url": "https://assistant247.net/mcp"
+},
+{
+"app": "mycardfolio.com",
+"url": "https://mycardfolio.com/api/mcp"
+},
+{
+"app": "weproxy.io",
+"url": "https://weproxy.io/api/mcp"
+},
+{
+"app": "dreaminterpreter.ai",
+"url": "https://dreaminterpreter.ai/mcp"
+},
+{
+"app": "chain.love",
+"url": "https://app.chain.love/mcp"
+},
+{
+"app": "hc.itsbaba.com",
+"url": "https://hc.itsbaba.com/mcp"
+},
+{
+"app": "news.itsbaba.com",
+"url": "https://news.itsbaba.com/mcp"
+},
+{
+"app": "hispanoa.com",
+"url": "https://mcp.hispanoa.com/mcp"
+},
+{
+"app": "merchantwords.com",
+"url": "https://mcp.merchantwords.com/mcp"
+},
+{
+"app": "remix.gg",
+"url": "https://remix.gg/mcp"
+},
+{
+"app": "lab4u.ru",
+"url": "https://mcp.lab4u.ru/mcp"
+},
+{
+"app": "fileion.com",
+"url": "https://mcp.fileion.com"
+},
+{
+"app": "uxsearch.app",
+"url": "https://uxsearch.app/mcp"
+},
+{
+"app": "christianpure.com",
+"url": "https://christianpure.com/wp-json/christianpure-connector/v1/mcp"
+},
+{
+"app": "tomesphere.com",
+"url": "https://mcp.tomesphere.com/api/mcp"
+},
+{
+"app": "photowarehouse.co.nz",
+"url": "https://www.photowarehouse.co.nz/mcp"
+},
+{
+"app": "hebrewbible.app",
+"url": "https://hebrewbible.app/mcp"
+},
+{
+"app": "uanalyse.co.uk",
+"url": "https://uanalyse.co.uk/mcp"
+},
+{
+"app": "boxerbook.com",
+"url": "https://mcp.boxerbook.com/mcp"
+},
+{
+"app": "venunite.com",
+"url": "https://mcp.venunite.com/v1/mcp/"
+},
+{
+"app": "blendicons.com",
+"url": "https://mcp.blendicons.com/mcp"
+},
+{
+"app": "roundhouseai.io",
+"url": "https://api.roundhouseai.io/v0/mcp"
+},
+{
+"app": "billionverify.com",
+"url": "https://mcp.billionverify.com/mcp"
+},
+{
+"app": "wehome.me",
+"url": "https://www.wehome.me/mcp"
+},
+{
+"app": "tolgee.io",
+"url": "https://app.tolgee.io/mcp/developer"
+},
+{
+"app": "huisly.nl",
+"url": "https://mcp.huisly.nl/mcp"
+},
+{
+"app": "direct.buypopart.com",
+"url": "https://direct.buypopart.com/mcp/"
+},
+{
+"app": "math.tools",
+"url": "https://math.tools/mcp/math-tools"
+},
+{
+"app": "jp.tailexi.org",
+"url": "https://jp.tailexi.org/mcp"
+},
+{
+"app": "tickwind.com",
+"url": "https://api.tickwind.com/mcp"
+},
+{
+"app": "vr.org",
+"url": "https://vr.org/mcp"
+},
+{
+"app": "tatseek.com",
+"url": "https://tatseek.com/mcp"
+},
+{
+"app": "quadratichq.com",
+"url": "https://mcp.quadratichq.com/mcp"
+},
+{
+"app": "startupbuffer.com",
+"url": "https://startupbuffer.com/mcp/server"
+},
+{
+"app": "bizstats.me",
+"url": "https://api.bizstats.me/mcp"
+},
+{
+"app": "coinrithm.com",
+"url": "https://mcp.coinrithm.com/mcp"
+},
+{
+"app": "moustaqim.com",
+"url": "https://moustaqim.com/mcp"
+},
+{
+"app": "seahawkmedia.com",
+"url": "https://seahawkmedia.com/mcp"
+},
+{
+"app": "jp.gothere.online",
+"url": "https://jp.gothere.online/api/mcp"
+},
+{
+"app": "soundcreation.ro",
+"url": "https://www.soundcreation.ro/api/agent/mcp.php"
+},
+{
+"app": "scangoal.com",
+"url": "https://scangoal.com/mcp"
+},
+{
+"app": "chalet-montagne.com",
+"url": "https://mcp.chalet-montagne.com/mcp"
+},
+{
+"app": "optionsprofitcalculator.com",
+"url": "https://www.optionsprofitcalculator.com/mcp"
+},
+{
+"app": "crewing.rynda.io",
+"url": "https://crewing.rynda.io/mcp"
+},
+{
+"app": "mcp-domains.webhosting4u.gr",
+"url": "https://mcp-domains.webhosting4u.gr/mcp"
+},
+{
+"app": "pickshade.com",
+"url": "https://pickshade.com/api/mcp"
+},
+{
+"app": "chexlow.com",
+"url": "https://chexlow.com/mcp"
+},
+{
+"app": "segmara.com",
+"url": "https://segmara.com/mcp"
+},
+{
+"app": "acidpeak.com",
+"url": "https://www.acidpeak.com/mcp"
+},
+{
+"app": "podcasts.opennash.com",
+"url": "https://podcasts.opennash.com/mcp"
+},
+{
+"app": "earnings.opennash.com",
+"url": "https://earnings.opennash.com/mcp"
+},
+{
+"app": "jobs.opennash.com",
+"url": "https://jobs.opennash.com/mcp"
+},
+{
+"app": "beanbox.com",
+"url": "https://beanbox.com/mcp/coffee"
+},
+{
+"app": "aviasurf.com",
+"url": "https://mcp.aviasurf.com/mcp"
+},
+{
+"app": "hotelscasa.com",
+"url": "https://mcp.hotelscasa.com/mcp"
+},
+{
+"app": "answerthis.io",
+"url": "https://api.answerthis.io/mcp"
+},
+{
+"app": "coincryptorank.com",
+"url": "https://coincryptorank.com/api/v1/mcp"
+},
+{
+"app": "990.tax",
+"url": "https://990.tax/mcp"
+},
+{
+"app": "midvash.com",
+"url": "https://mcp.midvash.com/mcp/registry"
+},
+{
+"app": "interactiveatlas.org",
+"url": "https://mcp.interactiveatlas.org/mcp"
+},
+{
+"app": "neeed.directory",
+"url": "https://neeed.directory/api/mcp"
+},
+{
+"app": "memoket.ai",
+"url": "https://mcp.memoket.ai/mcp"
+},
+{
+"app": "thebuilderssupply.com",
+"url": "https://mcp.thebuilderssupply.com/mcp"
+},
+{
+"app": "asms.ai",
+"url": "https://asms.ai/mcp"
+},
+{
+"app": "earlylore.com",
+"url": "https://earlylore.com/api/mcp"
+},
+{
+"app": "qurangallery.com",
+"url": "https://qurangallery.com/mcp/shamela"
+},
+{
+"app": "tripsy.app",
+"url": "https://mcp.tripsy.app"
+},
+{
+"app": "memecub.com",
+"url": "https://memecub.com/mcp"
+},
+{
+"app": "hedgefundalpha.com",
+"url": "https://hedgefundalpha.com/mcp"
+},
+{
+"app": "honestdog.de",
+"url": "https://server.honestdog.de/api/v1/mcp"
+},
+{
+"app": "thekorean.today",
+"url": "https://www.thekorean.today/mcp"
+},
+{
+"app": "reyda.ai",
+"url": "https://api.reyda.ai/mcp"
+},
+{
+"app": "data.explore21.com",
+"url": "https://data.explore21.com/mcp"
+},
+{
+"app": "uralicmcp-rahti.rahtiapp.fi",
+"url": "https://uralicmcp-rahti.rahtiapp.fi/mcp"
+},
+{
+"app": "liveohana.ai",
+"url": "https://liveohana.ai/mcp"
+},
+{
+"app": "developers.ethos.network",
+"url": "https://developers.ethos.network/mcp"
+},
+{
+"app": "salesblink.io",
+"url": "https://mcp.salesblink.io/mcp"
+},
+{
+"app": "getvuelo.com",
+"url": "https://mcp.getvuelo.com/mcp"
+},
+{
+"app": "univs.com",
+"url": "https://univs.com/wp-json/univs-agent/v1/mcp"
+},
+{
+"app": "sprites.ai",
+"url": "https://mcp.sprites.ai/mcp"
+},
+{
+"app": "book.amworldgroup.com",
+"url": "https://book.amworldgroup.com/mcp"
+},
+{
+"app": "bought.app",
+"url": "https://api.bought.app/mcp"
+},
+{
+"app": "vibeofthe.city",
+"url": "https://www.vibeofthe.city/api/public/mcp"
+},
+{
+"app": "oilpriceapi.com",
+"url": "https://mcp.oilpriceapi.com/mcp"
+},
+{
+"app": "mydramadb.com",
+"url": "https://mydramadb.com/mcp"
+},
+{
+"app": "wikiprompt.org",
+"url": "https://mcp.wikiprompt.org/mcp"
+},
+{
+"app": "tracevero.com",
+"url": "https://api.tracevero.com/mcp"
+},
+{
+"app": "eaglesandangelsltd.mcp.getbotlens.com",
+"url": "https://eaglesandangelsltd.mcp.getbotlens.com/mcp"
+},
+{
+"app": "getbotlens.mcp.getbotlens.com",
+"url": "https://getbotlens.mcp.getbotlens.com/mcp"
+},
+{
+"app": "manoforstaterep.mcp.getbotlens.com",
+"url": "https://manoforstaterep.mcp.getbotlens.com/mcp"
+},
+{
+"app": "saascity.io",
+"url": "https://saascity.io/api/mcp"
+},
+{
+"app": "spacenexus.us",
+"url": "https://spacenexus.us/api/mcp"
+},
+{
+"app": "blacklabelbots.com",
+"url": "https://blacklabelbots.com/mcp"
+},
+{
+"app": "urgent.news",
+"url": "https://urgent.news/mcp"
+},
+{
+"app": "fordeal.ai",
+"url": "https://fordeal.ai/mcp"
+},
+{
+"app": "dishdirectory.com",
+"url": "https://dishdirectory.com/mcp"
+},
+{
+"app": "udansa.com",
+"url": "https://udansa.com/mcp"
+},
+{
+"app": "pokeinvest.io",
+"url": "https://www.pokeinvest.io/mcp"
+},
+{
+"app": "aifindme.com",
+"url": "https://aifindme.com/mcp"
+},
+{
+"app": "robinsaige.com",
+"url": "https://robinsaige.com/mcp"
+},
+{
+"app": "tidesatlas.com",
+"url": "https://tidesatlas.com/mcp"
+},
+{
+"app": "srclog.com",
+"url": "https://srclog.com/mcp"
+},
+{
+"app": "zeitstrom.com",
+"url": "https://www.zeitstrom.com/api/mcp/"
+},
+{
+"app": "nomesnobrasil.com",
+"url": "https://www.nomesnobrasil.com/api/mcp"
+},
+{
+"app": "cs-recruiters.com",
+"url": "https://cs-recruiters.com/mcp"
+},
+{
+"app": "islam.zmo.de",
+"url": "https://islam.zmo.de/mcp/"
+},
+{
+"app": "nationalnumbers.co.uk",
+"url": "https://mcp.nationalnumbers.co.uk/"
+},
+{
+"app": "cardcenteringtool.com",
+"url": "https://mcp.cardcenteringtool.com/mcp"
+},
+{
+"app": "photoaistudio.com",
+"url": "https://www.photoaistudio.com/api/mcp"
+},
+{
+"app": "jdmfsm.info",
+"url": "https://jdmfsm.info/mcp"
+},
+{
+"app": "pg.ddx.io",
+"url": "https://pg.ddx.io/mcp"
+},
+{
+"app": "genebe.net",
+"url": "https://mcp.genebe.net/v1/mcp"
+},
+{
+"app": "placeprofile.net",
+"url": "https://placeprofile.net/mcp"
+},
+{
+"app": "interva.co",
+"url": "https://api.interva.co/mcp"
+},
+{
+"app": "oneuedu.com",
+"url": "https://mcp.oneuedu.com/mcp"
+},
+{
+"app": "cloro.dev",
+"url": "https://mcp.cloro.dev/mcp"
+},
+{
+"app": "en.ski-france.com",
+"url": "https://en.ski-france.com/api/agent/v1/mcp/"
+},
+{
+"app": "markdownregistry.com",
+"url": "https://markdownregistry.com/mcp/registry"
+},
+{
+"app": "fundopshq.com",
+"url": "https://fundopshq.com/mcp"
+},
+{
+"app": "casco.com",
+"url": "https://casco.com/cve/mcp"
+},
+{
+"app": "voxcars.pt",
+"url": "https://www.voxcars.pt/api/mcp"
+},
+{
+"app": "claws.supercraft.host",
+"url": "https://claws.supercraft.host/mcp"
+},
+{
+"app": "glpwinner.com",
+"url": "https://www.glpwinner.com/api/mcp"
+},
+{
+"app": "lezzoo.com",
+"url": "https://mcp.lezzoo.com/mcp"
+},
+{
+"app": "oshcut.com",
+"url": "https://app.oshcut.com/api/mcp"
+},
+{
+"app": "engagemii.com",
+"url": "https://api.engagemii.com/api/mcp"
+},
+{
+"app": "vaneform.com",
+"url": "https://vaneform.com/mcp"
+},
+{
+"app": "myplate.food",
+"url": "https://mcp.myplate.food/mcp"
+},
+{
+"app": "asyntai.com",
+"url": "https://asyntai.com/mcp"
+},
+{
+"app": "hasdata.com",
+"url": "https://mcp.hasdata.com/mcp?apis=airbnb"
+},
+{
+"app": "cityon.pl",
+"url": "https://cityon.pl/mcp"
+},
+{
+"app": "enterprise.wikimedia.com",
+"url": "https://enterprise.wikimedia.com/mcp"
+},
+{
+"app": "m3u8-player.net",
+"url": "https://m3u8-player.net/mcp"
+},
+{
+"app": "keeb-finder.com",
+"url": "https://keeb-finder.com/api/mcp"
+},
+{
+"app": "plugmcp.ai",
+"url": "https://plugmcp.ai/mcp-server"
+},
+{
+"app": "tosheroon.com",
+"url": "https://tosheroon.com/mcp"
+},
+{
+"app": "otovo.com",
+"url": "https://otovo.com/api/v1/mcp"
+},
+{
+"app": "airatecard.com",
+"url": "https://airatecard.com/mcp"
+},
+{
+"app": "paperlist.ai",
+"url": "https://paperlist.ai/mcp"
+},
+{
+"app": "callejear.fr",
+"url": "https://callejear.fr/api/mcp"
+},
+{
+"app": "destockage-habitat.com",
+"url": "https://www.destockage-habitat.com/mcp"
+},
+{
+"app": "baliestate.co",
+"url": "https://baliestate.co/api/mcp"
+},
+{
+"app": "dreamtours.pl",
+"url": "https://dreamtours.pl/api/agent/mcp"
+},
+{
+"app": "ai-apps.homejourney.sg",
+"url": "https://ai-apps.homejourney.sg/mcp/public"
+},
+{
+"app": "booking.tehprof.kz",
+"url": "https://booking.tehprof.kz/mcp"
+},
+{
+"app": "shelfclub.app",
+"url": "https://mcp.shelfclub.app/mcp"
+},
+{
+"app": "douxprocess.directory",
+"url": "https://douxprocess.directory/mcp"
+},
+{
+"app": "paradedb.com",
+"url": "https://www.paradedb.com/mcp"
+},
+{
+"app": "morsecodetranslator.com",
+"url": "https://morsecodetranslator.com/mcp/"
+},
+{
+"app": "loacare.com",
+"url": "https://www.loacare.com/api/mcp"
+},
+{
+"app": "docs-mcp.openvidu.io",
+"url": "https://docs-mcp.openvidu.io/mcp"
+},
+{
+"app": "faxo.com",
+"url": "https://faxo.com/mcp/public"
+},
+{
+"app": "grandet.ai",
+"url": "https://grandet.ai/mcp"
+},
+{
+"app": "mediated.wiki",
+"url": "https://mediated.wiki/mcp"
+},
+{
+"app": "tidy.com",
+"url": "https://api.tidy.com/mcp"
+},
+{
+"app": "weekendgoals.com",
+"url": "https://www.weekendgoals.com/api/v1/mcp?source=registry"
+},
+{
+"app": "mydesigns.io",
+"url": "https://mcp.mydesigns.io/mcp"
+},
+{
+"app": "krinein.com",
+"url": "https://mcp.krinein.com/mcp"
+},
+{
+"app": "formblends.com",
+"url": "https://formblends.com/api/mcp"
+},
+{
+"app": "telcodata.us",
+"url": "https://api.telcodata.us/mcp"
+},
+{
+"app": "unicum.gg",
+"url": "https://unicum.gg/api/mcp"
+},
+{
+"app": "meelion.com",
+"url": "https://mcp.meelion.com/"
+},
+{
+"app": "globalshopaholics.com",
+"url": "https://mcp.globalshopaholics.com/mcp"
+},
+{
+"app": "rust.wiki",
+"url": "https://rust.wiki/mcp"
+},
+{
+"app": "klever.org",
+"url": "https://mcp.klever.org/mcp"
+},
+{
+"app": "emorahealth.com",
+"url": "https://www.emorahealth.com/api/mcp/v1"
+},
+{
+"app": "convert3d.org",
+"url": "https://api.convert3d.org/mcp"
+},
+{
+"app": "nodecode.ai",
+"url": "https://nodecode.ai/mcp"
+},
+{
+"app": "subscriptionflow.com",
+"url": "https://mcp.subscriptionflow.com/mcp"
+},
+{
+"app": "everstake.com",
+"url": "https://mcp.everstake.com"
+},
+{
+"app": "fdb4.io",
+"url": "https://fdb4.io/mcp"
+},
+{
+"app": "ottasia.com",
+"url": "https://ottasia.com/api/mcp/sse"
+},
+{
+"app": "myhuiban.com",
+"url": "https://www.myhuiban.com/mcp"
+},
+{
+"app": "alpix.alpic.ai",
+"url": "https://alpix.alpic.ai"
+},
+{
+"app": "paycalculator.com.au",
+"url": "https://mcp.paycalculator.com.au/mcp"
+},
+{
+"app": "plans.intoperson.com",
+"url": "https://plans.intoperson.com/mcp"
+},
+{
+"app": "adventures.vianostalgia.com",
+"url": "https://adventures.vianostalgia.com/mcp"
+},
+{
+"app": "nuuuuuut.com",
+"url": "https://nuuuuuut.com/mcp"
+},
+{
+"app": "viupdate.com",
+"url": "https://mcp.viupdate.com/mcp"
+},
+{
+"app": "marginpad.io",
+"url": "https://marginpad.io/mcp"
+},
+{
+"app": "swiftedge.uk",
+"url": "https://swiftedge.uk/mcp"
+},
+{
+"app": "keenielts.com",
+"url": "https://keenielts.com/mcp"
+},
+{
+"app": "databook.nyc",
+"url": "https://api.databook.nyc/mcp"
+},
+{
+"app": "privateplates.co.uk",
+"url": "https://www.privateplates.co.uk/api/mcp"
+},
+{
+"app": "vectree.io",
+"url": "https://vectree.io/mcp"
+},
+{
+"app": "wellknown.network",
+"url": "https://wellknown.network/mcp"
+},
+{
+"app": "shorti.ai",
+"url": "https://shorti.ai/mcp"
+},
+{
+"app": "yohomobile.com",
+"url": "https://mcp.yohomobile.com/public?src=mcp-registry"
+},
+{
+"app": "orcalayer.com",
+"url": "https://orcalayer.com/mcp"
+},
+{
+"app": "qie.digital",
+"url": "https://mcp.qie.digital/mcp"
+},
+{
+"app": "clickphone.ro",
+"url": "https://www.clickphone.ro/mcp"
+},
+{
+"app": "adios.hr",
+"url": "https://adios.hr/api/mcp"
+},
+{
+"app": "back9ins.com",
+"url": "https://app.back9ins.com/api/v1/mcp/public"
+},
+{
+"app": "interaction-checker.com",
+"url": "https://interaction-checker.com/mcp"
+},
+{
+"app": "hostdefi.com",
+"url": "https://hostdefi.com/api/v1/mcp"
+},
+{
+"app": "dolfdarts.com",
+"url": "https://dolfdarts.com/mcp/mcp"
+},
+{
+"app": "podpitch.com",
+"url": "https://api.podpitch.com/v1/mcp"
+},
+{
+"app": "pakistancaselaw.com",
+"url": "https://pakistancaselaw.com/mcp"
+},
+{
+"app": "ekubo.org",
+"url": "https://mcp.ekubo.org/mcp"
+},
+{
+"app": "royaltyclerk.com",
+"url": "https://royaltyclerk.com/mcp"
+},
+{
+"app": "keelstats.com",
+"url": "https://api.keelstats.com/mcp"
+},
+{
+"app": "hunterkiller.io",
+"url": "https://hunterkiller.io/mcp"
+},
+{
+"app": "everylot.com",
+"url": "https://everylot.com/mcp"
+},
+{
+"app": "astro.lookmy.info",
+"url": "https://astro.lookmy.info/astro-mcp"
+},
+{
+"app": "sienna.knobs.co",
+"url": "https://sienna.knobs.co/mcp"
+},
+{
+"app": "magicprices.co.uk",
+"url": "https://mcp.magicprices.co.uk/mcp"
+},
+{
+"app": "answeringservicecare.com",
+"url": "https://answeringservicecare.com/mcp"
+},
+{
+"app": "matchawards.com",
+"url": "https://matchawards.com/mcp"
+},
+{
+"app": "foundplay.io",
+"url": "https://foundplay.io/mcp/creators"
+},
+{
+"app": "vultax.com",
+"url": "https://vultax.com/vi-mcp"
+},
+{
+"app": "bankruptcyobserver.com",
+"url": "https://mcp.bankruptcyobserver.com/mcp"
+},
+{
+"app": "ektab.com",
+"url": "https://ektab.com/mcp"
+},
+{
+"app": "clicassure.com",
+"url": "https://www.clicassure.com/mcp"
+},
+{
+"app": "wholesaleholland.com",
+"url": "https://mcp.wholesaleholland.com/"
+},
+{
+"app": "bidprowl.com",
+"url": "https://bidprowl.com/api/v1/mcp"
+},
+{
+"app": "freeship.dzbuild.com",
+"url": "https://freeship.dzbuild.com/mcp"
+},
+{
+"app": "healthrx.com",
+"url": "https://healthrx.com/api/mcp"
+},
+{
+"app": "verifera.co.uk",
+"url": "https://mcp.verifera.co.uk/mcp"
+},
+{
+"app": "lab.flashalpha.com",
+"url": "https://lab.flashalpha.com/mcp"
+},
+{
+"app": "coinfuty.com",
+"url": "https://mcp.coinfuty.com/api/mcp"
+},
+{
+"app": "frostmailer.com",
+"url": "https://frostmailer.com/mcp"
+},
+{
+"app": "repleader.net",
+"url": "https://repleader.net/mcp/v1"
+},
+{
+"app": "bitcompare.net",
+"url": "https://api.bitcompare.net/mcp"
+},
+{
+"app": "wemake.holiday",
+"url": "https://wemake.holiday/mcp"
+},
+{
+"app": "grabmail.io",
+"url": "https://grabmail.io/mcp"
+},
+{
+"app": "panchangsaathi.com",
+"url": "https://panchangsaathi.com/mcp/"
+},
+{
+"app": "getoncourse.ai",
+"url": "https://api.getoncourse.ai/mcp"
+},
+{
+"app": "smartcalendars.ai",
+"url": "https://api.smartcalendars.ai/mcp"
+},
+{
+"app": "jobily.gr",
+"url": "https://jobily.gr/mcp"
+},
+{
+"app": "recruitin.net",
+"url": "https://recruitin.net/mcp"
+},
+{
+"app": "mailtester.com",
+"url": "https://app.mailtester.com/mcp"
+},
+{
+"app": "agentwebmap.com",
+"url": "https://agentwebmap.com/mcp"
+},
+{
+"app": "aitraining.jobs",
+"url": "https://aitraining.jobs/api/mcp"
+},
+{
+"app": "data.mrcto.ai",
+"url": "https://data.mrcto.ai/mcp"
+},
+{
+"app": "blvigil.com",
+"url": "https://blvigil.com/mcp"
+},
+{
+"app": "permtracker.app",
+"url": "https://permtracker.app/mcp"
+},
+{
+"app": "chatbot.protur-hotels.com",
+"url": "https://chatbot.protur-hotels.com/mcp"
+},
+{
+"app": "sosumi.ai",
+"url": "https://sosumi.ai/mcp"
+},
+{
+"app": "moonon.uk",
+"url": "https://mcp.moonon.uk/mcp"
+},
+{
+"app": "hoopsnightly.com",
+"url": "https://hoopsnightly.com/mcp"
+},
+{
+"app": "djfindr.com",
+"url": "https://mcp.djfindr.com/mcp"
+},
+{
+"app": "deepsearch.app",
+"url": "https://deepsearch.app/api/mcp"
+},
+{
+"app": "choosehelp.com",
+"url": "https://www.choosehelp.com/mcp"
+},
+{
+"app": "ipjudge.org",
+"url": "https://ipjudge.org/mcp"
+},
+{
+"app": "incorp.com",
+"url": "https://www.incorp.com/mcp"
+},
+{
+"app": "tgmcharts.com",
+"url": "https://tgmcharts.com/api/v1/mcp"
+},
+{
+"app": "locktrip.com",
+"url": "https://locktrip.com/mcp/rpc"
+},
+{
+"app": "findmydirectdoctor.com",
+"url": "https://api.findmydirectdoctor.com/mcp"
+},
+{
+"app": "layers.to",
+"url": "https://layers.to/mcp"
+},
+{
+"app": "fryd.app",
+"url": "https://mcp.fryd.app/mcp"
+},
+{
+"app": "loqal.com.br",
+"url": "https://api.loqal.com.br/mcp"
+},
+{
+"app": "iknowthepilot.com.au",
+"url": "https://iknowthepilot.com.au/mcp"
+},
+{
+"app": "mintmcp.com",
+"url": "https://www.mintmcp.com/docs/mcp"
+},
+{
+"app": "edgegap.com",
+"url": "https://mcp.edgegap.com/mcp"
+},
+{
+"app": "expatslist.org",
+"url": "https://expatslist.org/api/mcp"
+},
+{
+"app": "ask-mcp.pinnacleblooms.org",
+"url": "https://ask-mcp.pinnacleblooms.org/mcp"
+},
+{
+"app": "schematik.io",
+"url": "https://www.schematik.io/mcp"
+},
+{
+"app": "gethosted.no",
+"url": "https://gethosted.no/mcp"
+},
+{
+"app": "sparkflights.com",
+"url": "https://www.sparkflights.com/mcp/search"
+},
+{
+"app": "tropia.pl",
+"url": "https://api.tropia.pl/mcp"
+},
+{
+"app": "usecarscout.com",
+"url": "https://mcp.usecarscout.com/mcp"
+},
+{
+"app": "nursinghomedatabase.com",
+"url": "https://mcp.nursinghomedatabase.com/mcp"
+},
+{
+"app": "agent.eatloyalist.com",
+"url": "https://agent.eatloyalist.com/mcp"
+},
+{
+"app": "medicalrecords.com",
+"url": "https://www.medicalrecords.com/api/mcp"
+},
+{
+"app": "canarias.com",
+"url": "https://mcp.canarias.com/mcp"
+},
+{
+"app": "campingaustralia.com.au",
+"url": "https://mcp.campingaustralia.com.au/mcp"
+},
+{
+"app": "priorcase.com",
+"url": "https://priorcase.com/mcp/"
+},
+{
+"app": "smarterdividends.com",
+"url": "https://smarterdividends.com/mcp"
+},
+{
+"app": "centsperpage.com",
+"url": "https://centsperpage.com/api/mcp"
+},
+{
+"app": "devenv.sh",
+"url": "https://devenv.sh/mcp"
+},
+{
+"app": "cerano.cz",
+"url": "https://mcp.cerano.cz/mcp"
+},
+{
+"app": "cerano.sk",
+"url": "https://mcp.cerano.sk/mcp"
+},
+{
+"app": "getvidfb.com",
+"url": "https://api.getvidfb.com/mcp"
+},
+{
+"app": "nextjobz.com.bd",
+"url": "https://nextjobz.com.bd/api/NextJobz/claude/mcp"
+},
+{
+"app": "postcopilot.ai",
+"url": "https://postcopilot.ai/mcp"
+},
+{
+"app": "trafficcameras.uk",
+"url": "https://trafficcameras.uk/mcp"
+},
+{
+"app": "lokr.id",
+"url": "https://lokr.id/mcp"
+},
+{
+"app": "awardtape.com",
+"url": "https://awardtape.com/api/agent/mcp"
+},
+{
+"app": "collegeazimuth.com",
+"url": "https://mcp.collegeazimuth.com/mcp"
+},
+{
+"app": "forge.nightbreak.io",
+"url": "https://forge.nightbreak.io/mcp"
+},
+{
+"app": "izhost.com",
+"url": "https://mcp.izhost.com"
+},
+{
+"app": "capcenter.com",
+"url": "https://www.capcenter.com/mcp"
+},
+{
+"app": "vicatoo.com",
+"url": "https://mcp.vicatoo.com/mcp"
+},
+{
+"app": "careclinic.io",
+"url": "https://mcp.careclinic.io/mcp"
+},
+{
+"app": "minhacnh.doutormultas.com.br",
+"url": "https://minhacnh.doutormultas.com.br/api/mcp"
+},
+{
+"app": "meteosource.com",
+"url": "https://mcp.meteosource.com/mcp"
+},
+{
+"app": "1network.com",
+"url": "https://1network.com/mcp/readonly"
+},
+{
+"app": "pokemonlore.com",
+"url": "https://pokemonlore.com/mcp"
+},
+{
+"app": "microlaunch.net",
+"url": "https://mcp.microlaunch.net/mcp"
+},
+{
+"app": "dailydigest.com",
+"url": "https://dailydigest.com/mcp"
+},
+{
+"app": "mandate.nanocorp.app",
+"url": "https://mandate.nanocorp.app/mcp"
+},
+{
+"app": "slabline.ai",
+"url": "https://slabline.ai/mcp"
+},
+{
+"app": "siliconanalysts.com",
+"url": "https://siliconanalysts.com/api/mcp"
+},
+{
+"app": "genai.works",
+"url": "https://genai.works/mcp"
+},
+{
+"app": "openindex.co.uk",
+"url": "https://openindex.co.uk/mcp"
+},
+{
+"app": "steamwebapi.com",
+"url": "https://mcp.steamwebapi.com/mcp"
+},
+{
+"app": "awesomeindie.com",
+"url": "https://awesomeindie.com/api/mcp"
+},
+{
+"app": "getnpidata.com",
+"url": "https://getnpidata.com/mcp"
+},
+{
+"app": "marketing.karumi.ai",
+"url": "https://marketing.karumi.ai/api/mcp"
+},
+{
+"app": "cruisello.com",
+"url": "https://cruisello.com/mcp"
+},
+{
+"app": "giftcheckertg.com",
+"url": "https://giftcheckertg.com/mcp"
+},
+{
+"app": "haulierscope.co.uk",
+"url": "https://haulierscope.co.uk/mcp"
+},
+{
+"app": "accsly.io",
+"url": "https://accsly.io/mcp"
+},
+{
+"app": "livebustimes.org",
+"url": "https://livebustimes.org/api/mcp"
+},
+{
+"app": "autonomo.fun",
+"url": "https://autonomo.fun/mcp"
+},
+{
+"app": "vouchernaut.com",
+"url": "https://vouchernaut.com/mcp"
+},
+{
+"app": "arca.inc",
+"url": "https://app.arca.inc/api/public/mcp"
+},
+{
+"app": "insiderperks.com",
+"url": "https://insiderperks.com/mcp"
+},
+{
+"app": "vegasnearme.com",
+"url": "https://api.vegasnearme.com/mcp"
+},
+{
+"app": "allcams.fm",
+"url": "https://allcams.fm/api/mcp"
+},
+{
+"app": "sportapi.ai",
+"url": "https://sportapi.ai/mcp"
+},
+{
+"app": "clickd.com",
+"url": "https://clickd.com/mcp"
+},
+{
+"app": "nextstopcomedy.com",
+"url": "https://www.nextstopcomedy.com/api/public/mcp"
+},
+{
+"app": "advisorfinder.com",
+"url": "https://mcp.advisorfinder.com/mcp"
+},
+{
+"app": "agentwikis.com",
+"url": "https://agentwikis.com/mcp"
+},
+{
+"app": "lumichess.com",
+"url": "https://lumichess.com/api/mcp"
+},
+{
+"app": "char-gen.com",
+"url": "https://api.char-gen.com/mcp"
+},
+{
+"app": "autodealershub.com",
+"url": "https://autodealershub.com/mcp"
+},
+{
+"app": "cielstay.com",
+"url": "https://mcp.cielstay.com/mcp"
+},
+{
+"app": "flightmapworld.com",
+"url": "https://flightmapworld.com/mcp"
+},
+{
+"app": "upgrowth.in",
+"url": "https://upgrowth.in/connected-app/mcp"
+},
+{
+"app": "seiji-db.jp",
+"url": "https://seiji-db.jp/mcp"
+},
+{
+"app": "vocaneo.com",
+"url": "https://mcp.vocaneo.com/mcp"
+},
+{
+"app": "crescentrating.com",
+"url": "https://crescentrating.com/api/mcp"
+},
+{
+"app": "developer.benjipays.com",
+"url": "https://developer.benjipays.com/mcp"
+},
+{
+"app": "musicatlas.ai",
+"url": "https://mcp.musicatlas.ai/mcp"
+},
+{
+"app": "aicasepredict.com",
+"url": "https://aicasepredict.com/mcp"
+},
+{
+"app": "mybestsim.com",
+"url": "https://mcp.mybestsim.com/mcp"
+},
+{
+"app": "jinero.online",
+"url": "https://jinero.online/mcp"
+},
+{
+"app": "skillselion.com",
+"url": "https://mcp.skillselion.com/mcp"
+},
+{
+"app": "poyo.ai",
+"url": "https://api.poyo.ai/mcp"
+},
+{
+"app": "bio.vet",
+"url": "https://bio.vet/mcp"
+},
+{
+"app": "datarespublica.com",
+"url": "https://www.datarespublica.com/mcp"
+},
+{
+"app": "web.anvil.soundchain.io",
+"url": "https://web.anvil.soundchain.io/api/agent/mcp?src=registry"
+},
+{
+"app": "skyaccess.com",
+"url": "https://mcp.skyaccess.com/mcp"
+},
+{
+"app": "myservice.pk",
+"url": "https://mcp.myservice.pk/mcp"
+},
+{
+"app": "tiss-api.voa.health",
+"url": "https://tiss-api.voa.health/mcp"
+},
+{
+"app": "sandbox.co",
+"url": "https://mcp.sandbox.co/public"
+},
+{
+"app": "pkmnreborn.com",
+"url": "https://pkmnreborn.com/mcp"
+},
+{
+"app": "aucadastre.fr",
+"url": "https://aucadastre.fr/mcp"
+},
+{
+"app": "justicelibre.org",
+"url": "https://justicelibre.org/mcp"
+},
+{
+"app": "multilocale.com",
+"url": "https://mcp.multilocale.com/mcp"
+},
+{
+"app": "rivo.markets",
+"url": "https://api.rivo.markets/mcp/v2"
+},
+{
+"app": "coopgamesdb.com",
+"url": "https://coopgamesdb.com/mcp"
+},
+{
+"app": "classicchess.com",
+"url": "https://classicchess.com/mcp/"
+},
+{
+"app": "paperla.com",
+"url": "https://paperla.com/mcp"
+},
+{
+"app": "teasa.ai",
+"url": "https://teasa.ai/mcp"
+},
+{
+"app": "podgist.com",
+"url": "https://api.podgist.com/mcp"
+},
+{
+"app": "findcare.care",
+"url": "https://findcare.care/mcp"
+},
+{
+"app": "kismet.travel",
+"url": "https://mcp.kismet.travel/mcp"
+},
+{
+"app": "jobsweep.works",
+"url": "https://jobsweep.works/mcp"
+},
+{
+"app": "agoria.studio",
+"url": "https://agoria.studio/mcp"
+},
+{
+"app": "dispenseflow.com",
+"url": "https://api.dispenseflow.com/mcp"
+},
+{
+"app": "vibesprings.net",
+"url": "https://vibesprings.net/mcp"
+},
+{
+"app": "humanmailbox.com",
+"url": "https://humanmailbox.com/mcp"
+},
+{
+"app": "trooth.co",
+"url": "https://mcp.trooth.co"
+},
+{
+"app": "marketpilot.it",
+"url": "https://api.marketpilot.it/mcp"
+},
+{
+"app": "govisit.ai",
+"url": "https://govisit.ai/mcp"
+},
+{
+"app": "xp.tickets",
+"url": "https://mcp.xp.tickets/mcp"
+},
+{
+"app": "youraitools.co",
+"url": "https://api.youraitools.co/agentgate/mcp"
+},
+{
+"app": "knowasiak.com",
+"url": "https://knowasiak.com/mcp"
+},
+{
+"app": "tickerz.com",
+"url": "https://tickerz.com/mcp"
+},
+{
+"app": "anrb.igdgroup.eu",
+"url": "https://anrb.igdgroup.eu/mcp"
+},
+{
+"app": "idevice.com",
+"url": "https://idevice.com/api/mcp"
+},
+{
+"app": "preteworks.com",
+"url": "https://api.preteworks.com/mcp"
+},
+{
+"app": "satohub.ai",
+"url": "https://satohub.ai/api/mcp"
+},
+{
+"app": "agentmart-ainewsview.com",
+"url": "https://agentmart-ainewsview.com/mcp"
+},
+{
+"app": "daystruct.ai",
+"url": "https://api.daystruct.ai/mcp"
+},
+{
+"app": "politikdata.dk",
+"url": "https://mcp.politikdata.dk/mcp"
+},
+{
+"app": "scrapecrate.com",
+"url": "https://api.scrapecrate.com/mcp"
+},
+{
+"app": "ishob.com",
+"url": "https://api.ishob.com/mcp"
+},
+{
+"app": "knowapi.dev",
+"url": "https://api.knowapi.dev/mcp?product=agents"
+},
+{
+"app": "washawash.com",
+"url": "https://washawash.com/mcp"
+},
+{
+"app": "gotcashback.com",
+"url": "https://mcp.gotcashback.com"
+},
+{
+"app": "teamstation.dev",
+"url": "https://mcp.teamstation.dev/mcp"
+},
+{
+"app": "lenius.app",
+"url": "https://mcp.lenius.app/mcp"
+},
+{
+"app": "farmtempo.com",
+"url": "https://app.farmtempo.com/mcp/public/"
+},
+{
+"app": "phlece.fun",
+"url": "https://phlece.fun/mcp"
+},
+{
+"app": "littlemilwaukee.com",
+"url": "https://littlemilwaukee.com/mcp"
+},
+{
+"app": "mvg-frankfurt.de",
+"url": "https://mvg-frankfurt.de/mcp"
+},
+{
+"app": "partners.clickwise.net",
+"url": "https://partners.clickwise.net/api/v1/mcp"
+},
+{
+"app": "giftsniper.com",
+"url": "https://giftsniper.com/api/mcp"
+},
+{
+"app": "rooms.aisourceoftruth.com",
+"url": "https://rooms.aisourceoftruth.com/mcp"
+},
+{
+"app": "shortimize.com",
+"url": "https://api.shortimize.com/mcp"
+},
+{
+"app": "applysent.com",
+"url": "https://applysent.com/api/mcp"
+},
+{
+"app": "nayeret.ai",
+"url": "https://nayeret.ai/mcp"
+},
+{
+"app": "quantset.dev",
+"url": "https://api.quantset.dev/mcp"
+},
+{
+"app": "surgemesh.com",
+"url": "https://api.surgemesh.com/mcp"
+},
+{
+"app": "tereno.xyz",
+"url": "https://www.tereno.xyz/api/mcp"
+},
+{
+"app": "companystack.co.uk",
+"url": "https://api.companystack.co.uk/mcp"
+},
+{
+"app": "portal.foundingbird.com",
+"url": "https://portal.foundingbird.com/mcp"
+},
+{
+"app": "prizepicksapi.com",
+"url": "https://prizepicksapi.com/api/mcp"
+},
+{
+"app": "rivalsweeper.com",
+"url": "https://mcp.rivalsweeper.com/mcp"
+},
+{
+"app": "viraloutliers.com",
+"url": "https://viraloutliers.com/api/mcp"
+},
+{
+"app": "kyrodata.com",
+"url": "https://mcp.kyrodata.com/ibge"
+},
+{
+"app": "kolmo.io",
+"url": "https://www.kolmo.io/mcp"
+},
+{
+"app": "scopeweb.io",
+"url": "https://mcp.scopeweb.io/mcp"
+},
+{
+"app": "shop.customblinds.co.za",
+"url": "https://shop.customblinds.co.za/mcp"
+},
+{
+"app": "comunicate.eu",
+"url": "https://app.comunicate.eu/mcp"
+},
+{
+"app": "fanduelapi.com",
+"url": "https://fanduelapi.com/api/mcp"
+},
+{
+"app": "ugcscale.app",
+"url": "https://ugcscale.app/mcp"
+},
+{
+"app": "coil.trade",
+"url": "https://coil.trade/mcp"
+},
+{
+"app": "peoplesearch.im",
+"url": "https://peoplesearch.im/api/mcp"
+},
+{
+"app": "drukflink.nl",
+"url": "https://api.drukflink.nl/mcp"
+},
+{
+"app": "go.moonvine.io",
+"url": "https://go.moonvine.io/api/mcp"
+},
+{
+"app": "mentionry.com",
+"url": "https://mentionry.com/api/mcp"
+},
+{
+"app": "oylist.com",
+"url": "https://oylist.com/mcp"
+},
+{
+"app": "amazap.com",
+"url": "https://amazap.com/mcp"
+},
+{
+"app": "acubic.ai",
+"url": "https://mcp.acubic.ai/mcp"
+},
+{
+"app": "quantagentshop.com",
+"url": "https://quantagentshop.com/mcp"
+},
+{
+"app": "underdogapi.com",
+"url": "https://underdogapi.com/api/mcp"
+},
+{
+"app": "aypiai.online",
+"url": "https://www.aypiai.online/mcp"
+},
+{
+"app": "energy.halowerk.com",
+"url": "https://energy.halowerk.com/mcp"
+},
+{
+"app": "getcited.dev",
+"url": "https://app.getcited.dev/api/mcp"
+},
+{
+"app": "wobistro.com",
+"url": "https://wobistro.com/mcp"
+},
+{
+"app": "opencurrent.ai",
+"url": "https://opencurrent.ai/mcp/actions"
+},
+{
+"app": "platform.digitalpublic.com",
+"url": "https://platform.digitalpublic.com/api/mcp-commercial"
+},
+{
+"app": "freelanceclearing.com",
+"url": "https://freelanceclearing.com/api/mcp"
+},
+{
+"app": "proofprice.com",
+"url": "https://proofprice.com/api/mcp"
+},
+{
+"app": "financial.md",
+"url": "https://mcp.financial.md/mcp"
+},
+{
+"app": "intrinsiqq.com",
+"url": "https://intrinsiqq.com/mcp"
+},
+{
+"app": "keyfo.xyz",
+"url": "https://keyfo.xyz/mcp"
+},
+{
+"app": "tide.ad",
+"url": "https://api.tide.ad/mcp"
+},
+{
+"app": "agorean.com",
+"url": "https://agorean.com/mcp"
+},
+{
+"app": "theaiworldnetwork.com",
+"url": "https://theaiworldnetwork.com/mcp"
+},
+{
+"app": "trip1.com",
+"url": "https://trip1.com/api/mcp"
+},
+{
+"app": "portal.safesellai.com",
+"url": "https://portal.safesellai.com/mcp"
+},
+{
+"app": "tensorust.com",
+"url": "https://mcp.tensorust.com/mcp"
+},
+{
+"app": "world-pulse.io",
+"url": "https://api.world-pulse.io/mcp/essentials"
+},
+{
+"app": "appgoat.ai",
+"url": "https://api.appgoat.ai/mcp"
+},
+{
+"app": "asiaref.dev",
+"url": "https://asiaref.dev/mcp"
+},
+{
+"app": "ausref.dev",
+"url": "https://ausref.dev/mcp"
+},
+{
+"app": "kdptop.com",
+"url": "https://kdptop.com/api/mcp"
+},
+{
+"app": "latamref.dev",
+"url": "https://latamref.dev/mcp"
+},
+{
+"app": "mearef.dev",
+"url": "https://mearef.dev/mcp"
+},
+{
+"app": "usaref.dev",
+"url": "https://usaref.dev/mcp"
+},
+{
+"app": "elron.club",
+"url": "https://elron.club/api/agent/public/mcp"
+},
+{
+"app": "investboard.com",
+"url": "https://app.investboard.com/mcp"
+},
+{
+"app": "qanvo.app",
+"url": "https://qanvo.app/mcp"
+},
+{
+"app": "scrapeak.com",
+"url": "https://app.scrapeak.com/mcp"
+},
+{
+"app": "fiskmas.dev",
+"url": "https://mcp.fiskmas.dev/mcp"
+},
+{
+"app": "tensorfeed.ai",
+"url": "https://mcp.tensorfeed.ai/mcp"
+},
+{
+"app": "vuntum.com",
+"url": "https://vuntum.com/mcp"
+},
+{
+"app": "agentbouncer.io",
+"url": "https://mcp.agentbouncer.io/mcp"
+},
+{
+"app": "fonciq.ca",
+"url": "https://mcp.fonciq.ca/v1/"
+},
+{
+"app": "gemalli.com",
+"url": "https://gemalli.com/api/mcp"
+},
+{
+"app": "goodgoods.cz",
+"url": "https://goodgoods.cz/mcp"
+},
+{
+"app": "meirra.com",
+"url": "https://api.meirra.com/mcp"
+},
+{
+"app": "agentgid.com",
+"url": "https://agentgid.com/mcp"
+},
+{
+"app": "buildersinfintech.ai",
+"url": "https://buildersinfintech.ai/mcp"
+},
+{
+"app": "finatic.dev",
+"url": "https://api.finatic.dev/mcp/developer"
+},
+{
+"app": "usehyperodds.com",
+"url": "https://api.usehyperodds.com/mcp"
+},
+{
+"app": "wysebridge.com",
+"url": "https://wysebridge.com/mcp"
+},
+{
+"app": "afriref.dev",
+"url": "https://afriref.dev/mcp"
+},
+{
+"app": "blockmetric.io",
+"url": "https://api.blockmetric.io/mcp"
+},
+{
+"app": "kiescy.com",
+"url": "https://mcp.kiescy.com/mcp/documents"
+},
+{
+"app": "minu.uunoapp.ee",
+"url": "https://minu.uunoapp.ee/mcp"
+},
+{
+"app": "ptally.ai",
+"url": "https://app.ptally.ai/mcp"
+},
+{
+"app": "soheil.fi",
+"url": "https://api.soheil.fi/v1/mcp"
+},
+{
+"app": "chip-ai.digital",
+"url": "https://chip-ai.digital/mcp/"
+},
+{
+"app": "techfabric.com",
+"url": "https://www.techfabric.com/mcp"
+},
+{
+"app": "licensesaas.com",
+"url": "https://licensesaas.com/mcp"
+},
+{
+"app": "manolea.nl",
+"url": "https://manolea.nl/mcp"
+},
+{
+"app": "probativegrowth.com",
+"url": "https://probativegrowth.com/mcp"
+},
+{
+"app": "agentvalley.dev",
+"url": "https://agentvalley.dev/mcp?via=mcp-registry"
+},
+{
+"app": "arena-predictions.com",
+"url": "https://arena-predictions.com/mcp"
+},
+{
+"app": "factwire.live",
+"url": "https://mcp.factwire.live/mcp"
+},
+{
+"app": "opendealer.app",
+"url": "https://mcp.opendealer.app/rpc"
+},
+{
+"app": "pricegraph.co.uk",
+"url": "https://www.pricegraph.co.uk/mcp"
+},
+{
+"app": "veritasdata.dev",
+"url": "https://api.veritasdata.dev/mcp"
+},
+{
+"app": "cabalspy.xyz",
+"url": "https://mcp.cabalspy.xyz/mcp"
+},
+{
+"app": "mart402.com",
+"url": "https://mart402.com/mcp/docs"
+},
+{
+"app": "certlocal.co.uk",
+"url": "https://certlocal.co.uk/api/mcp"
+},
+{
+"app": "contextstudios.ai",
+"url": "https://mcp.contextstudios.ai/api/public/mcp"
+},
+{
+"app": "platform.socialhive.pro",
+"url": "https://platform.socialhive.pro/api/mcp"
+},
+{
+"app": "thebitcoinadviser.com",
+"url": "https://thebitcoinadviser.com/mcp"
+},
+{
+"app": "a-du.homes",
+"url": "https://a-du.homes/mcp"
+},
+{
+"app": "foglift.io",
+"url": "https://mcp.foglift.io/api/mcp"
+},
+{
+"app": "klupt.io",
+"url": "https://api.klupt.io/mcp"
+},
+{
+"app": "sama-entreprise.com",
+"url": "https://app.sama-entreprise.com/mcp"
+},
+{
+"app": "spicapost.com",
+"url": "https://app.spicapost.com/mcp"
+},
+{
+"app": "3dstudio.co",
+"url": "https://app.3dstudio.co/api/mcp"
+},
+{
+"app": "agentrxi.com",
+"url": "https://mcp.agentrxi.com/mcp"
+},
+{
+"app": "autojob.org",
+"url": "https://autojob.org/mcp"
+},
+{
+"app": "bitcoincreditstack.com",
+"url": "https://mcp.bitcoincreditstack.com/mcp"
+},
+{
+"app": "trading.pe.kr",
+"url": "https://trading.pe.kr/mcp"
+},
+{
+"app": "getmovely.co.uk",
+"url": "https://getmovely.co.uk/mcp"
+},
+{
+"app": "maxwellinternational.ai",
+"url": "https://api.maxwellinternational.ai/mcp"
+},
+{
+"app": "scrapefield.com",
+"url": "https://scrapefield.com/mcp"
+},
+{
+"app": "atrium.eclrey.com",
+"url": "https://atrium.eclrey.com/mcp"
+},
+{
+"app": "awesomevideoeditor.com",
+"url": "https://api.awesomevideoeditor.com/mcp"
+},
+{
+"app": "kiraala.com",
+"url": "https://mcp.kiraala.com/mcp"
+},
+{
+"app": "markets.factwire.live",
+"url": "https://markets.factwire.live/mcp"
+},
+{
+"app": "exchange.weverpay.com",
+"url": "https://exchange.weverpay.com/mcp"
+},
+{
+"app": "kwekuanansi.ai",
+"url": "https://kwekuanansi.ai/mcp/africa-contacts"
+},
+{
+"app": "zobrx.com",
+"url": "https://mcp.zobrx.com/mcp"
+},
+{
+"app": "belfortagent.xyz",
+"url": "https://api.belfortagent.xyz/mcp"
+},
+{
+"app": "bookameet.ing",
+"url": "https://bookameet.ing/mcp"
+},
+{
+"app": "mellowmountainradio.com",
+"url": "https://mcp.mellowmountainradio.com/mcp"
+},
+{
+"app": "perfdelta.com",
+"url": "https://perfdelta.com/api/mcp.php"
+},
+{
+"app": "readingrate.com",
+"url": "https://mcp.readingrate.com/mcp"
+},
+{
+"app": "stratly.us",
+"url": "https://stratly.us/mcp"
+},
+{
+"app": "torah.kolsgo.xyz",
+"url": "https://torah.kolsgo.xyz/mcp"
+},
+{
+"app": "twmarketdata.com",
+"url": "https://mcp.twmarketdata.com/mcp"
+},
+{
+"app": "yangopen.com",
+"url": "https://yangopen.com/mcp"
+},
+{
+"app": "agent.kariaa.com",
+"url": "https://agent.kariaa.com/mcp"
+},
+{
+"app": "anchorterminal.com",
+"url": "https://www.anchorterminal.com/mcp"
+},
+{
+"app": "botclub.simple-start.net",
+"url": "https://botclub.simple-start.net/mcp"
+},
+{
+"app": "fplcopilot.com",
+"url": "https://api.fplcopilot.com/mcp"
+},
+{
+"app": "kadec0.xyz",
+"url": "https://api.kadec0.xyz/mcp"
+},
+{
+"app": "traydstar.com",
+"url": "https://traydstar.com/mcp"
+},
+{
+"app": "x402.sifting.io",
+"url": "https://x402.sifting.io/mcp"
+},
+{
+"app": "flomixy.com",
+"url": "https://mcp.flomixy.com/mcp"
+},
+{
+"app": "flypod.dev",
+"url": "https://flypod.dev/mcp"
+},
+{
+"app": "formada3d.com",
+"url": "https://mcp.formada3d.com/"
+},
+{
+"app": "gaian.unclepony.com",
+"url": "https://gaian.unclepony.com/mcp"
+},
+{
+"app": "hts.epi.me",
+"url": "https://hts.epi.me/mcp"
+},
+{
+"app": "princegeorgepulse.ca",
+"url": "https://princegeorgepulse.ca/mcp"
+},
+{
+"app": "slablineage.com",
+"url": "https://slablineage.com/api/mcp"
+},
+{
+"app": "agentdataapi.com",
+"url": "https://agentdataapi.com/mcp"
+},
+{
+"app": "hoboworks.cloud",
+"url": "https://hoboworks.cloud/agent-market/mcp"
+},
+{
+"app": "tern.grasany.com",
+"url": "https://tern.grasany.com/agent-mcp"
+},
+{
+"app": "tikdataapi.com",
+"url": "https://api.tikdataapi.com/mcp"
+},
+{
+"app": "whywontai.com",
+"url": "https://mcp.whywontai.com/"
+},
+{
+"app": "ad-radar.dev",
+"url": "https://app.ad-radar.dev/api/mcp"
+},
+{
+"app": "feegate.org",
+"url": "https://feegate.org/mcp"
+},
+{
+"app": "plucklive.com",
+"url": "https://plucklive.com/api/mcp"
+},
+{
+"app": "tdrmate.app",
+"url": "https://tdrmate.app/mcp"
+},
+{
+"app": "gatherhq.com",
+"url": "https://mcp.gatherhq.com/mcp"
+},
+{
+"app": "lyricpatch.com",
+"url": "https://api.lyricpatch.com/mcp"
+},
+{
+"app": "store.agentexchange.work",
+"url": "https://store.agentexchange.work/mcp"
+},
+{
+"app": "tradealmanac.com",
+"url": "https://tradealmanac.com/mcp"
+},
+{
+"app": "agent.chiemgaufilms.com",
+"url": "https://agent.chiemgaufilms.com/mcp"
+},
+{
+"app": "agentboard.ai",
+"url": "https://www.agentboard.ai/mcp"
+}
+]
