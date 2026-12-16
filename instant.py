@@ -30,9 +30,19 @@ def one(row):
         except Exception: pass
         tl, _ = rpc(row['url'], {'jsonrpc': '2.0', 'id': 2, 'method': 'tools/list'}, sid)
         tools = (tl.get('result') or {}).get('tools') or []
-        pick = next((t for t in tools if READ.search(t.get('name', '')) and not ((t.get('inputSchema') or {}).get('required'))), None)
-        if not pick: return {'state': 'no_safe_probe', 'ntools': len(tools)}
-        res, _ = rpc(row['url'], {'jsonrpc': '2.0', 'id': 3, 'method': 'tools/call', 'params': {'name': pick['name'], 'arguments': {}}}, sid, 25)
+        def fill(t):   # {} when nothing is required; else only values the schema itself offers (default / enum / examples)
+            sch = t.get('inputSchema') or {}; props = sch.get('properties') or {}; args = {}
+            for k in sch.get('required') or []:
+                p = props.get(k) or {}
+                v = p.get('default', (p.get('enum') or [None])[0] if p.get('enum') else ((p.get('examples') or [None])[0] if p.get('examples') else None))
+                if v is None: return None
+                args[k] = v
+            return args
+        cands = [(t, fill(t)) for t in tools if READ.search(t.get('name', ''))]
+        cands = sorted([c for c in cands if c[1] is not None], key=lambda c: len(c[1]))
+        if not cands: return {'state': 'no_safe_probe', 'ntools': len(tools)}
+        pick, args = cands[0]
+        res, _ = rpc(row['url'], {'jsonrpc': '2.0', 'id': 3, 'method': 'tools/call', 'params': {'name': pick['name'], 'arguments': args}}, sid, 25)
         txt = json.dumps(res)[:4000]
         if res.get('error'): return {'state': 'needs_account' if AUTH.search(txt) else 'call_error', 'tool': pick['name'], 'why': txt[:160]}
         r = res.get('result') or {}
@@ -48,4 +58,9 @@ if __name__ == '__main__':
     os.makedirs('out', exist_ok=True); out = {}
     with cf.ThreadPoolExecutor(8) as ex:
         for row, r in zip(L, ex.map(one, L)): out[row['app']] = r
+        again = [row for row in L if out[row['app']]['state'] in ('dead', 'call_error', 'no_session')]   # one retry, a minute later
+        if again:
+            import time; time.sleep(60)
+            for row, r in zip(again, ex.map(one, again)):
+                if r['state'] not in ('dead', 'call_error', 'no_session') or out[row['app']]['state'] == 'no_session': out[row['app']] = dict(r, retried=True)
     json.dump(out, open('out/res_%d.json' % i, 'w')); print('done', len(out))
