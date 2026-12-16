@@ -6,7 +6,7 @@
 import concurrent.futures as cf, json, os, re, subprocess, sys, tempfile, urllib.parse, urllib.request
 import check
 from deepcheck import scan_text
-L = json.load(open('toolscan_list.json'))
+L = json.load(open(os.environ.get('LIST', 'toolscan_list.json')))
 if os.environ.get('LIMIT'): L = L[:int(os.environ['LIMIT'])]
 os.makedirs('out', exist_ok=True)
 check.tools_of = lambda tl: list((tl.get('result') or {}).get('tools', []))           # keep everything, untruncated
