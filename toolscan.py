@@ -53,7 +53,12 @@ def scan(row):
         if len(t.get('description') or '') > 8000: notes.setdefault('long_desc', []).append(str(t.get('name'))[:60])
     for path, text in texts:
         for f, ev in scan_text(text, path, code=False, tool_text=True).items(): flags.setdefault(f, []).extend(ev[:3])
-    return {'state': 'open', 'ntools': len(x.get('tools') or []), 'flags': flags, 'notes': notes}, x.get('tools') or []
+    out = {'state': 'open', 'ntools': len(x.get('tools') or []), 'flags': flags, 'notes': notes}
+    if os.environ.get('KEEP_TOOLS'):   # new servers (not in catalog.json yet): keep what the catalog needs
+        out['instructions'] = (x.get('instructions') or '')[:2000]; out['server'] = x.get('server') or {}
+        out['tools'] = [{'name': str(t.get('name'))[:120], 'description': (t.get('description') or '')[:1000],
+                         'params': sorted(((t.get('inputSchema') or {}).get('properties') or {}).keys())[:40]} for t in x.get('tools') or []]
+    return out, x.get('tools') or []
 
 def cisco(batch, res):
     """batch: [(server, tools)] -> adds flags['cisco_yara'] to res[server]. Tool names are prefixed with the batch index."""
