@@ -1,0 +1,17 @@
+name: speed
+# Lighthouse (mobile) on a few live FansaChat pages (17 Dec 2026). Public pages only, no keys.
+on: workflow_dispatch
+permissions: {}
+jobs:
+  lh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - run: |
+          npm i -g lighthouse@12.2.1 >/dev/null 2>&1
+          for u in catalog catalog/clerk-com catalog/siemens-com catalog/compute-googleapis-com ""; do
+            lighthouse "https://fansachat.com/$u" --only-categories=performance,seo,accessibility,best-practices --form-factor=mobile --quiet --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=r.json >/dev/null 2>&1 || { echo "$u failed"; continue; }
+            node -e "const d=require('./r.json'),a=d.audits,c=d.categories;console.log('/$u', 'perf',Math.round(c.performance.score*100),'seo',Math.round(c.seo.score*100),'a11y',Math.round(c.accessibility.score*100),'bp',Math.round(c['best-practices'].score*100),'LCP',a['largest-contentful-paint'].displayValue,'CLS',a['cumulative-layout-shift'].displayValue,'TBT',a['total-blocking-time'].displayValue,'|',Object.values(a).filter(x=>x.score!==null&&x.score<0.5&&x.details).map(x=>x.id).slice(0,8).join(','))"
+          done
