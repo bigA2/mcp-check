@@ -1,0 +1,18 @@
+name: siteaudit
+on: workflow_dispatch
+permissions: {}
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -X utf8 siteaudit.py
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - run: |
+          npm i -g lighthouse@12.2.1 >/dev/null 2>&1
+          lighthouse https://fansachat.com/ --only-categories=performance --form-factor=mobile --quiet --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=r.json >/dev/null 2>&1
+          node -e "const d=require('./r.json'),a=d.audits;console.log('HOME perf',Math.round(d.categories.performance.score*100),'LCP',a['largest-contentful-paint'].displayValue,'TBT',a['total-blocking-time'].displayValue)"
