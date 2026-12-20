@@ -1,0 +1,30 @@
+name: authprobe
+# 20 Dec 2026: how a user connects to each sign-in MCP server (OAuth self-registration / own app / API key). No sign-in, no keys.
+on:
+  workflow_dispatch:
+    inputs: { limit: { description: 'smoke test: only the first N rows', default: '' } }
+env: { LIMIT: '${{ inputs.limit }}', LIST: authprobe_list.json }
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0,1,2,3,4,5,6,7] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -X utf8 authprobe.py ${{ matrix.shard }} 8
+        timeout-minutes: 220
+      - name: Encrypt
+        if: always()
+        run: |
+          test -f out/res_${{ matrix.shard }}.json || echo '{}' > out/res_${{ matrix.shard }}.json
+          K=$RUNNER_TEMP/k.bin; openssl rand -out $K 32
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in out/res_${{ matrix.shard }}.json -out res.enc -pass file:$K
+          openssl pkeyutl -encrypt -pubin -inkey pubkey.pem -in $K -out k.enc; rm -f $K out/res_*.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'auth-${{ matrix.shard }}', retention-days: 7, path: "res.enc\nk.enc" }
