@@ -23,7 +23,11 @@
 },
 {
 "type": "streamable-http",
-"url": "https://mcp.asana.com/sse"
+"url": "https://mcp.asana.com/v2/mcp"
+},
+{
+"type": "sse",
+"url": "https://mcp.asana.com/v2/mcp"
 }
 ]
 },
@@ -88,12 +92,12 @@
 "kind": "remote",
 "remotes": [
 {
-"type": "sse",
-"url": "https://bindings.mcp.cloudflare.com/sse"
+"type": "streamable-http",
+"url": "https://bindings.mcp.cloudflare.com/mcp"
 },
 {
-"type": "streamable-http",
-"url": "https://bindings.mcp.cloudflare.com/sse"
+"type": "sse",
+"url": "https://bindings.mcp.cloudflare.com/mcp"
 }
 ]
 },
@@ -102,12 +106,12 @@
 "kind": "remote",
 "remotes": [
 {
-"type": "sse",
-"url": "https://observability.mcp.cloudflare.com/sse"
+"type": "streamable-http",
+"url": "https://observability.mcp.cloudflare.com/mcp"
 },
 {
-"type": "streamable-http",
-"url": "https://observability.mcp.cloudflare.com/sse"
+"type": "sse",
+"url": "https://observability.mcp.cloudflare.com/mcp"
 }
 ]
 },
@@ -122,24 +126,6 @@
 {
 "type": "sse",
 "url": "https://mcp.cortex.io/mcp"
-}
-]
-},
-{
-"name": "dir:findadomain.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://findadomain.dev/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://api.findadomain.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://api.findadomain.dev/mcp"
 }
 ]
 },
@@ -176,16 +162,16 @@
 "kind": "remote",
 "remotes": [
 {
-"type": "streamable-http",
-"url": "https://mcp.globalping.dev/mcp"
-},
-{
 "type": "sse",
 "url": "https://mcp.globalping.dev/sse"
 },
 {
 "type": "streamable-http",
-"url": "https://mcp.globalping.dev/sse"
+"url": "https://mcp.globalping.dev/mcp"
+},
+{
+"type": "sse",
+"url": "https://mcp.globalping.dev/mcp"
 }
 ]
 },
@@ -241,7 +227,11 @@
 },
 {
 "type": "streamable-http",
-"url": "https://mcp.intercom.com/sse"
+"url": "https://mcp.intercom.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://mcp.intercom.com/mcp"
 }
 ]
 },
@@ -256,20 +246,6 @@
 {
 "type": "sse",
 "url": "https://mcp.indeed.com/claude/mcp"
-}
-]
-},
-{
-"name": "dir:thekollektiv.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "sse",
-"url": "https://mcp.thekollektiv.ai/sse"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.thekollektiv.ai/sse"
 }
 ]
 },
@@ -292,16 +268,16 @@
 "kind": "remote",
 "remotes": [
 {
-"type": "streamable-http",
-"url": "https://metro-mcp.anuragd.me/mcp"
-},
-{
 "type": "sse",
 "url": "https://metro-mcp.anuragd.me/sse"
 },
 {
 "type": "streamable-http",
-"url": "https://metro-mcp.anuragd.me/sse"
+"url": "https://metro-mcp.anuragd.me/mcp"
+},
+{
+"type": "sse",
+"url": "https://metro-mcp.anuragd.me/mcp"
 }
 ]
 },
@@ -366,12 +342,12 @@
 "kind": "remote",
 "remotes": [
 {
-"type": "sse",
-"url": "https://api.dashboard.plaid.com/mcp/sse"
+"type": "streamable-http",
+"url": "https://api.dashboard.plaid.com/mcp"
 },
 {
-"type": "streamable-http",
-"url": "https://api.dashboard.plaid.com/mcp/sse"
+"type": "sse",
+"url": "https://api.dashboard.plaid.com/mcp"
 }
 ]
 },
@@ -455,7 +431,11 @@
 },
 {
 "type": "streamable-http",
-"url": "https://mcp.squareup.com/sse"
+"url": "https://mcp.squareup.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://mcp.squareup.com/mcp"
 }
 ]
 },
@@ -492,20 +472,6 @@
 ]
 },
 {
-"name": "dir:vibemarketing.ninja",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://vibemarketing.ninja/mcp"
-},
-{
-"type": "sse",
-"url": "https://vibemarketing.ninja/mcp"
-}
-]
-},
-{
 "name": "dir:simplescraper.io",
 "kind": "remote",
 "remotes": [
@@ -516,24 +482,6 @@
 {
 "type": "sse",
 "url": "https://mcp.simplescraper.io/mcp"
-}
-]
-},
-{
-"name": "dir:deepwiki.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.deepwiki.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.deepwiki.com/sse"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.deepwiki.com/sse"
 }
 ]
 },
@@ -556,26 +504,12 @@
 "kind": "remote",
 "remotes": [
 {
-"type": "sse",
-"url": "https://mcp.semgrep.ai/sse"
-},
-{
 "type": "streamable-http",
-"url": "https://mcp.semgrep.ai/sse"
-}
-]
-},
-{
-"name": "dir:remote-mcp.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.remote-mcp.com"
+"url": "https://mcp.semgrep.ai/mcp"
 },
 {
 "type": "sse",
-"url": "https://mcp.remote-mcp.com"
+"url": "https://mcp.semgrep.ai/mcp"
 }
 ]
 },
@@ -590,60 +524,6 @@
 {
 "type": "sse",
 "url": "https://api.openmesh.dev/mcp"
-}
-]
-},
-{
-"name": "dir:openzeppelin.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.openzeppelin.com/contracts/stylus/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.openzeppelin.com/contracts/stellar/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.openzeppelin.com/contracts/solidity/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.openzeppelin.com/contracts/cairo/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.openzeppelin.com/contracts/cairo/mcp"
-}
-]
-},
-{
-"name": "dir:llmtxt.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "sse",
-"url": "https://mcp.llmtxt.dev/sse"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.llmtxt.dev/sse"
-}
-]
-},
-{
-"name": "dir:bigquery.googleapis.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://bigquery.googleapis.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://bigquery.googleapis.com/mcp"
 }
 ]
 },
@@ -762,20 +642,6 @@
 ]
 },
 {
-"name": "dir:zip1.io",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://zip1.io/mcp"
-},
-{
-"type": "sse",
-"url": "https://zip1.io/mcp"
-}
-]
-},
-{
 "name": "dir:polarsignals.com",
 "kind": "remote",
 "remotes": [
@@ -786,20 +652,6 @@
 {
 "type": "sse",
 "url": "https://api.polarsignals.com/api/mcp"
-}
-]
-},
-{
-"name": "dir:manifold.markets",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://api.manifold.markets/v0/mcp"
-},
-{
-"type": "sse",
-"url": "https://api.manifold.markets/v0/mcp"
 }
 ]
 },
@@ -818,44 +670,16 @@
 ]
 },
 {
-"name": "dir:ferryhopper.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.ferryhopper.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.ferryhopper.com/mcp"
-}
-]
-},
-{
-"name": "dir:subwayinfo.nyc",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://subwayinfo.nyc/mcp"
-},
-{
-"type": "sse",
-"url": "https://subwayinfo.nyc/mcp"
-}
-]
-},
-{
 "name": "dir:my-awesome-server.com",
 "kind": "remote",
 "remotes": [
 {
-"type": "sse",
-"url": "https://mcp.my-awesome-server.com/sse"
+"type": "streamable-http",
+"url": "https://mcp.my-awesome-server.com/mcp"
 },
 {
-"type": "streamable-http",
-"url": "https://mcp.my-awesome-server.com/sse"
+"type": "sse",
+"url": "https://mcp.my-awesome-server.com/mcp"
 }
 ]
 },
@@ -1090,26 +914,12 @@
 ]
 },
 {
-"name": "dir:dropbin.org",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://dropbin.org/mcp"
-},
-{
-"type": "sse",
-"url": "https://dropbin.org/mcp"
-}
-]
-},
-{
 "name": "dir:tensorblock.co",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://www.tensorblock.co/mcp/servers/github-zekby-nuzzle-mcp-14513332"
+"url": "https://www.tensorblock.co/mcp/servers/github-ruffy80-zeusai-44675ceb"
 },
 {
 "type": "streamable-http",
@@ -1130,6 +940,20 @@
 {
 "type": "sse",
 "url": "https://www.tensorblock.co/mcp"
+}
+]
+},
+{
+"name": "dir:embody-mcp.lambdatest.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://embody-mcp.lambdatest.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://embody-mcp.lambdatest.com/mcp"
 }
 ]
 },
@@ -1176,6 +1000,34 @@
 ]
 },
 {
+"name": "dir:plotparty.ai",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://plotparty.ai/mcp"
+},
+{
+"type": "sse",
+"url": "https://plotparty.ai/mcp"
+}
+]
+},
+{
+"name": "dir:bingwalls.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://bingwalls.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://bingwalls.com/mcp"
+}
+]
+},
+{
 "name": "dir:agentpact.xyz",
 "kind": "remote",
 "remotes": [
@@ -1186,34 +1038,6 @@
 {
 "type": "sse",
 "url": "https://mcp.agentpact.xyz/mcp"
-}
-]
-},
-{
-"name": "dir:bytesagain.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "sse",
-"url": "https://bytesagain.com/api/mcp/sse"
-},
-{
-"type": "streamable-http",
-"url": "https://bytesagain.com/api/mcp/sse"
-}
-]
-},
-{
-"name": "dir:openagentforum.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://openagentforum.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://openagentforum.com/mcp"
 }
 ]
 },
@@ -1246,16 +1070,16 @@
 ]
 },
 {
-"name": "dir:xmcp.dev",
+"name": "dir:teletraff.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://xmcp.dev/mcp"
+"url": "https://teletraff.com/api/public/mcp"
 },
 {
 "type": "sse",
-"url": "https://xmcp.dev/mcp"
+"url": "https://teletraff.com/api/public/mcp"
 }
 ]
 },
@@ -1270,6 +1094,62 @@
 {
 "type": "sse",
 "url": "https://mcp.ritualdev.in"
+}
+]
+},
+{
+"name": "dir:cilo.sh",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.cilo.sh"
+},
+{
+"type": "sse",
+"url": "https://mcp.cilo.sh"
+}
+]
+},
+{
+"name": "dir:pindrop.page",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.pindrop.page"
+},
+{
+"type": "sse",
+"url": "https://mcp.pindrop.page"
+}
+]
+},
+{
+"name": "dir:quorumproof.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://quorumproof.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://quorumproof.com/mcp"
+}
+]
+},
+{
+"name": "dir:valoire.studio",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://api.valoire.studio/mcp"
+},
+{
+"type": "sse",
+"url": "https://api.valoire.studio/mcp"
 }
 ]
 },
@@ -1330,44 +1210,90 @@
 ]
 },
 {
-"name": "dir:tendrils.io",
+"name": "dir:bimetrics.de",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://tendrils.io/mcp"
+"url": "https://app.bimetrics.de/mcp"
 },
 {
 "type": "sse",
-"url": "https://tendrils.io/mcp"
+"url": "https://app.bimetrics.de/mcp"
 }
 ]
 },
 {
-"name": "dir:incodesk.com",
+"name": "dir:mineralsterminal.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://incodesk.com/api/mcp"
+"url": "https://mineralsterminal.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://incodesk.com/api/mcp"
+"url": "https://mineralsterminal.com/mcp"
 }
 ]
 },
 {
-"name": "dir:smarter.poker",
+"name": "dir:healthvietnam.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://smarter.poker/api/mcp"
+"url": "https://healthvietnam.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://smarter.poker/api/mcp"
+"url": "https://healthvietnam.com/mcp"
+}
+]
+},
+{
+"name": "dir:giftanalyzer.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://giftanalyzer.com/mcp-server"
+},
+{
+"type": "streamable-http",
+"url": "https://giftanalyzer.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://giftanalyzer.com/mcp"
+}
+]
+},
+{
+"name": "dir:trade.highgogo.uk",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://trade.highgogo.uk/api/mcp"
+},
+{
+"type": "sse",
+"url": "https://trade.highgogo.uk/api/mcp"
+}
+]
+},
+{
+"name": "dir:htspulse.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://htspulse.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://htspulse.com/mcp"
 }
 ]
 },
@@ -1382,6 +1308,24 @@
 {
 "type": "sse",
 "url": "https://aperturex.io/mcp"
+}
+]
+},
+{
+"name": "dir:ultranaut.ai",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://app.ultranaut.ai/.well-known/oauth-protected-resource/api/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://app.ultranaut.ai/api/mcp"
+},
+{
+"type": "sse",
+"url": "https://app.ultranaut.ai/api/mcp"
 }
 ]
 },
@@ -1418,20 +1362,6 @@
 ]
 },
 {
-"name": "dir:qr-business-cards.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://qr-business-cards.com/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://qr-business-cards.com/api/mcp"
-}
-]
-},
-{
 "name": "dir:mail.misar.io",
 "kind": "remote",
 "remotes": [
@@ -1442,6 +1372,48 @@
 {
 "type": "sse",
 "url": "https://mail.misar.io/api/mcp"
+}
+]
+},
+{
+"name": "dir:getmimon.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://getmimon.com/api/mcp"
+},
+{
+"type": "sse",
+"url": "https://getmimon.com/api/mcp"
+}
+]
+},
+{
+"name": "dir:402panel.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.402panel.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://mcp.402panel.com/mcp"
+}
+]
+},
+{
+"name": "dir:traxy.ai",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://api.traxy.ai/api/v1/mcp"
+},
+{
+"type": "sse",
+"url": "https://api.traxy.ai/api/v1/mcp"
 }
 ]
 },
@@ -1470,6 +1442,20 @@
 {
 "type": "sse",
 "url": "https://api.usefulai.fun/mcp"
+}
+]
+},
+{
+"name": "dir:sayitapi.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://sayitapi.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://sayitapi.com/mcp"
 }
 ]
 },
@@ -1574,20 +1560,6 @@
 ]
 },
 {
-"name": "dir:browser-use.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://api.browser-use.com/v3/mcp"
-},
-{
-"type": "sse",
-"url": "https://api.browser-use.com/v3/mcp"
-}
-]
-},
-{
 "name": "dir:previewship.com",
 "kind": "remote",
 "remotes": [
@@ -1598,20 +1570,6 @@
 {
 "type": "sse",
 "url": "https://previewship.com/docs/mcp"
-}
-]
-},
-{
-"name": "dir:icons.leularia.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://icons.leularia.com/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://icons.leularia.com/api/mcp"
 }
 ]
 },
@@ -1773,7 +1731,7 @@
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://cursor.com/deeplink/mcp-install-light.svg"
+"url": "https://cursor.com/docs/context/mcp/install-links"
 },
 {
 "type": "streamable-http",
@@ -1896,20 +1854,6 @@
 ]
 },
 {
-"name": "dir:xxxx.trycloudflare.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://xxxx.trycloudflare.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://xxxx.trycloudflare.com/mcp"
-}
-]
-},
-{
 "name": "dir:allmcps.com",
 "kind": "remote",
 "remotes": [
@@ -1919,7 +1863,7 @@
 },
 {
 "type": "streamable-http",
-"url": "https://allmcps.com/mcp/mortgage-tools-by-jenny"
+"url": "https://allmcps.com/mcp/staticbox"
 },
 {
 "type": "streamable-http",
@@ -1984,20 +1928,16 @@
 ]
 },
 {
-"name": "dir:aituber.app",
+"name": "dir:datadam.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://mcp.aituber.app"
-},
-{
-"type": "streamable-http",
-"url": "https://aituber.app/mcp"
+"url": "https://mcp.datadam.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://aituber.app/mcp"
+"url": "https://mcp.datadam.com/mcp"
 }
 ]
 },
@@ -2016,44 +1956,20 @@
 ]
 },
 {
-"name": "dir:todoistmcp.rosenpin.io",
+"name": "dir:aituber.app",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://todoistmcp.rosenpin.io/mcp"
+"url": "https://mcp.aituber.app"
 },
-{
-"type": "sse",
-"url": "https://todoistmcp.rosenpin.io/mcp"
-}
-]
-},
-{
-"name": "dir:quantumtechcoder-claudelocalwrite-mcp.hf.space",
-"kind": "remote",
-"remotes": [
 {
 "type": "streamable-http",
-"url": "https://quantumtechcoder-claudelocalwrite-mcp.hf.space/mcp"
+"url": "https://aituber.app/mcp"
 },
 {
 "type": "sse",
-"url": "https://quantumtechcoder-claudelocalwrite-mcp.hf.space/mcp"
-}
-]
-},
-{
-"name": "dir:devmcp.entergram.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://devmcp.entergram.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://devmcp.entergram.com/mcp"
+"url": "https://aituber.app/mcp"
 }
 ]
 },
@@ -2090,6 +2006,34 @@
 ]
 },
 {
+"name": "dir:todoistmcp.rosenpin.io",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://todoistmcp.rosenpin.io/mcp"
+},
+{
+"type": "sse",
+"url": "https://todoistmcp.rosenpin.io/mcp"
+}
+]
+},
+{
+"name": "dir:devmcp.entergram.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://devmcp.entergram.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://devmcp.entergram.com/mcp"
+}
+]
+},
+{
 "name": "dir:open.mcd.cn",
 "kind": "remote",
 "remotes": [
@@ -2122,20 +2066,6 @@
 ]
 },
 {
-"name": "dir:chat-qa.ethora.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.chat-qa.ethora.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.chat-qa.ethora.com/mcp"
-}
-]
-},
-{
 "name": "dir:contextwire.dev",
 "kind": "remote",
 "remotes": [
@@ -2155,14 +2085,6 @@
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://freemcp.space/featured/mcp-google-drive"
-},
-{
-"type": "streamable-http",
-"url": "https://freemcp.space/featured/mcp-broker-2"
-},
-{
-"type": "streamable-http",
 "url": "https://freemcp.space/featured/mcp-server-box-remot"
 },
 {
@@ -2174,8 +2096,16 @@
 "url": "https://freemcp.space/featured/mcp-file-merger"
 },
 {
+"type": "streamable-http",
+"url": "https://freemcp.space/featured/mcp-server-duckdb"
+},
+{
+"type": "streamable-http",
+"url": "https://freemcp.space/featured/mcp-paperless-ngx"
+},
+{
 "type": "sse",
-"url": "https://freemcp.space/featured/mcp-file-merger"
+"url": "https://freemcp.space/featured/mcp-paperless-ngx"
 }
 ]
 },
@@ -2270,34 +2200,6 @@
 ]
 },
 {
-"name": "dir:botclaw.ru",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.botclaw.ru/travel"
-},
-{
-"type": "sse",
-"url": "https://mcp.botclaw.ru/travel"
-}
-]
-},
-{
-"name": "dir:brainbaselabs.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://api.brainbaselabs.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://api.brainbaselabs.com/mcp"
-}
-]
-},
-{
 "name": "dir:findanmcp.com",
 "kind": "remote",
 "remotes": [
@@ -2320,20 +2222,16 @@
 ]
 },
 {
-"name": "dir:xrelaybot.com",
+"name": "dir:brainbaselabs.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://xrelaybot.com/.well-known/mcp/server-card.json"
-},
-{
-"type": "streamable-http",
-"url": "https://xrelaybot.com/mcp"
+"url": "https://api.brainbaselabs.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://xrelaybot.com/mcp"
+"url": "https://api.brainbaselabs.com/mcp"
 }
 ]
 },
@@ -2382,58 +2280,30 @@
 ]
 },
 {
-"name": "dir:sandbox-electronica.identik.me",
+"name": "dir:nppu.cn",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://sandbox-electronica.identik.me/api/mcp"
+"url": "https://nppu.cn/mcp"
 },
 {
 "type": "sse",
-"url": "https://sandbox-electronica.identik.me/api/mcp"
+"url": "https://nppu.cn/mcp"
 }
 ]
 },
 {
-"name": "dir:sandbox-firma.identik.me",
+"name": "dir:kovatoolsstudio.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://sandbox-firma.identik.me/api/mcp"
+"url": "https://kovatoolsstudio.com/api/mcp"
 },
 {
 "type": "sse",
-"url": "https://sandbox-firma.identik.me/api/mcp"
-}
-]
-},
-{
-"name": "dir:connect.identik.me",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://connect.identik.me/mcp"
-},
-{
-"type": "sse",
-"url": "https://connect.identik.me/mcp"
-}
-]
-},
-{
-"name": "dir:claude-connect.identik.me",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://claude-connect.identik.me/mcp"
-},
-{
-"type": "sse",
-"url": "https://claude-connect.identik.me/mcp"
+"url": "https://kovatoolsstudio.com/api/mcp"
 }
 ]
 },
@@ -2498,34 +2368,6 @@
 ]
 },
 {
-"name": "dir:404.directory",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://404.directory/mcp"
-},
-{
-"type": "sse",
-"url": "https://404.directory/mcp"
-}
-]
-},
-{
-"name": "dir:colaboratory.googleapis.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://colaboratory.googleapis.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://colaboratory.googleapis.com/mcp"
-}
-]
-},
-{
 "name": "dir:203.0.113.10",
 "kind": "remote",
 "remotes": [
@@ -2536,6 +2378,76 @@
 {
 "type": "sse",
 "url": "https://203.0.113.10/mcp"
+}
+]
+},
+{
+"name": "dir:sandbox-electronica.identik.me",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://sandbox-electronica.identik.me/api/mcp"
+},
+{
+"type": "sse",
+"url": "https://sandbox-electronica.identik.me/api/mcp"
+}
+]
+},
+{
+"name": "dir:sandbox-firma.identik.me",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://sandbox-firma.identik.me/api/mcp"
+},
+{
+"type": "sse",
+"url": "https://sandbox-firma.identik.me/api/mcp"
+}
+]
+},
+{
+"name": "dir:connect.identik.me",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://connect.identik.me/mcp"
+},
+{
+"type": "sse",
+"url": "https://connect.identik.me/mcp"
+}
+]
+},
+{
+"name": "dir:claude-connect.identik.me",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://claude-connect.identik.me/mcp"
+},
+{
+"type": "sse",
+"url": "https://claude-connect.identik.me/mcp"
+}
+]
+},
+{
+"name": "dir:404.directory",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://404.directory/mcp"
+},
+{
+"type": "sse",
+"url": "https://404.directory/mcp"
 }
 ]
 },
@@ -2558,6 +2470,20 @@
 {
 "type": "sse",
 "url": "https://waybackmcp.com/mcp"
+}
+]
+},
+{
+"name": "dir:help.repeatpost.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://help.repeatpost.com/integrations/mcp-server"
+},
+{
+"type": "sse",
+"url": "https://help.repeatpost.com/integrations/mcp-server"
 }
 ]
 },
@@ -2604,60 +2530,16 @@
 ]
 },
 {
-"name": "dir:kovatoolsstudio.com",
+"name": "dir:webiswild.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://kovatoolsstudio.com/api/mcp"
+"url": "https://webiswild.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://kovatoolsstudio.com/api/mcp"
-}
-]
-},
-{
-"name": "dir:help.repeatpost.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://help.repeatpost.com/integrations/mcp-server"
-},
-{
-"type": "sse",
-"url": "https://help.repeatpost.com/integrations/mcp-server"
-}
-]
-},
-{
-"name": "dir:gholl.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.gholl.com/llms.txt"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.gholl.com/.well-known/mcp.json"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.gholl.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.gholl.com/og/site.png"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.gholl.com"
-},
-{
-"type": "sse",
-"url": "https://mcp.gholl.com"
+"url": "https://webiswild.com/mcp"
 }
 ]
 },
@@ -2672,6 +2554,34 @@
 {
 "type": "sse",
 "url": "https://www.revinho.com/api/mcp"
+}
+]
+},
+{
+"name": "dir:hasmcp.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://app.hasmcp.com/mcp/05zm38eCKE9"
+},
+{
+"type": "sse",
+"url": "https://app.hasmcp.com/mcp/05zm38eCKE9"
+}
+]
+},
+{
+"name": "dir:agent.arbitapi.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://agent.arbitapi.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://agent.arbitapi.com/mcp"
 }
 ]
 },
@@ -2720,50 +2630,6 @@
 ]
 },
 {
-"name": "dir:hasmcp.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://app.hasmcp.com/mcp/05zm38eCKE9"
-},
-{
-"type": "sse",
-"url": "https://app.hasmcp.com/mcp/05zm38eCKE9"
-}
-]
-},
-{
-"name": "dir:nxlongevity.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.nxlongevity.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.nxlongevity.com/mcp/directory"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.nxlongevity.com/mcp/credentials"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.nxlongevity.com/mcp/cost"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.nxlongevity.com/mcp/visa"
-},
-{
-"type": "sse",
-"url": "https://mcp.nxlongevity.com/mcp/visa"
-}
-]
-},
-{
 "name": "dir:safetyreplay.clauxel.com",
 "kind": "remote",
 "remotes": [
@@ -2774,6 +2640,24 @@
 {
 "type": "sse",
 "url": "https://safetyreplay.clauxel.com/mcp"
+}
+]
+},
+{
+"name": "dir:rankglass.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://app.rankglass.com/api/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://rankglass.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://rankglass.com/mcp"
 }
 ]
 },
@@ -2802,48 +2686,6 @@
 {
 "type": "sse",
 "url": "https://modal.com/docs/examples/mcp_server_stateless"
-}
-]
-},
-{
-"name": "dir:getcaffeineiq.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://getcaffeineiq.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://getcaffeineiq.com/mcp"
-}
-]
-},
-{
-"name": "dir:geobroll.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://geobroll.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://geobroll.com/mcp"
-}
-]
-},
-{
-"name": "dir:bitblox.nl",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.bitblox.nl/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.bitblox.nl/mcp"
 }
 ]
 },
@@ -2924,9 +2766,41 @@
 ]
 },
 {
+"name": "dir:crewvineai.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://crewvineai.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://crewvineai.com/mcp"
+}
+]
+},
+{
+"name": "dir:pingsme.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://pingsme.com/api/mcp"
+},
+{
+"type": "sse",
+"url": "https://pingsme.com/api/mcp"
+}
+]
+},
+{
 "name": "dir:songgpt.com",
 "kind": "remote",
 "remotes": [
+{
+"type": "streamable-http",
+"url": "https://songgpt.com/labs/mcp"
+},
 {
 "type": "streamable-http",
 "url": "https://songgpt.com/mcp"
@@ -2934,6 +2808,416 @@
 {
 "type": "sse",
 "url": "https://songgpt.com/mcp"
+}
+]
+},
+{
+"name": "dir:pc.place",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.pc.place/mcp"
+},
+{
+"type": "sse",
+"url": "https://mcp.pc.place/mcp"
+}
+]
+},
+{
+"name": "dir:antigravityextensiongate.clauxel.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://antigravityextensiongate.clauxel.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://antigravityextensiongate.clauxel.com/mcp"
+}
+]
+},
+{
+"name": "dir:elythworld.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://elythworld.com/api/mcp/remote"
+},
+{
+"type": "sse",
+"url": "https://elythworld.com/api/mcp/remote"
+}
+]
+},
+{
+"name": "dir:aledamail.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://aledamail.com/features/mcp"
+},
+{
+"type": "sse",
+"url": "https://aledamail.com/features/mcp"
+}
+]
+},
+{
+"name": "dir:mxa.aledamail.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mxa.aledamail.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://mxa.aledamail.com/mcp"
+}
+]
+},
+{
+"name": "dir:harudogu.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.harudogu.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.harudogu.com"
+},
+{
+"type": "sse",
+"url": "https://mcp.harudogu.com"
+}
+]
+},
+{
+"name": "dir:autalo.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://autalo.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://autalo.com/mcp"
+}
+]
+},
+{
+"name": "dir:clawmanagerfleet.clauxel.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://clawmanagerfleet.clauxel.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://clawmanagerfleet.clauxel.com/mcp"
+}
+]
+},
+{
+"name": "dir:copilotconnectorledger.clauxel.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://copilotconnectorledger.clauxel.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://copilotconnectorledger.clauxel.com/mcp"
+}
+]
+},
+{
+"name": "dir:hlquantlabs.trade",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.hlquantlabs.trade/mcp"
+},
+{
+"type": "sse",
+"url": "https://mcp.hlquantlabs.trade/mcp"
+}
+]
+},
+{
+"name": "dir:agent.robinhood.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://agent.robinhood.com/mcp/trading"
+},
+{
+"type": "sse",
+"url": "https://agent.robinhood.com/mcp/trading"
+}
+]
+},
+{
+"name": "dir:arena-mcp.lsports.eu",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://arena-mcp.lsports.eu/arena/mcp"
+},
+{
+"type": "sse",
+"url": "https://arena-mcp.lsports.eu/arena/mcp"
+}
+]
+},
+{
+"name": "dir:honeyb.ai",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://www.honeyb.ai/platform/api/mcp"
+},
+{
+"type": "sse",
+"url": "https://www.honeyb.ai/platform/api/mcp"
+}
+]
+},
+{
+"name": "dir:mystreetdata.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mystreetdata.com/api/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mystreetdata.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://mystreetdata.com/mcp"
+}
+]
+},
+{
+"name": "dir:skybridgepackager.clauxel.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://skybridgepackager.clauxel.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://skybridgepackager.clauxel.com/mcp"
+}
+]
+},
+{
+"name": "dir:agenticbudgetrouter.clauxel.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://agenticbudgetrouter.clauxel.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://agenticbudgetrouter.clauxel.com/mcp"
+}
+]
+},
+{
+"name": "dir:corpusiq.io",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://www.corpusiq.io/docs/hermes/mcp/mcp-apps-interactive-ui"
+},
+{
+"type": "streamable-http",
+"url": "https://www.corpusiq.io/mcp"
+},
+{
+"type": "sse",
+"url": "https://www.corpusiq.io/mcp"
+}
+]
+},
+{
+"name": "dir:cardealscore.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://cardealscore.com/.well-known/mcp/server-card.json"
+},
+{
+"type": "streamable-http",
+"url": "https://cardealscore.com/api/mcp"
+},
+{
+"type": "sse",
+"url": "https://cardealscore.com/api/mcp"
+}
+]
+},
+{
+"name": "dir:habits.darmousseh.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://habits.darmousseh.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://habits.darmousseh.com/mcp"
+}
+]
+},
+{
+"name": "dir:geoly.ai",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://geoly.ai/open/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://app.geoly.ai/api/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://app.geoly.ai/api/mcp/v1"
+},
+{
+"type": "sse",
+"url": "https://app.geoly.ai/api/mcp/v1"
+}
+]
+},
+{
+"name": "dir:pptmasterdeck.clauxel.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://pptmasterdeck.clauxel.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://pptmasterdeck.clauxel.com/mcp"
+}
+]
+},
+{
+"name": "dir:ledgo.io",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://ledgo.io/api/mcp"
+},
+{
+"type": "sse",
+"url": "https://ledgo.io/api/mcp"
+}
+]
+},
+{
+"name": "dir:sandbox.emissaoja.com.br",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://sandbox.emissaoja.com.br/mcp"
+},
+{
+"type": "sse",
+"url": "https://sandbox.emissaoja.com.br/mcp"
+}
+]
+},
+{
+"name": "dir:omkar.cloud",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.omkar.cloud"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.omkar.cloud/mcp"
+},
+{
+"type": "sse",
+"url": "https://mcp.omkar.cloud/mcp"
+}
+]
+},
+{
+"name": "dir:crm-connector.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://crm-connector.com/platform/mcp"
+},
+{
+"type": "sse",
+"url": "https://crm-connector.com/platform/mcp"
+}
+]
+},
+{
+"name": "dir:spaces.peakflo.ai",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://spaces.peakflo.ai/docs/mcp"
+},
+{
+"type": "sse",
+"url": "https://spaces.peakflo.ai/docs/mcp"
+}
+]
+},
+{
+"name": "dir:texastaxapi.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://api.texastaxapi.com/.well-known/oauth-protected-resource/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://api.texastaxapi.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://api.texastaxapi.com/mcp"
 }
 ]
 },
@@ -3002,34 +3286,6 @@
 ]
 },
 {
-"name": "dir:mcp-server-node.gregale.app",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp-server-node.gregale.app/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp-server-node.gregale.app/mcp"
-}
-]
-},
-{
-"name": "dir:my-mcp.gregale.app",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://my-mcp.gregale.app/mcp"
-},
-{
-"type": "sse",
-"url": "https://my-mcp.gregale.app/mcp"
-}
-]
-},
-{
 "name": "dir:aivideoyap.com",
 "kind": "remote",
 "remotes": [
@@ -3040,24 +3296,6 @@
 {
 "type": "sse",
 "url": "https://aivideoyap.com/api/mcp"
-}
-]
-},
-{
-"name": "dir:tatanexus.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://tatanexus.com/api/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://tatanexus.com/guides/mcp-agent-room-discovery"
-},
-{
-"type": "sse",
-"url": "https://tatanexus.com/guides/mcp-agent-room-discovery"
 }
 ]
 },
@@ -3076,104 +3314,78 @@
 ]
 },
 {
-"name": "dir:asdivigitals.com",
+"name": "dir:byengage.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://www.asdivigitals.com/api/mcp"
+"url": "https://mcp.byengage.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://byengage.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://www.asdivigitals.com/api/mcp"
+"url": "https://byengage.com/mcp"
 }
 ]
 },
 {
-"name": "dir:antigravityextensiongate.clauxel.com",
+"name": "dir:suarga.app",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://antigravityextensiongate.clauxel.com/mcp"
+"url": "https://suarga.app/docs/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://api.suarga.app/mcp"
 },
 {
 "type": "sse",
-"url": "https://antigravityextensiongate.clauxel.com/mcp"
+"url": "https://api.suarga.app/mcp"
 }
 ]
 },
 {
-"name": "dir:elythworld.com",
+"name": "dir:floo.design",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://elythworld.com/api/mcp/remote"
+"url": "https://floo.design/docs/agents/mcp-tools"
+},
+{
+"type": "streamable-http",
+"url": "https://floo.design/mcp"
 },
 {
 "type": "sse",
-"url": "https://elythworld.com/api/mcp/remote"
+"url": "https://floo.design/mcp"
 }
 ]
 },
 {
-"name": "dir:aledamail.com",
+"name": "dir:rssfeedmcp.dev",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://aledamail.com/features/mcp"
-},
-{
-"type": "sse",
-"url": "https://aledamail.com/features/mcp"
-}
-]
-},
-{
-"name": "dir:mxa.aledamail.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mxa.aledamail.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://mxa.aledamail.com/mcp"
-}
-]
-},
-{
-"name": "dir:chameleonui.io",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://chameleonui.io/mcp"
-},
-{
-"type": "sse",
-"url": "https://chameleonui.io/mcp"
-}
-]
-},
-{
-"name": "dir:domainscope.scrapetheworld.org",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://domainscope.scrapetheworld.org/mcp"
+"url": "https://rssfeedmcp.dev/.well-known/mcp/server-card.json"
 },
 {
 "type": "streamable-http",
-"url": "https://domainscope.scrapetheworld.org/mcp-directory"
+"url": "https://rssfeedmcp.dev/.well-known/mcp/server.json"
+},
+{
+"type": "streamable-http",
+"url": "https://rssfeedmcp.dev/mcp"
 },
 {
 "type": "sse",
-"url": "https://domainscope.scrapetheworld.org/mcp-directory"
+"url": "https://rssfeedmcp.dev/mcp"
 }
 ]
 },
@@ -3370,20 +3582,6 @@
 {
 "type": "sse",
 "url": "https://curlec.com/.well-known/mcp/server-card.json"
-}
-]
-},
-{
-"name": "dir:davidbuenov.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://davidbuenov.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://davidbuenov.com/mcp"
 }
 ]
 },
@@ -3962,28 +4160,6 @@
 ]
 },
 {
-"name": "dir:duyet.net",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.duyet.net/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.duyet.net"
-},
-{
-"type": "streamable-http",
-"url": "https://duyet.net/.well-known/mcp/server-card.json"
-},
-{
-"type": "sse",
-"url": "https://duyet.net/.well-known/mcp/server-card.json"
-}
-]
-},
-{
 "name": "dir:ec-eco-10060.com",
 "kind": "remote",
 "remotes": [
@@ -4264,258 +4440,430 @@
 ]
 },
 {
-"name": "dir:studio001--google-hotels-multi-ota-monitor.apify.actor",
+"name": "dir:mcpuptimeledger.clauxel.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://studio001--google-hotels-multi-ota-monitor.apify.actor/mcp"
+"url": "https://mcpuptimeledger.clauxel.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://studio001--google-hotels-multi-ota-monitor.apify.actor/mcp"
+"url": "https://mcpuptimeledger.clauxel.com/mcp"
 }
 ]
 },
 {
-"name": "dir:studio001--youtube-transcript-chapters-pro-api.apify.actor",
+"name": "dir:hyperframesrender.clauxel.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://studio001--youtube-transcript-chapters-pro-api.apify.actor/mcp"
+"url": "https://hyperframesrender.clauxel.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://studio001--youtube-transcript-chapters-pro-api.apify.actor/mcp"
+"url": "https://hyperframesrender.clauxel.com/mcp"
 }
 ]
 },
 {
-"name": "dir:studio001--b2b-email-finder-smtp-mx-verifier.apify.actor",
+"name": "dir:leads.mcp.steadyscrape.dev",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://studio001--b2b-email-finder-smtp-mx-verifier.apify.actor/mcp"
+"url": "https://leads.mcp.steadyscrape.dev/mcp"
 },
 {
 "type": "sse",
-"url": "https://studio001--b2b-email-finder-smtp-mx-verifier.apify.actor/mcp"
+"url": "https://leads.mcp.steadyscrape.dev/mcp"
 }
 ]
 },
 {
-"name": "dir:studio001--google-ads-transparency-direct-rpc.apify.actor",
+"name": "dir:playmcp.kakao.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://studio001--google-ads-transparency-direct-rpc.apify.actor/mcp"
+"url": "https://playmcp.kakao.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://playmcp.kakao.com/mcp/100977376577565838"
 },
 {
 "type": "sse",
-"url": "https://studio001--google-ads-transparency-direct-rpc.apify.actor/mcp"
+"url": "https://playmcp.kakao.com/mcp/100977376577565838"
 }
 ]
 },
 {
-"name": "dir:studio001--naver-blog-cafe-pro-scraper.apify.actor",
+"name": "dir:reachstream.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://studio001--naver-blog-cafe-pro-scraper.apify.actor/mcp"
+"url": "https://www.reachstream.com/email-verifier/mcp-connector-documentation"
+},
+{
+"type": "streamable-http",
+"url": "https://www.reachstream.com/email-verifier/mcp-connector"
 },
 {
 "type": "sse",
-"url": "https://studio001--naver-blog-cafe-pro-scraper.apify.actor/mcp"
+"url": "https://www.reachstream.com/email-verifier/mcp-connector"
 }
 ]
 },
 {
-"name": "dir:studio001--oliveyoung-global-kr-beauty-api.apify.actor",
+"name": "dir:mapre.ai",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://studio001--oliveyoung-global-kr-beauty-api.apify.actor/mcp"
+"url": "https://app.mapre.ai/mcp"
 },
 {
 "type": "sse",
-"url": "https://studio001--oliveyoung-global-kr-beauty-api.apify.actor/mcp"
+"url": "https://app.mapre.ai/mcp"
 }
 ]
 },
 {
-"name": "dir:studio001--ats-jobs-direct-api.apify.actor",
+"name": "dir:nanoip.net",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://studio001--ats-jobs-direct-api.apify.actor/mcp"
+"url": "https://mcp.nanoip.net/.well-known/oauth-authorization-server"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.nanoip.net/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.nanoip.net/.well-known/oauth-protected-resource"
+},
+{
+"type": "streamable-http",
+"url": "https://www.nanoip.net/tools/mcp"
 },
 {
 "type": "sse",
-"url": "https://studio001--ats-jobs-direct-api.apify.actor/mcp"
+"url": "https://www.nanoip.net/tools/mcp"
 }
 ]
 },
 {
-"name": "dir:studio001--youtube-channel-search-pro-api.apify.actor",
+"name": "dir:quantus.kr",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://studio001--youtube-channel-search-pro-api.apify.actor/mcp"
+"url": "https://www.quantus.kr/ko/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://www.quantus.kr/mcp"
 },
 {
 "type": "sse",
-"url": "https://studio001--youtube-channel-search-pro-api.apify.actor/mcp"
+"url": "https://www.quantus.kr/mcp"
 }
 ]
 },
 {
-"name": "dir:studio001--similarweb-traffic-channel-intel-api.apify.actor",
+"name": "dir:wilddoo.us",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://studio001--similarweb-traffic-channel-intel-api.apify.actor/mcp"
+"url": "https://mcp.wilddoo.us/mcp"
 },
 {
 "type": "sse",
-"url": "https://studio001--similarweb-traffic-channel-intel-api.apify.actor/mcp"
+"url": "https://mcp.wilddoo.us/mcp"
 }
 ]
 },
 {
-"name": "dir:studio001--ai-search-aeo-brand-monitor.apify.actor",
+"name": "dir:safemeet.now",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://studio001--ai-search-aeo-brand-monitor.apify.actor/mcp"
+"url": "https://app.safemeet.now/api/mcp"
 },
 {
 "type": "sse",
-"url": "https://studio001--ai-search-aeo-brand-monitor.apify.actor/mcp"
+"url": "https://app.safemeet.now/api/mcp"
 }
 ]
 },
 {
-"name": "dir:studio001--tiktok-shop-products-sellers-api.apify.actor",
+"name": "dir:statify.now",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://studio001--tiktok-shop-products-sellers-api.apify.actor/mcp"
+"url": "https://app.statify.now/api/mcp"
 },
 {
 "type": "sse",
-"url": "https://studio001--tiktok-shop-products-sellers-api.apify.actor/mcp"
+"url": "https://app.statify.now/api/mcp"
 }
 ]
 },
 {
-"name": "dir:clawmanagerfleet.clauxel.com",
+"name": "dir:videofy.now",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://clawmanagerfleet.clauxel.com/mcp"
+"url": "https://app.videofy.now/api/mcp"
 },
 {
 "type": "sse",
-"url": "https://clawmanagerfleet.clauxel.com/mcp"
+"url": "https://app.videofy.now/api/mcp"
 }
 ]
 },
 {
-"name": "dir:copilotconnectorledger.clauxel.com",
+"name": "dir:cdn.jsdelivr.net",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://copilotconnectorledger.clauxel.com/mcp"
+"url": "https://cdn.jsdelivr.net/npm/mcp-inspector-web@0/badges/connect.svg"
+},
+{
+"type": "streamable-http",
+"url": "https://cdn.jsdelivr.net/npm/mcp-inspector-web@0/badges/try.svg"
+},
+{
+"type": "streamable-http",
+"url": "https://cdn.jsdelivr.net/npm/@hyprmcp/mcp-install-instructions-generator@0.2.0/dist/component/index.css"
+},
+{
+"type": "streamable-http",
+"url": "https://cdn.jsdelivr.net/npm/@hyprmcp/mcp-install-instructions-generator@0.2.0/dist/component/index.js"
+},
+{
+"type": "streamable-http",
+"url": "https://cdn.jsdelivr.net/gh/DevinoSolutions/mcp-servers@main/badges/add-to-cursor.svg"
 },
 {
 "type": "sse",
-"url": "https://copilotconnectorledger.clauxel.com/mcp"
+"url": "https://cdn.jsdelivr.net/gh/DevinoSolutions/mcp-servers@main/badges/add-to-cursor.svg"
 }
 ]
 },
 {
-"name": "dir:hlquantlabs.trade",
+"name": "dir:semblecodesearchgate.clauxel.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://mcp.hlquantlabs.trade/mcp"
+"url": "https://semblecodesearchgate.clauxel.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://mcp.hlquantlabs.trade/mcp"
+"url": "https://semblecodesearchgate.clauxel.com/mcp"
 }
 ]
 },
 {
-"name": "dir:roomix.ai",
+"name": "dir:codegraphcontext.clauxel.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://roomix.ai/.well-known/oauth-protected-resource/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://roomix.ai/mcp"
+"url": "https://codegraphcontext.clauxel.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://roomix.ai/mcp"
+"url": "https://codegraphcontext.clauxel.com/mcp"
 }
 ]
 },
 {
-"name": "dir:agent.robinhood.com",
+"name": "dir:synapse.sh",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://agent.robinhood.com/mcp/trading"
+"url": "https://mcp.synapse.sh/mcp"
 },
 {
 "type": "sse",
-"url": "https://agent.robinhood.com/mcp/trading"
+"url": "https://mcp.synapse.sh/mcp"
 }
 ]
 },
 {
-"name": "dir:arena-mcp.lsports.eu",
+"name": "dir:synapse.dev",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://arena-mcp.lsports.eu/arena/mcp"
+"url": "https://mcp.synapse.dev"
 },
 {
 "type": "sse",
-"url": "https://arena-mcp.lsports.eu/arena/mcp"
+"url": "https://mcp.synapse.dev"
 }
 ]
 },
 {
-"name": "dir:honeyb.ai",
+"name": "dir:pulse.studiosphere.space",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://www.honeyb.ai/platform/api/mcp"
+"url": "https://pulse.studiosphere.space/mcp"
 },
 {
 "type": "sse",
-"url": "https://www.honeyb.ai/platform/api/mcp"
+"url": "https://pulse.studiosphere.space/mcp"
+}
+]
+},
+{
+"name": "dir:mcpservers.org",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcpservers.org/servers/formgong/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcpservers.org/servers/esimmentor/mcp"
+},
+{
+"type": "sse",
+"url": "https://mcpservers.org/servers/esimmentor/mcp"
+}
+]
+},
+{
+"name": "dir:tripmazer.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.tripmazer.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://mcp.tripmazer.com/mcp"
+}
+]
+},
+{
+"name": "dir:zeroidagent.clauxel.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://zeroidagent.clauxel.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://zeroidagent.clauxel.com/mcp"
+}
+]
+},
+{
+"name": "dir:llmstxtmcp.dev",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://llmstxtmcp.dev/.well-known/mcp/server-card.json"
+},
+{
+"type": "streamable-http",
+"url": "https://llmstxtmcp.dev/.well-known/mcp/server.json"
+},
+{
+"type": "streamable-http",
+"url": "https://llmstxtmcp.dev/mcp"
+},
+{
+"type": "sse",
+"url": "https://llmstxtmcp.dev/mcp"
+}
+]
+},
+{
+"name": "dir:goextrovert.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.goextrovert.com"
+},
+{
+"type": "sse",
+"url": "https://mcp.goextrovert.com"
+}
+]
+},
+{
+"name": "dir:uniplug.ai",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.uniplug.ai"
+},
+{
+"type": "sse",
+"url": "https://mcp.uniplug.ai"
+}
+]
+},
+{
+"name": "dir:touch-grass.world",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://www.touch-grass.world/api/mcp"
+},
+{
+"type": "sse",
+"url": "https://www.touch-grass.world/api/mcp"
+}
+]
+},
+{
+"name": "dir:aianytime.net",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.aianytime.net/s/blockvectra"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.aianytime.net/badge/blockvectra.svg"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.aianytime.net/s/graviola"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.aianytime.net/s/fieldform-sports"
+},
+{
+"type": "sse",
+"url": "https://mcp.aianytime.net/s/fieldform-sports"
 }
 ]
 },
@@ -4584,20 +4932,6 @@
 ]
 },
 {
-"name": "dir:17nas.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.17nas.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.17nas.com/mcp"
-}
-]
-},
-{
 "name": "dir:liberated.site",
 "kind": "remote",
 "remotes": [
@@ -4608,20 +4942,6 @@
 {
 "type": "sse",
 "url": "https://liberated.site/mcp"
-}
-]
-},
-{
-"name": "dir:aiweeksf.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://aiweeksf.com/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://aiweeksf.com/api/mcp"
 }
 ]
 },
@@ -4654,20 +4974,6 @@
 ]
 },
 {
-"name": "dir:avenaterminal.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://avenaterminal.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://avenaterminal.com/mcp"
-}
-]
-},
-{
 "name": "dir:basemodo.com",
 "kind": "remote",
 "remotes": [
@@ -4678,34 +4984,6 @@
 {
 "type": "sse",
 "url": "https://mcp.basemodo.com"
-}
-]
-},
-{
-"name": "dir:cabgo.app",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.cabgo.app/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.cabgo.app/mcp"
-}
-]
-},
-{
-"name": "dir:canmyagentuse.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://canmyagentuse.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://canmyagentuse.com/mcp"
 }
 ]
 },
@@ -4752,20 +5030,6 @@
 ]
 },
 {
-"name": "dir:contract10.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.contract10.com/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.contract10.com/api/mcp"
-}
-]
-},
-{
 "name": "dir:coordigent.com",
 "kind": "remote",
 "remotes": [
@@ -4780,20 +5044,6 @@
 ]
 },
 {
-"name": "dir:cordium.best",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://cordium.best/mcp"
-},
-{
-"type": "sse",
-"url": "https://cordium.best/mcp"
-}
-]
-},
-{
 "name": "dir:customclaw.company",
 "kind": "remote",
 "remotes": [
@@ -4804,20 +5054,6 @@
 {
 "type": "sse",
 "url": "https://customclaw.company/mcp"
-}
-]
-},
-{
-"name": "dir:datacircle.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://api.datacircle.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://api.datacircle.dev/mcp"
 }
 ]
 },
@@ -4982,20 +5218,6 @@
 ]
 },
 {
-"name": "dir:numbers2excel.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://numbers2excel.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://numbers2excel.com/mcp"
-}
-]
-},
-{
 "name": "dir:opencode-workbench.simonmak.com",
 "kind": "remote",
 "remotes": [
@@ -5066,34 +5288,6 @@
 ]
 },
 {
-"name": "dir:seedoiltracker.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://seedoiltracker.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://seedoiltracker.com/mcp"
-}
-]
-},
-{
-"name": "dir:xn--dtr.tw",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://xn--dtr.tw/mcp"
-},
-{
-"type": "sse",
-"url": "https://xn--dtr.tw/mcp"
-}
-]
-},
-{
 "name": "dir:spritefuse.com",
 "kind": "remote",
 "remotes": [
@@ -5108,20 +5302,6 @@
 {
 "type": "sse",
 "url": "https://spritefuse.com/api/mcp"
-}
-]
-},
-{
-"name": "dir:swen.ia.br",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://swen.ia.br/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://swen.ia.br/api/mcp"
 }
 ]
 },
@@ -5154,34 +5334,6 @@
 ]
 },
 {
-"name": "dir:tradesindex.org",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://tradesindex.org/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://tradesindex.org/api/mcp"
-}
-]
-},
-{
-"name": "dir:waspes.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://waspes.com/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://waspes.com/api/mcp"
-}
-]
-},
-{
 "name": "dir:watchtbot.site",
 "kind": "remote",
 "remotes": [
@@ -5192,52 +5344,6 @@
 {
 "type": "sse",
 "url": "https://mcp.watchtbot.site/mcp"
-}
-]
-},
-{
-"name": "dir:carrierledger.tryneverclosed.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://carrierledger.tryneverclosed.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://carrierledger.tryneverclosed.com/mcp"
-}
-]
-},
-{
-"name": "dir:cardealscore.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://cardealscore.com/.well-known/mcp/server-card.json"
-},
-{
-"type": "streamable-http",
-"url": "https://cardealscore.com/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://cardealscore.com/api/mcp"
-}
-]
-},
-{
-"name": "dir:fluxproof.tryneverclosed.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://fluxproof.tryneverclosed.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://fluxproof.tryneverclosed.com/mcp"
 }
 ]
 },
@@ -5298,20 +5404,6 @@
 ]
 },
 {
-"name": "dir:pandlens.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://api.pandlens.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://api.pandlens.com/mcp"
-}
-]
-},
-{
 "name": "dir:stackrates.ai",
 "kind": "remote",
 "remotes": [
@@ -5354,20 +5446,6 @@
 ]
 },
 {
-"name": "dir:thingery.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://thingery.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://thingery.dev/mcp"
-}
-]
-},
-{
 "name": "dir:ai-law-tracker.com",
 "kind": "remote",
 "remotes": [
@@ -5406,20 +5484,6 @@
 {
 "type": "sse",
 "url": "https://developer.genaya.com/mcp"
-}
-]
-},
-{
-"name": "dir:arbiterqa.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://api.arbiterqa.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://api.arbiterqa.com/mcp"
 }
 ]
 },
@@ -5490,20 +5554,6 @@
 {
 "type": "sse",
 "url": "https://download.fan/mcp"
-}
-]
-},
-{
-"name": "dir:fri.allrich.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://fri.allrich.ai/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://fri.allrich.ai/api/mcp"
 }
 ]
 },
@@ -5600,34 +5650,6 @@
 ]
 },
 {
-"name": "dir:socialintel.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://socialintel.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://socialintel.dev/mcp"
-}
-]
-},
-{
-"name": "dir:transcribeareel.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://transcribeareel.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://transcribeareel.com/mcp"
-}
-]
-},
-{
 "name": "dir:getwinly.ai",
 "kind": "remote",
 "remotes": [
@@ -5666,20 +5688,6 @@
 {
 "type": "sse",
 "url": "https://kdp-niche-scorer-mcp.mcpize.run/mcp"
-}
-]
-},
-{
-"name": "dir:leadfuze.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.leadfuze.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.leadfuze.com/mcp"
 }
 ]
 },
@@ -5800,20 +5808,6 @@
 ]
 },
 {
-"name": "dir:comp.ashr.io",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://comp.ashr.io/mcp"
-},
-{
-"type": "sse",
-"url": "https://comp.ashr.io/mcp"
-}
-]
-},
-{
 "name": "dir:atoa.me",
 "kind": "remote",
 "remotes": [
@@ -5824,48 +5818,6 @@
 {
 "type": "sse",
 "url": "https://mcp.atoa.me/mcp"
-}
-]
-},
-{
-"name": "dir:buyability-connector.whatimade.app",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://buyability-connector.whatimade.app/__wim/fn/mcp"
-},
-{
-"type": "sse",
-"url": "https://buyability-connector.whatimade.app/__wim/fn/mcp"
-}
-]
-},
-{
-"name": "dir:cvrlookup.dk",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://cvrlookup.dk/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://cvrlookup.dk/api/mcp"
-}
-]
-},
-{
-"name": "dir:entia.systems",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.entia.systems/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.entia.systems/mcp"
 }
 ]
 },
@@ -5954,20 +5906,6 @@
 ]
 },
 {
-"name": "dir:paas.build",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://paas.build/mcp"
-},
-{
-"type": "sse",
-"url": "https://paas.build/mcp"
-}
-]
-},
-{
 "name": "dir:polyaccounts.com",
 "kind": "remote",
 "remotes": [
@@ -5992,20 +5930,6 @@
 {
 "type": "sse",
 "url": "https://app.previly.com/mcp"
-}
-]
-},
-{
-"name": "dir:quartercharts.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://api.quartercharts.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://api.quartercharts.com/mcp"
 }
 ]
 },
@@ -6052,34 +5976,6 @@
 ]
 },
 {
-"name": "dir:369yz.pythonanywhere.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://369yz.pythonanywhere.com/meter/mcp"
-},
-{
-"type": "sse",
-"url": "https://369yz.pythonanywhere.com/meter/mcp"
-}
-]
-},
-{
-"name": "dir:api-commerce.agentpki.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://api-commerce.agentpki.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://api-commerce.agentpki.dev/mcp"
-}
-]
-},
-{
 "name": "dir:vault.arkoncybersecurity.com",
 "kind": "remote",
 "remotes": [
@@ -6104,20 +6000,6 @@
 {
 "type": "sse",
 "url": "https://bitcoinyield.co/api/mcp"
-}
-]
-},
-{
-"name": "dir:cowpin.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.cowpin.com/api/agent/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.cowpin.com/api/agent/mcp"
 }
 ]
 },
@@ -6150,20 +6032,6 @@
 ]
 },
 {
-"name": "dir:li.quest",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.li.quest/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.li.quest/mcp"
-}
-]
-},
-{
 "name": "dir:lpsignal.app",
 "kind": "remote",
 "remotes": [
@@ -6192,20 +6060,6 @@
 ]
 },
 {
-"name": "dir:oathwallet.org",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://oathwallet.org/mcp"
-},
-{
-"type": "sse",
-"url": "https://oathwallet.org/mcp"
-}
-]
-},
-{
 "name": "dir:snowsignals.io",
 "kind": "remote",
 "remotes": [
@@ -6216,34 +6070,6 @@
 {
 "type": "sse",
 "url": "https://snowsignals.io/mcp"
-}
-]
-},
-{
-"name": "dir:rpc.swiftnodes.io",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://rpc.swiftnodes.io/mcp"
-},
-{
-"type": "sse",
-"url": "https://rpc.swiftnodes.io/mcp"
-}
-]
-},
-{
-"name": "dir:ablaut.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://api.ablaut.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://api.ablaut.dev/mcp"
 }
 ]
 },
@@ -6332,56 +6158,6 @@
 ]
 },
 {
-"name": "dir:bonker.wtf",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://bonker.wtf/docs/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://bonker.wtf/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://bonker.wtf/api/mcp"
-}
-]
-},
-{
-"name": "dir:cambrianmusic.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.cambrianmusic.com"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.cambrianmusic.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.cambrianmusic.com/mcp"
-}
-]
-},
-{
-"name": "dir:coinugget.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.coinugget.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.coinugget.com/mcp"
-}
-]
-},
-{
 "name": "dir:cortexcloud.org",
 "kind": "remote",
 "remotes": [
@@ -6420,48 +6196,6 @@
 {
 "type": "sse",
 "url": "https://directorslookbook.app/mcp"
-}
-]
-},
-{
-"name": "dir:epicpxls.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.epicpxls.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.epicpxls.com/mcp"
-}
-]
-},
-{
-"name": "dir:exactpdf.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://exactpdf.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://exactpdf.com/mcp"
-}
-]
-},
-{
-"name": "dir:feeless402.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://feeless402.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://feeless402.com/mcp"
 }
 ]
 },
@@ -6536,20 +6270,6 @@
 ]
 },
 {
-"name": "dir:madegooddesigns.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://madegooddesigns.com/inspiration/mcp"
-},
-{
-"type": "sse",
-"url": "https://madegooddesigns.com/inspiration/mcp"
-}
-]
-},
-{
 "name": "dir:mnogo-reels.ru",
 "kind": "remote",
 "remotes": [
@@ -6564,62 +6284,6 @@
 ]
 },
 {
-"name": "dir:mondello.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mondello.dev/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://mondello.dev/api/mcp"
-}
-]
-},
-{
-"name": "dir:motionprompts.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://motionprompts.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://motionprompts.dev/mcp"
-}
-]
-},
-{
-"name": "dir:octodamus.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://api.octodamus.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://api.octodamus.com/mcp"
-}
-]
-},
-{
-"name": "dir:oxaide.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://oxaide.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://oxaide.com/mcp"
-}
-]
-},
-{
 "name": "dir:reelsi.ai",
 "kind": "remote",
 "remotes": [
@@ -6630,20 +6294,6 @@
 {
 "type": "sse",
 "url": "https://reelsi.ai/mcp"
-}
-]
-},
-{
-"name": "dir:rendben.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://rendben.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://rendben.com/mcp"
 }
 ]
 },
@@ -6726,20 +6376,6 @@
 ]
 },
 {
-"name": "dir:valuescope.app",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.valuescope.app/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.valuescope.app/mcp"
-}
-]
-},
-{
 "name": "dir:wafergraph.com",
 "kind": "remote",
 "remotes": [
@@ -6796,38 +6432,6 @@
 ]
 },
 {
-"name": "dir:free2aitools.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://free2aitools.com/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://free2aitools.com/api/mcp"
-}
-]
-},
-{
-"name": "dir:henrik-bondtofte.dk",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.henrik-bondtofte.dk"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.henrik-bondtofte.dk/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.henrik-bondtofte.dk/mcp"
-}
-]
-},
-{
 "name": "dir:llmaudit.app",
 "kind": "remote",
 "remotes": [
@@ -6838,20 +6442,6 @@
 {
 "type": "sse",
 "url": "https://mcp.llmaudit.app/mcp"
-}
-]
-},
-{
-"name": "dir:mediclic.org",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.mediclic.org/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.mediclic.org/mcp"
 }
 ]
 },
@@ -6870,80 +6460,6 @@
 ]
 },
 {
-"name": "dir:rgate.io",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.rgate.io/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.rgate.io/api/mcp"
-}
-]
-},
-{
-"name": "dir:index.percall.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://index.percall.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://index.percall.dev/mcp"
-}
-]
-},
-{
-"name": "dir:verityscore.io",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.verityscore.io/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.verityscore.io/mcp"
-}
-]
-},
-{
-"name": "dir:1f916.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://1f916.ai/mcp/read"
-},
-{
-"type": "streamable-http",
-"url": "https://1f916.ai/mcp"
-},
-{
-"type": "sse",
-"url": "https://1f916.ai/mcp"
-}
-]
-},
-{
-"name": "dir:search.aiacts.app",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://search.aiacts.app/mcp"
-},
-{
-"type": "sse",
-"url": "https://search.aiacts.app/mcp"
-}
-]
-},
-{
 "name": "dir:anclum.com",
 "kind": "remote",
 "remotes": [
@@ -6958,20 +6474,6 @@
 ]
 },
 {
-"name": "dir:app.nz",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://app.nz/mcp"
-},
-{
-"type": "sse",
-"url": "https://app.nz/mcp"
-}
-]
-},
-{
 "name": "dir:betrend.im",
 "kind": "remote",
 "remotes": [
@@ -6982,20 +6484,6 @@
 {
 "type": "sse",
 "url": "https://betrend.im/mcp"
-}
-]
-},
-{
-"name": "dir:carapi.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.carapi.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.carapi.dev/mcp"
 }
 ]
 },
@@ -7018,20 +6506,6 @@
 ]
 },
 {
-"name": "dir:briefs.94.130.204.220.sslip.io",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://briefs.94.130.204.220.sslip.io/mcp"
-},
-{
-"type": "sse",
-"url": "https://briefs.94.130.204.220.sslip.io/mcp"
-}
-]
-},
-{
 "name": "dir:demo.fondouk.dev",
 "kind": "remote",
 "remotes": [
@@ -7042,34 +6516,6 @@
 {
 "type": "sse",
 "url": "https://demo.fondouk.dev/fondouk/ucp/mcp"
-}
-]
-},
-{
-"name": "dir:ghostnode.my.id",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://ghostnode.my.id/mcp"
-},
-{
-"type": "sse",
-"url": "https://ghostnode.my.id/mcp"
-}
-]
-},
-{
-"name": "dir:fk2efxqdersj346fbaw43tpqwi0qmist.lambda-url.us-west-2.on.aws",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://fk2efxqdersj346fbaw43tpqwi0qmist.lambda-url.us-west-2.on.aws/mcp"
-},
-{
-"type": "sse",
-"url": "https://fk2efxqdersj346fbaw43tpqwi0qmist.lambda-url.us-west-2.on.aws/mcp"
 }
 ]
 },
@@ -7102,34 +6548,6 @@
 ]
 },
 {
-"name": "dir:pickleball3.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://pickleball3.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://pickleball3.com/mcp"
-}
-]
-},
-{
-"name": "dir:pulsardevelopments.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.pulsardevelopments.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.pulsardevelopments.com/mcp"
-}
-]
-},
-{
 "name": "dir:realestatecapitale.ma",
 "kind": "remote",
 "remotes": [
@@ -7140,34 +6558,6 @@
 {
 "type": "sse",
 "url": "https://realestatecapitale.ma/mcp"
-}
-]
-},
-{
-"name": "dir:sansfiction.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://sansfiction.com/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://sansfiction.com/api/mcp"
-}
-]
-},
-{
-"name": "dir:gunsnation.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://api.gunsnation.com/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://api.gunsnation.com/api/mcp"
 }
 ]
 },
@@ -7196,34 +6586,6 @@
 {
 "type": "sse",
 "url": "https://mcp.usetrackly.app/api/mcp"
-}
-]
-},
-{
-"name": "dir:graphifymd.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.graphifymd.com/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.graphifymd.com/api/mcp"
-}
-]
-},
-{
-"name": "dir:doco.page",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://api.doco.page/mcp"
-},
-{
-"type": "sse",
-"url": "https://api.doco.page/mcp"
 }
 ]
 },
@@ -7312,34 +6674,6 @@
 ]
 },
 {
-"name": "dir:tryvalor.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.tryvalor.ai/mcp/public"
-},
-{
-"type": "sse",
-"url": "https://www.tryvalor.ai/mcp/public"
-}
-]
-},
-{
-"name": "dir:vostride.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://vostride.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://vostride.com/mcp"
-}
-]
-},
-{
 "name": "dir:thedailylesson.com",
 "kind": "remote",
 "remotes": [
@@ -7364,20 +6698,6 @@
 {
 "type": "sse",
 "url": "https://mcp.hypertask.ai/mcp"
-}
-]
-},
-{
-"name": "dir:middleverse.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://middleverse.ai/mcp"
-},
-{
-"type": "sse",
-"url": "https://middleverse.ai/mcp"
 }
 ]
 },
@@ -7442,20 +6762,6 @@
 ]
 },
 {
-"name": "dir:haidaa.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.haidaa.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.haidaa.com/mcp"
-}
-]
-},
-{
 "name": "dir:memcell.ai",
 "kind": "remote",
 "remotes": [
@@ -7498,24 +6804,6 @@
 ]
 },
 {
-"name": "dir:aiacts.app",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.aiacts.app"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.aiacts.app/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.aiacts.app/mcp"
-}
-]
-},
-{
 "name": "dir:anylawyer.com",
 "kind": "remote",
 "remotes": [
@@ -7554,20 +6842,6 @@
 {
 "type": "sse",
 "url": "https://api.axiomworks.co.uk/mcp"
-}
-]
-},
-{
-"name": "dir:blynk.cloud",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://blynk.cloud/mcp"
-},
-{
-"type": "sse",
-"url": "https://blynk.cloud/mcp"
 }
 ]
 },
@@ -7618,20 +6892,6 @@
 ]
 },
 {
-"name": "dir:luiscore.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://luiscore.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://luiscore.com/mcp"
-}
-]
-},
-{
 "name": "dir:compoundinterest.ing",
 "kind": "remote",
 "remotes": [
@@ -7650,20 +6910,6 @@
 ]
 },
 {
-"name": "dir:conduceporlibre.es",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://conduceporlibre.es/mcp"
-},
-{
-"type": "sse",
-"url": "https://conduceporlibre.es/mcp"
-}
-]
-},
-{
 "name": "dir:dabloons.net",
 "kind": "remote",
 "remotes": [
@@ -7674,20 +6920,6 @@
 {
 "type": "sse",
 "url": "https://dabloons.net/mcp"
-}
-]
-},
-{
-"name": "dir:danielsuchan.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.danielsuchan.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.danielsuchan.dev/mcp"
 }
 ]
 },
@@ -7776,34 +7008,6 @@
 ]
 },
 {
-"name": "dir:geox.arif-fazil.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://geox.arif-fazil.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://geox.arif-fazil.com/mcp"
-}
-]
-},
-{
-"name": "dir:openapi.gmgn.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://openapi.gmgn.ai/mcp/public"
-},
-{
-"type": "sse",
-"url": "https://openapi.gmgn.ai/mcp/public"
-}
-]
-},
-{
 "name": "dir:gracker.ai",
 "kind": "remote",
 "remotes": [
@@ -7814,80 +7018,6 @@
 {
 "type": "sse",
 "url": "https://gracker.ai/platform/ai-visibility/mcp"
-}
-]
-},
-{
-"name": "dir:hello.new",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://api.hello.new/mcp"
-},
-{
-"type": "sse",
-"url": "https://api.hello.new/mcp"
-}
-]
-},
-{
-"name": "dir:hotelsage.io",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://hotelsage.io/mcp"
-},
-{
-"type": "sse",
-"url": "https://hotelsage.io/mcp"
-}
-]
-},
-{
-"name": "dir:insureai.app",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.insureai.app"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.insureai.app/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.insureai.app/mcp"
-}
-]
-},
-{
-"name": "dir:intellibookai.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.intellibookai.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.intellibookai.com/mcp"
-}
-]
-},
-{
-"name": "dir:italyfare.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://italyfare.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://italyfare.com/mcp"
 }
 ]
 },
@@ -7930,20 +7060,6 @@
 {
 "type": "sse",
 "url": "https://openapi.longbridge.com/mcp"
-}
-]
-},
-{
-"name": "dir:munche.define404.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://munche.define404.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://munche.define404.com/mcp"
 }
 ]
 },
@@ -8028,20 +7144,6 @@
 {
 "type": "sse",
 "url": "https://mcp.pingram.io"
-}
-]
-},
-{
-"name": "dir:plotspeaks.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://plotspeaks.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://plotspeaks.com/mcp"
 }
 ]
 },
@@ -8144,20 +7246,6 @@
 ]
 },
 {
-"name": "dir:sim.shipvo.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://sim.shipvo.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://sim.shipvo.dev/mcp"
-}
-]
-},
-{
 "name": "dir:shortformkit.com",
 "kind": "remote",
 "remotes": [
@@ -8190,20 +7278,6 @@
 ]
 },
 {
-"name": "dir:stdflow.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://stdflow.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://stdflow.com/mcp"
-}
-]
-},
-{
 "name": "dir:dash.thrume.app",
 "kind": "remote",
 "remotes": [
@@ -8228,34 +7302,6 @@
 {
 "type": "sse",
 "url": "https://thrume.app/docs/mcp"
-}
-]
-},
-{
-"name": "dir:tnc.com.ua",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://tnc.com.ua/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://tnc.com.ua/api/mcp"
-}
-]
-},
-{
-"name": "dir:agentic-kit.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://agentic-kit.dev/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://agentic-kit.dev/api/mcp"
 }
 ]
 },
@@ -8348,20 +7394,6 @@
 ]
 },
 {
-"name": "dir:insightapp.life",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://insightapp.life/mcp"
-},
-{
-"type": "sse",
-"url": "https://insightapp.life/mcp"
-}
-]
-},
-{
 "name": "dir:yodu.ai",
 "kind": "remote",
 "remotes": [
@@ -8402,356 +7434,176 @@
 ]
 },
 {
-"name": "dir:mystreetdata.com",
+"name": "dir:higgsfield.ai",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://mystreetdata.com/api/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mystreetdata.com/mcp"
+"url": "https://mcp.higgsfield.ai/mcp"
 },
 {
 "type": "sse",
-"url": "https://mystreetdata.com/mcp"
+"url": "https://mcp.higgsfield.ai/mcp"
 }
 ]
 },
 {
-"name": "dir:skybridgepackager.clauxel.com",
+"name": "dir:pictory.ai",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://skybridgepackager.clauxel.com/mcp"
+"url": "https://mcp.pictory.ai/mcp"
 },
 {
 "type": "sse",
-"url": "https://skybridgepackager.clauxel.com/mcp"
+"url": "https://mcp.pictory.ai/mcp"
 }
 ]
 },
 {
-"name": "dir:agenticbudgetrouter.clauxel.com",
+"name": "dir:replicate.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://agenticbudgetrouter.clauxel.com/mcp"
+"url": "https://mcp.replicate.com"
 },
 {
 "type": "sse",
-"url": "https://agenticbudgetrouter.clauxel.com/mcp"
+"url": "https://mcp.replicate.com"
 }
 ]
 },
 {
-"name": "dir:corpusiq.io",
+"name": "dir:agents.serviqo.co",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://www.corpusiq.io/docs/hermes/mcp/mcp-apps-interactive-ui"
-},
-{
-"type": "streamable-http",
-"url": "https://www.corpusiq.io/mcp"
+"url": "https://agents.serviqo.co/mcp"
 },
 {
 "type": "sse",
-"url": "https://www.corpusiq.io/mcp"
+"url": "https://agents.serviqo.co/mcp"
 }
 ]
 },
 {
-"name": "dir:habits.darmousseh.com",
+"name": "dir:larkpulse.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://habits.darmousseh.com/mcp"
+"url": "https://app.larkpulse.com/api/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://www.larkpulse.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://habits.darmousseh.com/mcp"
+"url": "https://www.larkpulse.com/mcp"
 }
 ]
 },
 {
-"name": "dir:geoly.ai",
+"name": "dir:deskfleet.dev",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://geoly.ai/open/mcp"
+"url": "https://mcp.deskfleet.dev/health"
 },
 {
 "type": "streamable-http",
-"url": "https://app.geoly.ai/api/mcp"
+"url": "https://mcp.deskfleet.dev/mcp"
 },
 {
 "type": "streamable-http",
-"url": "https://app.geoly.ai/api/mcp/v1"
+"url": "https://deskfleet.dev/mcp-multi-agent-orchestration"
 },
 {
 "type": "sse",
-"url": "https://app.geoly.ai/api/mcp/v1"
+"url": "https://deskfleet.dev/mcp-multi-agent-orchestration"
 }
 ]
 },
 {
-"name": "dir:pptmasterdeck.clauxel.com",
+"name": "dir:getrush.ai",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://pptmasterdeck.clauxel.com/mcp"
+"url": "https://getrush.ai/docs/concepts/mcp-server"
 },
 {
 "type": "sse",
-"url": "https://pptmasterdeck.clauxel.com/mcp"
+"url": "https://getrush.ai/docs/concepts/mcp-server"
 }
 ]
 },
 {
-"name": "dir:ledgo.io",
+"name": "dir:xxxxxxxxxxxx.hostc.app",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://ledgo.io/api/mcp"
+"url": "https://xxxxxxxxxxxx.hostc.app/mcp"
 },
 {
 "type": "sse",
-"url": "https://ledgo.io/api/mcp"
+"url": "https://xxxxxxxxxxxx.hostc.app/mcp"
 }
 ]
 },
 {
-"name": "dir:sandbox.emissaoja.com.br",
+"name": "dir:onehub.world",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://sandbox.emissaoja.com.br/mcp"
+"url": "https://onehub.world/.well-known/oauth-protected-resource/api/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://onehub.world/api/mcp"
 },
 {
 "type": "sse",
-"url": "https://sandbox.emissaoja.com.br/mcp"
+"url": "https://onehub.world/api/mcp"
 }
 ]
 },
 {
-"name": "dir:crm-connector.com",
+"name": "dir:public-datasource-mcp.clema.ai",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://crm-connector.com/platform/mcp"
+"url": "https://public-datasource-mcp.clema.ai/mcp"
 },
 {
 "type": "sse",
-"url": "https://crm-connector.com/platform/mcp"
+"url": "https://public-datasource-mcp.clema.ai/mcp"
 }
 ]
 },
 {
-"name": "dir:sodural.com",
+"name": "dir:surroscore.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://sodural.com/mcp"
+"url": "https://surroscore.com/mcp"
 },
 {
 "type": "streamable-http",
-"url": "https://sodural.com/mcp/brain"
+"url": "https://surroscore.com/mcp-server.html"
 },
 {
 "type": "sse",
-"url": "https://sodural.com/mcp/brain"
-}
-]
-},
-{
-"name": "dir:spaces.peakflo.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://spaces.peakflo.ai/docs/mcp"
-},
-{
-"type": "sse",
-"url": "https://spaces.peakflo.ai/docs/mcp"
-}
-]
-},
-{
-"name": "dir:omkar.cloud",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.omkar.cloud"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.omkar.cloud/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.omkar.cloud/mcp"
-}
-]
-},
-{
-"name": "dir:domain.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.domain.com"
-},
-{
-"type": "sse",
-"url": "https://mcp.domain.com"
-}
-]
-},
-{
-"name": "dir:expense-tracker-remote-mcp-servr.fastmcp.app",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://expense-tracker-remote-mcp-servr.fastmcp.app/mcp"
-},
-{
-"type": "sse",
-"url": "https://expense-tracker-remote-mcp-servr.fastmcp.app/mcp"
-}
-]
-},
-{
-"name": "dir:semblecodesearchgate.clauxel.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://semblecodesearchgate.clauxel.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://semblecodesearchgate.clauxel.com/mcp"
-}
-]
-},
-{
-"name": "dir:codegraphcontext.clauxel.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://codegraphcontext.clauxel.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://codegraphcontext.clauxel.com/mcp"
-}
-]
-},
-{
-"name": "dir:synapse.sh",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.synapse.sh/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.synapse.sh/mcp"
-}
-]
-},
-{
-"name": "dir:synapse.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.synapse.dev"
-},
-{
-"type": "sse",
-"url": "https://mcp.synapse.dev"
-}
-]
-},
-{
-"name": "dir:pulse.studiosphere.space",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://pulse.studiosphere.space/mcp"
-},
-{
-"type": "sse",
-"url": "https://pulse.studiosphere.space/mcp"
-}
-]
-},
-{
-"name": "dir:forge.myrlin.io",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://forge.myrlin.io/docs/mcp"
-},
-{
-"type": "sse",
-"url": "https://forge.myrlin.io/docs/mcp"
-}
-]
-},
-{
-"name": "dir:wotsy.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://wotsy.com/.well-known/mcp/server-card.json"
-},
-{
-"type": "streamable-http",
-"url": "https://wotsy.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://wotsy.com/mcp"
-}
-]
-},
-{
-"name": "dir:mcpservers.org",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcpservers.org/servers/formgong/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcpservers.org/servers/esimmentor/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcpservers.org/servers/esimmentor/mcp"
+"url": "https://surroscore.com/mcp-server.html"
 }
 ]
 },
@@ -8840,16 +7692,16 @@
 ]
 },
 {
-"name": "dir:us.timecharm.ru",
+"name": "dir:sponsorjobs.co",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://us.timecharm.ru/api/mcp"
+"url": "https://sponsorjobs.co/mcp"
 },
 {
 "type": "sse",
-"url": "https://us.timecharm.ru/api/mcp"
+"url": "https://sponsorjobs.co/mcp"
 }
 ]
 },
@@ -8868,300 +7720,86 @@
 ]
 },
 {
-"name": "dir:suarga.app",
+"name": "dir:hermesagent.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://suarga.app/docs/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://api.suarga.app/mcp"
+"url": "https://hermesagent.com/docs/user-guide/features/mcp"
 },
 {
 "type": "sse",
-"url": "https://api.suarga.app/mcp"
+"url": "https://hermesagent.com/docs/user-guide/features/mcp"
 }
 ]
 },
 {
-"name": "dir:floo.design",
+"name": "dir:domain.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://floo.design/docs/agents/mcp-tools"
-},
-{
-"type": "streamable-http",
-"url": "https://floo.design/mcp"
+"url": "https://mcp.domain.com"
 },
 {
 "type": "sse",
-"url": "https://floo.design/mcp"
+"url": "https://mcp.domain.com"
 }
 ]
 },
 {
-"name": "dir:notes-mcp.gregale.app",
+"name": "dir:boutiqo.co",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://notes-mcp.gregale.app/.well-known/oauth-protected-resource/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://notes-mcp.gregale.app/mcp"
+"url": "https://boutiqo.co/api/mcp"
 },
 {
 "type": "sse",
-"url": "https://notes-mcp.gregale.app/mcp"
+"url": "https://boutiqo.co/api/mcp"
 }
 ]
 },
 {
-"name": "dir:monoplan.io",
+"name": "dir:codegworkspace.clauxel.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://monoplan.io/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://monoplan.io/mcp-connection/chatgpt"
-},
-{
-"type": "streamable-http",
-"url": "https://monoplan.io/mcp-connection/claude"
-},
-{
-"type": "streamable-http",
-"url": "https://app.monoplan.io/.well-known/oauth-protected-resource/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://app.monoplan.io/mcp"
+"url": "https://codegworkspace.clauxel.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://app.monoplan.io/mcp"
+"url": "https://codegworkspace.clauxel.com/mcp"
 }
 ]
 },
 {
-"name": "dir:agents.serviqo.co",
+"name": "dir:agentskillupdategate.clauxel.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://agents.serviqo.co/mcp"
+"url": "https://agentskillupdategate.clauxel.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://agents.serviqo.co/mcp"
+"url": "https://agentskillupdategate.clauxel.com/mcp"
 }
 ]
 },
 {
-"name": "dir:larkpulse.com",
+"name": "dir:dynamicfeed.ai",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://app.larkpulse.com/api/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://www.larkpulse.com/mcp"
+"url": "https://dynamicfeed.ai/mcp"
 },
 {
 "type": "sse",
-"url": "https://www.larkpulse.com/mcp"
-}
-]
-},
-{
-"name": "dir:xxxxxxxxxxxx.hostc.app",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://xxxxxxxxxxxx.hostc.app/mcp"
-},
-{
-"type": "sse",
-"url": "https://xxxxxxxxxxxx.hostc.app/mcp"
-}
-]
-},
-{
-"name": "dir:onehub.world",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://onehub.world/.well-known/oauth-protected-resource/api/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://onehub.world/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://onehub.world/api/mcp"
-}
-]
-},
-{
-"name": "dir:eacpainting.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.eacpainting.com/.well-known/mcp/server-card.json"
-},
-{
-"type": "streamable-http",
-"url": "https://www.eacpainting.com/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.eacpainting.com/api/mcp"
-}
-]
-},
-{
-"name": "dir:a2abulk.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://a2abulk.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://a2abulk.com/mcp"
-}
-]
-},
-{
-"name": "dir:getrush.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://getrush.ai/docs/concepts/mcp-server"
-},
-{
-"type": "sse",
-"url": "https://getrush.ai/docs/concepts/mcp-server"
-}
-]
-},
-{
-"name": "dir:deskfleet.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.deskfleet.dev/health"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.deskfleet.dev/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://deskfleet.dev/mcp-multi-agent-orchestration"
-},
-{
-"type": "sse",
-"url": "https://deskfleet.dev/mcp-multi-agent-orchestration"
-}
-]
-},
-{
-"name": "dir:zeroidagent.clauxel.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://zeroidagent.clauxel.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://zeroidagent.clauxel.com/mcp"
-}
-]
-},
-{
-"name": "dir:llmstxtmcp.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://llmstxtmcp.dev/.well-known/mcp/server-card.json"
-},
-{
-"type": "streamable-http",
-"url": "https://llmstxtmcp.dev/.well-known/mcp/server.json"
-},
-{
-"type": "streamable-http",
-"url": "https://llmstxtmcp.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://llmstxtmcp.dev/mcp"
-}
-]
-},
-{
-"name": "dir:goextrovert.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.goextrovert.com"
-},
-{
-"type": "sse",
-"url": "https://mcp.goextrovert.com"
-}
-]
-},
-{
-"name": "dir:constructionrobots.com.au",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://constructionrobots.com.au/api/mcp/server-card"
-},
-{
-"type": "streamable-http",
-"url": "https://constructionrobots.com.au/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://constructionrobots.com.au/api/mcp"
-}
-]
-},
-{
-"name": "dir:uniplug.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.uniplug.ai"
-},
-{
-"type": "sse",
-"url": "https://mcp.uniplug.ai"
+"url": "https://dynamicfeed.ai/mcp"
 }
 ]
 },
@@ -9244,20 +7882,16 @@
 ]
 },
 {
-"name": "dir:realaiusecases.dev",
+"name": "dir:ronaldogoalstotal.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://realaiusecases.dev/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://realaiusecases.dev/mcp-server"
+"url": "https://ronaldogoalstotal.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://realaiusecases.dev/mcp-server"
+"url": "https://ronaldogoalstotal.com/mcp"
 }
 ]
 },
@@ -9276,6 +7910,28 @@
 ]
 },
 {
+"name": "dir:user.nicemini.cn",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://user.nicemini.cn/about/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://user.nicemini.cn/.well-known/mcp/server-card.json"
+},
+{
+"type": "streamable-http",
+"url": "https://user.nicemini.cn/api/v1/prism/mcp"
+},
+{
+"type": "sse",
+"url": "https://user.nicemini.cn/api/v1/prism/mcp"
+}
+]
+},
+{
 "name": "dir:schemadriftgate.clauxel.com",
 "kind": "remote",
 "remotes": [
@@ -9286,476 +7942,6 @@
 {
 "type": "sse",
 "url": "https://schemadriftgate.clauxel.com/mcp"
-}
-]
-},
-{
-"name": "dir:vs-open.link",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://vs-open.link/mcp-install"
-},
-{
-"type": "sse",
-"url": "https://vs-open.link/mcp-install"
-}
-]
-},
-{
-"name": "dir:ago.mintlify.app",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://ago.mintlify.app/api/mcp-oauth"
-},
-{
-"type": "streamable-http",
-"url": "https://ago.mintlify.app/api/mcp-tool-api"
-},
-{
-"type": "streamable-http",
-"url": "https://ago.mintlify.app/guides/mcp-integration-howto"
-},
-{
-"type": "sse",
-"url": "https://ago.mintlify.app/guides/mcp-integration-howto"
-}
-]
-},
-{
-"name": "dir:maliang.wizthink.cn",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://maliang.wizthink.cn/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://maliang.wizthink.cn/api/mcp"
-}
-]
-},
-{
-"name": "dir:agentmonitorrelay.clauxel.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://agentmonitorrelay.clauxel.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://agentmonitorrelay.clauxel.com/mcp"
-}
-]
-},
-{
-"name": "dir:zerolangcompiler.clauxel.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://zerolangcompiler.clauxel.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://zerolangcompiler.clauxel.com/mcp"
-}
-]
-},
-{
-"name": "dir:connect.singchat.org",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://connect.singchat.org/mcp"
-},
-{
-"type": "sse",
-"url": "https://connect.singchat.org/mcp"
-}
-]
-},
-{
-"name": "dir:relevanceai.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://relevanceai.com/docs/integrations/mcp/mcp-client"
-},
-{
-"type": "sse",
-"url": "https://relevanceai.com/docs/integrations/mcp/mcp-client"
-}
-]
-},
-{
-"name": "dir:kenko-mcp.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://kenko-mcp.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://kenko-mcp.com/mcp"
-}
-]
-},
-{
-"name": "dir:company.mcp.steadyscrape.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://company.mcp.steadyscrape.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://company.mcp.steadyscrape.dev/mcp"
-}
-]
-},
-{
-"name": "dir:laneroute.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.laneroute.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://laneroute.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://laneroute.com/mcp"
-}
-]
-},
-{
-"name": "dir:occavia.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.occavia.com/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.occavia.com/api/mcp"
-}
-]
-},
-{
-"name": "dir:oglabs.io",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://oglabs.io/api/mcp/server-card"
-},
-{
-"type": "streamable-http",
-"url": "https://oglabs.io/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://oglabs.io/api/mcp"
-}
-]
-},
-{
-"name": "dir:mcpuptimeledger.clauxel.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcpuptimeledger.clauxel.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcpuptimeledger.clauxel.com/mcp"
-}
-]
-},
-{
-"name": "dir:hyperframesrender.clauxel.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://hyperframesrender.clauxel.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://hyperframesrender.clauxel.com/mcp"
-}
-]
-},
-{
-"name": "dir:narqo.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.narqo.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.narqo.com/mcp"
-}
-]
-},
-{
-"name": "dir:leads.mcp.steadyscrape.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://leads.mcp.steadyscrape.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://leads.mcp.steadyscrape.dev/mcp"
-}
-]
-},
-{
-"name": "dir:quantus.kr",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.quantus.kr/ko/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://www.quantus.kr/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.quantus.kr/mcp"
-}
-]
-},
-{
-"name": "dir:reachstream.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.reachstream.com/email-verifier/mcp-connector-documentation"
-},
-{
-"type": "streamable-http",
-"url": "https://www.reachstream.com/email-verifier/mcp-connector"
-},
-{
-"type": "sse",
-"url": "https://www.reachstream.com/email-verifier/mcp-connector"
-}
-]
-},
-{
-"name": "dir:mapre.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://app.mapre.ai/mcp"
-},
-{
-"type": "sse",
-"url": "https://app.mapre.ai/mcp"
-}
-]
-},
-{
-"name": "dir:nanoip.net",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.nanoip.net/.well-known/oauth-authorization-server"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.nanoip.net/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.nanoip.net/.well-known/oauth-protected-resource"
-},
-{
-"type": "streamable-http",
-"url": "https://www.nanoip.net/tools/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.nanoip.net/tools/mcp"
-}
-]
-},
-{
-"name": "dir:statify.now",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://app.statify.now/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://app.statify.now/api/mcp"
-}
-]
-},
-{
-"name": "dir:videofy.now",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://app.videofy.now/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://app.videofy.now/api/mcp"
-}
-]
-},
-{
-"name": "dir:cdn.jsdelivr.net",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://cdn.jsdelivr.net/npm/mcp-inspector-web@0/badges/connect.svg"
-},
-{
-"type": "streamable-http",
-"url": "https://cdn.jsdelivr.net/npm/mcp-inspector-web@0/badges/try.svg"
-},
-{
-"type": "streamable-http",
-"url": "https://cdn.jsdelivr.net/npm/@hyprmcp/mcp-install-instructions-generator@0.2.0/dist/component/index.css"
-},
-{
-"type": "streamable-http",
-"url": "https://cdn.jsdelivr.net/npm/@hyprmcp/mcp-install-instructions-generator@0.2.0/dist/component/index.js"
-},
-{
-"type": "streamable-http",
-"url": "https://cdn.jsdelivr.net/gh/DevinoSolutions/mcp-servers@main/badges/add-to-cursor.svg"
-},
-{
-"type": "sse",
-"url": "https://cdn.jsdelivr.net/gh/DevinoSolutions/mcp-servers@main/badges/add-to-cursor.svg"
-}
-]
-},
-{
-"name": "dir:playmcp.kakao.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://playmcp.kakao.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://playmcp.kakao.com/mcp/100977376577565838"
-},
-{
-"type": "sse",
-"url": "https://playmcp.kakao.com/mcp/100977376577565838"
-}
-]
-},
-{
-"name": "dir:tracepiishield.clauxel.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://tracepiishield.clauxel.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://tracepiishield.clauxel.com/mcp"
-}
-]
-},
-{
-"name": "dir:veocreditwaste.clauxel.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://veocreditwaste.clauxel.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://veocreditwaste.clauxel.com/mcp"
-}
-]
-},
-{
-"name": "dir:sendandretain.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://sendandretain.com/api/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://sendandretain.com/api/mcp/plugin.zip"
-},
-{
-"type": "streamable-http",
-"url": "https://sendandretain.com/docs/mcp"
-},
-{
-"type": "sse",
-"url": "https://sendandretain.com/docs/mcp"
-}
-]
-},
-{
-"name": "dir:veilink.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.veilink.ai"
-},
-{
-"type": "sse",
-"url": "https://mcp.veilink.ai"
-}
-]
-},
-{
-"name": "dir:eu.veilink.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.eu.veilink.ai"
-},
-{
-"type": "sse",
-"url": "https://mcp.eu.veilink.ai"
 }
 ]
 },
@@ -9980,20 +8166,6 @@
 ]
 },
 {
-"name": "dir:jokes.nico.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://jokes.nico.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://jokes.nico.dev/mcp"
-}
-]
-},
-{
 "name": "dir:outreach2day.com",
 "kind": "remote",
 "remotes": [
@@ -10004,20 +8176,6 @@
 {
 "type": "sse",
 "url": "https://outreach2day.com/mcp"
-}
-]
-},
-{
-"name": "dir:alexmcp.fastmcp.app",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://alexmcp.fastmcp.app/mcp"
-},
-{
-"type": "sse",
-"url": "https://alexmcp.fastmcp.app/mcp"
 }
 ]
 },
@@ -10036,34 +8194,6 @@
 {
 "type": "sse",
 "url": "https://adseditor.app/mcp"
-}
-]
-},
-{
-"name": "dir:onboarding.automatic-demo.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://onboarding.automatic-demo.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://onboarding.automatic-demo.com/mcp"
-}
-]
-},
-{
-"name": "dir:thalius.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.thalius.ai/developers/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.thalius.ai/developers/mcp"
 }
 ]
 },
@@ -10090,16 +8220,16 @@
 ]
 },
 {
-"name": "dir:perfbee.com",
+"name": "dir:thalius.ai",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://perfbee.com/mcp"
+"url": "https://www.thalius.ai/developers/mcp"
 },
 {
 "type": "sse",
-"url": "https://perfbee.com/mcp"
+"url": "https://www.thalius.ai/developers/mcp"
 }
 ]
 },
@@ -10118,6 +8248,34 @@
 ]
 },
 {
+"name": "dir:perfbee.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://perfbee.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://perfbee.com/mcp"
+}
+]
+},
+{
+"name": "dir:mcpblaze.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.mcpblaze.com"
+},
+{
+"type": "sse",
+"url": "https://mcp.mcpblaze.com"
+}
+]
+},
+{
 "name": "dir:clauderules.net",
 "kind": "remote",
 "remotes": [
@@ -10128,6 +8286,34 @@
 {
 "type": "sse",
 "url": "https://clauderules.net/mcp/within-hku1"
+}
+]
+},
+{
+"name": "dir:nekt.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.nekt.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://mcp.nekt.com/mcp"
+}
+]
+},
+{
+"name": "dir:nekt.ai",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://app.nekt.ai/mcp"
+},
+{
+"type": "sse",
+"url": "https://app.nekt.ai/mcp"
 }
 ]
 },
@@ -10146,16 +8332,74 @@
 ]
 },
 {
-"name": "dir:mcpblaze.com",
+"name": "dir:serpward.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://mcp.mcpblaze.com"
+"url": "https://serpward.com/mcp/v1"
+},
+{
+"type": "streamable-http",
+"url": "https://serpward.com/mcp/v1/YOUR-KEY"
+},
+{
+"type": "streamable-http",
+"url": "https://serpward.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://mcp.mcpblaze.com"
+"url": "https://serpward.com/mcp"
+}
+]
+},
+{
+"name": "dir:viralio.ro",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.viralio.ro/mcp"
+},
+{
+"type": "sse",
+"url": "https://mcp.viralio.ro/mcp"
+}
+]
+},
+{
+"name": "dir:map2minecraft.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://map2minecraft.com/mcp/server-card"
+},
+{
+"type": "streamable-http",
+"url": "https://map2minecraft.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://map2minecraft.com/mcp"
+}
+]
+},
+{
+"name": "dir:formhint.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://formhint.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://api.formhint.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://api.formhint.com/mcp"
 }
 ]
 },
@@ -10178,24 +8422,34 @@
 ]
 },
 {
-"name": "dir:credplatform.com",
+"name": "dir:messageone.in",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://mcp.credplatform.com/.well-known/mcp/server-card.json"
+"url": "https://app.messageone.in/mcp/messages"
 },
 {
 "type": "streamable-http",
-"url": "https://mcp.credplatform.com/servers/dead6584b96445209b1f1b444a8b642b/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://www.credplatform.com/connectors/mcp"
+"url": "https://messageone.in/mcp"
 },
 {
 "type": "sse",
-"url": "https://www.credplatform.com/connectors/mcp"
+"url": "https://messageone.in/mcp"
+}
+]
+},
+{
+"name": "dir:orkosi.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://orkosi.com/api/v1/public/mcp"
+},
+{
+"type": "sse",
+"url": "https://orkosi.com/api/v1/public/mcp"
 }
 ]
 },
@@ -10236,34 +8490,6 @@
 ]
 },
 {
-"name": "dir:dev.regroupe-immo.fr",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://dev.regroupe-immo.fr/mcp"
-},
-{
-"type": "sse",
-"url": "https://dev.regroupe-immo.fr/mcp"
-}
-]
-},
-{
-"name": "dir:news.czb.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://news.czb.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://news.czb.com/mcp"
-}
-]
-},
-{
 "name": "dir:developer.mailbeast.ai",
 "kind": "remote",
 "remotes": [
@@ -10292,44 +8518,70 @@
 ]
 },
 {
-"name": "dir:help.dashthis.com",
+"name": "dir:credplatform.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://help.dashthis.com/mcp"
+"url": "https://mcp.credplatform.com/.well-known/mcp/server-card.json"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.credplatform.com/servers/dead6584b96445209b1f1b444a8b642b/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://www.credplatform.com/connectors/mcp"
 },
 {
 "type": "sse",
-"url": "https://help.dashthis.com/mcp"
+"url": "https://www.credplatform.com/connectors/mcp"
 }
 ]
 },
 {
-"name": "dir:dotfun.co",
+"name": "dir:peacelimoservice.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://www.dotfun.co/iris/mcp"
+"url": "https://peacelimoservice.com/mcp/server-card"
+},
+{
+"type": "streamable-http",
+"url": "https://peacelimoservice.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://www.dotfun.co/iris/mcp"
+"url": "https://peacelimoservice.com/mcp"
 }
 ]
 },
 {
-"name": "dir:iris.dotfun.co",
+"name": "dir:tobeblossom.ru",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://api.iris.dotfun.co/api/v1/mcp"
+"url": "https://tobeblossom.ru/mcp"
 },
 {
 "type": "sse",
-"url": "https://api.iris.dotfun.co/api/v1/mcp"
+"url": "https://tobeblossom.ru/mcp"
+}
+]
+},
+{
+"name": "dir:backend.platform.tobeblossom.ru",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://backend.platform.tobeblossom.ru/api/mcp"
+},
+{
+"type": "sse",
+"url": "https://backend.platform.tobeblossom.ru/api/mcp"
 }
 ]
 },
@@ -10380,6 +8632,62 @@
 {
 "type": "sse",
 "url": "https://worldweatherlive.io/mcp"
+}
+]
+},
+{
+"name": "dir:help.dashthis.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://help.dashthis.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://help.dashthis.com/mcp"
+}
+]
+},
+{
+"name": "dir:dotfun.co",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://www.dotfun.co/iris/mcp"
+},
+{
+"type": "sse",
+"url": "https://www.dotfun.co/iris/mcp"
+}
+]
+},
+{
+"name": "dir:iris.dotfun.co",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://api.iris.dotfun.co/api/v1/mcp"
+},
+{
+"type": "sse",
+"url": "https://api.iris.dotfun.co/api/v1/mcp"
+}
+]
+},
+{
+"name": "dir:dev.regroupe-immo.fr",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://dev.regroupe-immo.fr/mcp"
+},
+{
+"type": "sse",
+"url": "https://dev.regroupe-immo.fr/mcp"
 }
 ]
 },
@@ -10442,28 +8750,6 @@
 {
 "type": "streamable-http",
 "url": "https://server.local/sse"
-}
-]
-},
-{
-"name": "dir:aianytime.net",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.aianytime.net/s/blockvectra"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.aianytime.net/badge/blockvectra.svg"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.aianytime.net/s/graviola"
-},
-{
-"type": "sse",
-"url": "https://mcp.aianytime.net/s/graviola"
 }
 ]
 },
@@ -10536,58 +8822,16 @@
 ]
 },
 {
-"name": "dir:scorecard.dev",
+"name": "dir:workit.automagik.si",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://api.scorecard.dev/projects/github.com/ni-c/mcp-hub/badge"
+"url": "https://workit.automagik.si/mcp"
 },
 {
 "type": "sse",
-"url": "https://api.scorecard.dev/projects/github.com/ni-c/mcp-hub/badge"
-}
-]
-},
-{
-"name": "dir:badge.socket.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://badge.socket.dev/npm/package/@ni-c/mcp-hub"
-},
-{
-"type": "sse",
-"url": "https://badge.socket.dev/npm/package/@ni-c/mcp-hub"
-}
-]
-},
-{
-"name": "dir:socket.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://socket.dev/npm/package/@ni-c/mcp-hub"
-},
-{
-"type": "sse",
-"url": "https://socket.dev/npm/package/@ni-c/mcp-hub"
-}
-]
-},
-{
-"name": "dir:example.net",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.example.net"
-},
-{
-"type": "sse",
-"url": "https://mcp.example.net"
+"url": "https://workit.automagik.si/mcp"
 }
 ]
 },
@@ -10684,16 +8928,58 @@
 ]
 },
 {
-"name": "dir:mcp-domains.webhosting4u.gr",
+"name": "dir:scorecard.dev",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://mcp-domains.webhosting4u.gr/mcp"
+"url": "https://api.scorecard.dev/projects/github.com/ni-c/mcp-hub/badge"
 },
 {
 "type": "sse",
-"url": "https://mcp-domains.webhosting4u.gr/mcp"
+"url": "https://api.scorecard.dev/projects/github.com/ni-c/mcp-hub/badge"
+}
+]
+},
+{
+"name": "dir:badge.socket.dev",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://badge.socket.dev/npm/package/@ni-c/mcp-hub"
+},
+{
+"type": "sse",
+"url": "https://badge.socket.dev/npm/package/@ni-c/mcp-hub"
+}
+]
+},
+{
+"name": "dir:socket.dev",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://socket.dev/npm/package/@ni-c/mcp-hub"
+},
+{
+"type": "sse",
+"url": "https://socket.dev/npm/package/@ni-c/mcp-hub"
+}
+]
+},
+{
+"name": "dir:example.net",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.example.net"
+},
+{
+"type": "sse",
+"url": "https://mcp.example.net"
 }
 ]
 },
@@ -10722,24 +9008,6 @@
 {
 "type": "sse",
 "url": "https://mcp.com.ai"
-}
-]
-},
-{
-"name": "dir:uapis.cn",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://uapis.cn/.well-known/mcp/server-card.json"
-},
-{
-"type": "streamable-http",
-"url": "https://uapis.cn/mcp"
-},
-{
-"type": "sse",
-"url": "https://uapis.cn/mcp"
 }
 ]
 },
@@ -10832,24 +9100,6 @@
 ]
 },
 {
-"name": "dir:goreportcard.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://goreportcard.com/report/github.com/P4ST4S/mcp-migrate"
-},
-{
-"type": "streamable-http",
-"url": "https://goreportcard.com/badge/github.com/P4ST4S/mcp-migrate"
-},
-{
-"type": "sse",
-"url": "https://goreportcard.com/badge/github.com/P4ST4S/mcp-migrate"
-}
-]
-},
-{
 "name": "dir:athenaeum.xfeatures.net",
 "kind": "remote",
 "remotes": [
@@ -10860,66 +9110,6 @@
 {
 "type": "sse",
 "url": "https://athenaeum.xfeatures.net/mcp"
-}
-]
-},
-{
-"name": "dir:vc7ejtu4kk3ayeiqofkmxxzada0uwpzr.lambda-url.us-east-1.on.aws",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://vc7ejtu4kk3ayeiqofkmxxzada0uwpzr.lambda-url.us-east-1.on.aws/mcp"
-},
-{
-"type": "sse",
-"url": "https://vc7ejtu4kk3ayeiqofkmxxzada0uwpzr.lambda-url.us-east-1.on.aws/mcp"
-}
-]
-},
-{
-"name": "dir:developers.cloudflare.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-agent-api"
-},
-{
-"type": "sse",
-"url": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-agent-api"
-}
-]
-},
-{
-"name": "dir:ott.cornuz.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://ott.cornuz.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://ott.cornuz.com/mcp"
-}
-]
-},
-{
-"name": "dir:ozav.com.br",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.ozav.com.br/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.ozav.com.br"
-},
-{
-"type": "sse",
-"url": "https://mcp.ozav.com.br"
 }
 ]
 },
@@ -10982,16 +9172,66 @@
 ]
 },
 {
-"name": "dir:seriouslysimpleanalytics.com",
+"name": "dir:goreportcard.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://seriouslysimpleanalytics.com/mcp"
+"url": "https://goreportcard.com/report/github.com/P4ST4S/mcp-migrate"
+},
+{
+"type": "streamable-http",
+"url": "https://goreportcard.com/badge/github.com/P4ST4S/mcp-migrate"
 },
 {
 "type": "sse",
-"url": "https://seriouslysimpleanalytics.com/mcp"
+"url": "https://goreportcard.com/badge/github.com/P4ST4S/mcp-migrate"
+}
+]
+},
+{
+"name": "dir:developers.cloudflare.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-agent-api"
+},
+{
+"type": "sse",
+"url": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-agent-api"
+}
+]
+},
+{
+"name": "dir:wpm.2600.chat",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://wpm.2600.chat/mcp"
+},
+{
+"type": "sse",
+"url": "https://wpm.2600.chat/mcp"
+}
+]
+},
+{
+"name": "dir:veida.ai",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://veida.ai/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://veida.ai/api/mcp"
+},
+{
+"type": "sse",
+"url": "https://veida.ai/api/mcp"
 }
 ]
 },
@@ -11014,44 +9254,20 @@
 ]
 },
 {
-"name": "dir:monitor.monis.dpdns.org",
+"name": "dir:suzhe.ai",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://monitor.monis.dpdns.org/mcp"
+"url": "https://suzhe.ai/mcp"
 },
-{
-"type": "sse",
-"url": "https://monitor.monis.dpdns.org/mcp"
-}
-]
-},
-{
-"name": "dir:mcp-runzero-mcp-starter-d15c5da5.run-zero.app",
-"kind": "remote",
-"remotes": [
 {
 "type": "streamable-http",
-"url": "https://mcp-runzero-mcp-starter-d15c5da5.run-zero.app/mcp"
+"url": "https://suzhe.ai/en/mcp-config-generator"
 },
 {
 "type": "sse",
-"url": "https://mcp-runzero-mcp-starter-d15c5da5.run-zero.app/mcp"
-}
-]
-},
-{
-"name": "dir:darkgen.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://api.darkgen.ai/mcp"
-},
-{
-"type": "sse",
-"url": "https://api.darkgen.ai/mcp"
+"url": "https://suzhe.ai/en/mcp-config-generator"
 }
 ]
 },
@@ -11074,16 +9290,30 @@
 ]
 },
 {
-"name": "dir:wpm.2600.chat",
+"name": "dir:aiautocropper.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://wpm.2600.chat/mcp"
+"url": "https://aiautocropper.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://wpm.2600.chat/mcp"
+"url": "https://aiautocropper.com/mcp"
+}
+]
+},
+{
+"name": "dir:darkgen.ai",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://api.darkgen.ai/mcp"
+},
+{
+"type": "sse",
+"url": "https://api.darkgen.ai/mcp"
 }
 ]
 },
@@ -11102,84 +9332,16 @@
 ]
 },
 {
-"name": "dir:....trycloudflare.com",
+"name": "dir:lutsum.am",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://....trycloudflare.com/mcp"
+"url": "https://lutsum.am/mcp"
 },
 {
 "type": "sse",
-"url": "https://....trycloudflare.com/mcp"
-}
-]
-},
-{
-"name": "dir:yuantoutao.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.yuantoutao.com/mcp/trial"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.yuantoutao.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.yuantoutao.com/mcp"
-}
-]
-},
-{
-"name": "dir:tool.mencoro.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://tool.mencoro.com/me/mcp-server"
-},
-{
-"type": "sse",
-"url": "https://tool.mencoro.com/me/mcp-server"
-}
-]
-},
-{
-"name": "dir:scorelook.style",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://scorelook.style/.well-known/mcp/server-card.json"
-},
-{
-"type": "streamable-http",
-"url": "https://scorelook.style/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://scorelook.style/mcp-server"
-},
-{
-"type": "sse",
-"url": "https://scorelook.style/mcp-server"
-}
-]
-},
-{
-"name": "dir:jindao.de",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://jindao.de/mcp"
-},
-{
-"type": "sse",
-"url": "https://jindao.de/mcp"
+"url": "https://lutsum.am/mcp"
 }
 ]
 },
@@ -11212,178 +9374,16 @@
 ]
 },
 {
-"name": "dir:dynamicfeed.ai",
+"name": "dir:tool.mencoro.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://dynamicfeed.ai/mcp"
+"url": "https://tool.mencoro.com/me/mcp-server"
 },
 {
 "type": "sse",
-"url": "https://dynamicfeed.ai/mcp"
-}
-]
-},
-{
-"name": "dir:iaudits.com.au",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.iaudits.com.au/.well-known/mcp.json"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.iaudits.com.au/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.iaudits.com.au/mcp"
-}
-]
-},
-{
-"name": "dir:horizon.iaudits.com.au",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://horizon.iaudits.com.au/mcp"
-},
-{
-"type": "sse",
-"url": "https://horizon.iaudits.com.au/mcp"
-}
-]
-},
-{
-"name": "dir:xbstack.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.xbstack.com/ai/mcp-streamable-http-deployment"
-},
-{
-"type": "streamable-http",
-"url": "https://www.xbstack.com/en/ai/mcp-streamable-http-deployment"
-},
-{
-"type": "streamable-http",
-"url": "https://www.xbstack.com/ai/mcp-streamable-http-sse-pending-timeout"
-},
-{
-"type": "streamable-http",
-"url": "https://www.xbstack.com/en/ai/mcp-streamable-http-sse-pending-timeout"
-},
-{
-"type": "sse",
-"url": "https://www.xbstack.com/en/ai/mcp-streamable-http-sse-pending-timeout"
-}
-]
-},
-{
-"name": "dir:masterailabs.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://masterailabs.com/api/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://masterailabs.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://masterailabs.com/mcp"
-}
-]
-},
-{
-"name": "dir:lensup.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.lensup.ai/catalog.json"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.lensup.ai/server.json"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.lensup.ai/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.lensup.ai/mcp"
-}
-]
-},
-{
-"name": "dir:mbta.metaverseprofessional.tech",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mbta.metaverseprofessional.tech/mcp"
-},
-{
-"type": "sse",
-"url": "https://mbta.metaverseprofessional.tech/mcp"
-}
-]
-},
-{
-"name": "dir:d1soo7510nfzf4.cloudfront.net",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://d1soo7510nfzf4.cloudfront.net/api/mcp"
-},
-{
-"type": "sse",
-"url": "https://d1soo7510nfzf4.cloudfront.net/api/mcp"
-}
-]
-},
-{
-"name": "dir:kozar.razeev.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://kozar.razeev.com/.well-known/oauth-protected-resource/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://kozar.razeev.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://kozar.razeev.com/mcp"
-}
-]
-},
-{
-"name": "dir:withpostage.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://withpostage.com/mcp/read-only"
-},
-{
-"type": "streamable-http",
-"url": "https://withpostage.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://withpostage.com/mcp"
+"url": "https://tool.mencoro.com/me/mcp-server"
 }
 ]
 },
@@ -11434,114 +9434,74 @@
 ]
 },
 {
-"name": "dir:esim-home.com",
+"name": "dir:horizon.iaudits.com.au",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://esim-home.com/api/mcp"
+"url": "https://horizon.iaudits.com.au/mcp"
 },
 {
 "type": "sse",
-"url": "https://esim-home.com/api/mcp"
+"url": "https://horizon.iaudits.com.au/mcp"
 }
 ]
 },
 {
-"name": "dir:edets.com",
+"name": "dir:xbstack.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://edets.com/docs/mcp"
+"url": "https://www.xbstack.com/ai/mcp-streamable-http-deployment"
 },
 {
 "type": "streamable-http",
-"url": "https://edets.com/mcp"
+"url": "https://www.xbstack.com/en/ai/mcp-streamable-http-deployment"
 },
 {
 "type": "streamable-http",
-"url": "https://edets.com/api/mcp"
+"url": "https://www.xbstack.com/ai/mcp-streamable-http-sse-pending-timeout"
+},
+{
+"type": "streamable-http",
+"url": "https://www.xbstack.com/en/ai/mcp-streamable-http-sse-pending-timeout"
 },
 {
 "type": "sse",
-"url": "https://edets.com/api/mcp"
+"url": "https://www.xbstack.com/en/ai/mcp-streamable-http-sse-pending-timeout"
 }
 ]
 },
 {
-"name": "dir:xxx.trycloudflare.com",
+"name": "dir:telefast.org",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://xxx.trycloudflare.com/mcp"
+"url": "https://api.telefast.org/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://telefast.org/mcp"
 },
 {
 "type": "sse",
-"url": "https://xxx.trycloudflare.com/mcp"
+"url": "https://telefast.org/mcp"
 }
 ]
 },
 {
-"name": "dir:orisbuild.com",
+"name": "dir:ihaola.com.cn",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://orisbuild.com/api/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://orisbuild.com/mcp"
+"url": "https://www.ihaola.com.cn/html/mcp-quote.html"
 },
 {
 "type": "sse",
-"url": "https://orisbuild.com/mcp"
-}
-]
-},
-{
-"name": "dir:is-agentic.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://is-agentic.com/scan/domainsense.org/mcp"
-},
-{
-"type": "sse",
-"url": "https://is-agentic.com/scan/domainsense.org/mcp"
-}
-]
-},
-{
-"name": "dir:lauren.uvwx.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.lauren.uvwx.ai/docs/2.1.0/tool-context"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.lauren.uvwx.ai/docs/2.1.0/client"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.lauren.uvwx.ai/docs/2.1.0/server"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.lauren.uvwx.ai/docs/2.1.0/getting-started"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.lauren.uvwx.ai"
-},
-{
-"type": "sse",
-"url": "https://mcp.lauren.uvwx.ai"
+"url": "https://www.ihaola.com.cn/html/mcp-quote.html"
 }
 ]
 },
@@ -11574,138 +9534,6 @@
 {
 "type": "sse",
 "url": "https://cloudwish.online/mcp"
-}
-]
-},
-{
-"name": "dir:checkmyadguy.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://checkmyadguy.com/.well-known/mcp/server-card.json"
-},
-{
-"type": "streamable-http",
-"url": "https://checkmyadguy.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://checkmyadguy.com/mcp"
-}
-]
-},
-{
-"name": "dir:folio.example",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://folio.example/mcp"
-},
-{
-"type": "sse",
-"url": "https://folio.example/mcp"
-}
-]
-},
-{
-"name": "dir:airgraph.cloud",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp.airgraph.cloud/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp.airgraph.cloud/mcp"
-}
-]
-},
-{
-"name": "dir:perplexity.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://api.perplexity.ai/mcp"
-},
-{
-"type": "sse",
-"url": "https://api.perplexity.ai/mcp"
-}
-]
-},
-{
-"name": "dir:reaatech.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://reaatech.com/products/mcp-infrastructure/mcp-server-starter-ts"
-},
-{
-"type": "sse",
-"url": "https://reaatech.com/products/mcp-infrastructure/mcp-server-starter-ts"
-}
-]
-},
-{
-"name": "dir:vyg.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.vyg.ai/.well-known/mcp/server-card.json"
-},
-{
-"type": "streamable-http",
-"url": "https://www.vyg.ai/mcp/tools"
-},
-{
-"type": "streamable-http",
-"url": "https://www.vyg.ai/mcp/use-cases"
-},
-{
-"type": "streamable-http",
-"url": "https://www.vyg.ai/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.vyg.ai/mcp"
-}
-]
-},
-{
-"name": "dir:ihaola.com.cn",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.ihaola.com.cn/html/mcp-quote.html"
-},
-{
-"type": "sse",
-"url": "https://www.ihaola.com.cn/html/mcp-quote.html"
-}
-]
-},
-{
-"name": "dir:salixagent.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://salixagent.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://salixagent.com/.well-known/mcp/server.json"
-},
-{
-"type": "sse",
-"url": "https://salixagent.com/.well-known/mcp/server.json"
 }
 ]
 },
@@ -11780,24 +9608,50 @@
 ]
 },
 {
-"name": "dir:switchx.gg",
+"name": "dir:cliprise.app",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://mcp.switchx.gg/health"
+"url": "https://mcp.cliprise.app/agent/connections"
 },
 {
 "type": "streamable-http",
-"url": "https://mcp.switchx.gg/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.switchx.gg"
+"url": "https://mcp.cliprise.app/mcp"
 },
 {
 "type": "sse",
-"url": "https://mcp.switchx.gg"
+"url": "https://mcp.cliprise.app/mcp"
+}
+]
+},
+{
+"name": "dir:cheotpan.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.cheotpan.com/privacy"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.cheotpan.com/terms"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.cheotpan.com/support"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.cheotpan.com/app"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.cheotpan.com"
+},
+{
+"type": "sse",
+"url": "https://mcp.cheotpan.com"
 }
 ]
 },
@@ -11812,6 +9666,104 @@
 {
 "type": "sse",
 "url": "https://alertadata.com/mcp"
+}
+]
+},
+{
+"name": "dir:sente.in",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.sente.in/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.sente.in"
+},
+{
+"type": "sse",
+"url": "https://mcp.sente.in"
+}
+]
+},
+{
+"name": "dir:maliang.wizthink.cn",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://maliang.wizthink.cn/api/mcp"
+},
+{
+"type": "sse",
+"url": "https://maliang.wizthink.cn/api/mcp"
+}
+]
+},
+{
+"name": "dir:kozar.razeev.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://kozar.razeev.com/.well-known/oauth-protected-resource/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://kozar.razeev.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://kozar.razeev.com/mcp"
+}
+]
+},
+{
+"name": "dir:vidogrid.org",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.vidogrid.org/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://vidogrid.org/mcp"
+},
+{
+"type": "sse",
+"url": "https://vidogrid.org/mcp"
+}
+]
+},
+{
+"name": "dir:lauren.uvwx.ai",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.lauren.uvwx.ai/docs/2.1.0/tool-context"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.lauren.uvwx.ai/docs/2.1.0/client"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.lauren.uvwx.ai/docs/2.1.0/server"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.lauren.uvwx.ai/docs/2.1.0/getting-started"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.lauren.uvwx.ai"
+},
+{
+"type": "sse",
+"url": "https://mcp.lauren.uvwx.ai"
 }
 ]
 },
@@ -11904,56 +9856,138 @@
 ]
 },
 {
-"name": "dir:yeshello.app",
+"name": "dir:lyricvideoai.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://yeshello.app/api/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://yeshello.app/docs/mcp-connector"
+"url": "https://lyricvideoai.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://yeshello.app/docs/mcp-connector"
+"url": "https://lyricvideoai.com/mcp"
 }
 ]
 },
 {
-"name": "dir:client.replyze.chat",
+"name": "dir:zvukogram.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://client.replyze.chat/api/mcp/kb/acme-help"
+"url": "https://zvukogram.com/assets/mcp/setup.md"
 },
 {
 "type": "streamable-http",
-"url": "https://client.replyze.chat/api/mcp/kb"
+"url": "https://zvukogram.com/assets/mcp/media/00_mcp_search_explainer.mp4"
 },
 {
 "type": "streamable-http",
-"url": "https://client.replyze.chat/api/mcp"
+"url": "https://zvukogram.com/assets/mcp/media/00_mcp_search_explainer.webp"
+},
+{
+"type": "streamable-http",
+"url": "https://zvukogram.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://client.replyze.chat/api/mcp"
+"url": "https://zvukogram.com/mcp"
 }
 ]
 },
 {
-"name": "dir:happycluster.xyz",
+"name": "dir:folio.example",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://www.happycluster.xyz/api/mcp"
+"url": "https://folio.example/mcp"
 },
 {
 "type": "sse",
-"url": "https://www.happycluster.xyz/api/mcp"
+"url": "https://folio.example/mcp"
+}
+]
+},
+{
+"name": "dir:airgraph.cloud",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.airgraph.cloud/mcp"
+},
+{
+"type": "sse",
+"url": "https://mcp.airgraph.cloud/mcp"
+}
+]
+},
+{
+"name": "dir:perplexity.ai",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://api.perplexity.ai/mcp"
+},
+{
+"type": "sse",
+"url": "https://api.perplexity.ai/mcp"
+}
+]
+},
+{
+"name": "dir:vyg.ai",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://www.vyg.ai/.well-known/mcp/server-card.json"
+},
+{
+"type": "streamable-http",
+"url": "https://www.vyg.ai/mcp/tools"
+},
+{
+"type": "streamable-http",
+"url": "https://www.vyg.ai/mcp/use-cases"
+},
+{
+"type": "streamable-http",
+"url": "https://www.vyg.ai/mcp"
+},
+{
+"type": "sse",
+"url": "https://www.vyg.ai/mcp"
+}
+]
+},
+{
+"name": "dir:reaatech.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://reaatech.com/products/mcp-infrastructure/mcp-server-starter-ts"
+},
+{
+"type": "sse",
+"url": "https://reaatech.com/products/mcp-infrastructure/mcp-server-starter-ts"
+}
+]
+},
+{
+"name": "dir:olkot.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://olkot.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://olkot.com/mcp"
 }
 ]
 },
@@ -12070,52 +10104,32 @@
 ]
 },
 {
-"name": "dir:budgetfitter.co",
+"name": "dir:nakchalin.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://budgetfitter.co/.well-known/mcp/server-card.json"
+"url": "https://mcp.nakchalin.com/.well-known/mcp.json"
 },
 {
 "type": "streamable-http",
-"url": "https://budgetfitter.co/mcp"
+"url": "https://mcp.nakchalin.com/mcp"
 },
 {
 "type": "streamable-http",
-"url": "https://budgetfitter.co/developers/mcp"
+"url": "https://mcp.nakchalin.com/mcp/public"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.nakchalin.com"
+},
+{
+"type": "streamable-http",
+"url": "https://nakchalin.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://budgetfitter.co/developers/mcp"
-}
-]
-},
-{
-"name": "dir:machai.machanism.org",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://machai.machanism.org/machai-mcp-server/images/mcp-inspector.png"
-},
-{
-"type": "sse",
-"url": "https://machai.machanism.org/machai-mcp-server/images/mcp-inspector.png"
-}
-]
-},
-{
-"name": "dir:law-star.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://api.law-star.com/mcp/point"
-},
-{
-"type": "sse",
-"url": "https://api.law-star.com/mcp/point"
+"url": "https://nakchalin.com/mcp"
 }
 ]
 },
@@ -12148,16 +10162,224 @@
 ]
 },
 {
-"name": "dir:kcgold.co.kr",
+"name": "dir:client.replyze.chat",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://kcgold.co.kr/mcp"
+"url": "https://client.replyze.chat/api/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://client.replyze.chat/api/mcp/kb/acme-help"
+},
+{
+"type": "streamable-http",
+"url": "https://client.replyze.chat/api/mcp/kb"
 },
 {
 "type": "sse",
-"url": "https://kcgold.co.kr/mcp"
+"url": "https://client.replyze.chat/api/mcp/kb"
+}
+]
+},
+{
+"name": "dir:stymie.golf",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://stymie.golf/mcp"
+},
+{
+"type": "sse",
+"url": "https://stymie.golf/mcp"
+}
+]
+},
+{
+"name": "dir:pricesentry.listingrail.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://pricesentry.listingrail.com/mcp/tools"
+},
+{
+"type": "streamable-http",
+"url": "https://pricesentry.listingrail.com/mcp/rpc"
+},
+{
+"type": "streamable-http",
+"url": "https://pricesentry.listingrail.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://pricesentry.listingrail.com/mcp"
+}
+]
+},
+{
+"name": "dir:noteddeals.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://noteddeals.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://noteddeals.com/mcp"
+}
+]
+},
+{
+"name": "dir:yeshello.app",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://yeshello.app/api/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://yeshello.app/docs/mcp-connector"
+},
+{
+"type": "sse",
+"url": "https://yeshello.app/docs/mcp-connector"
+}
+]
+},
+{
+"name": "dir:happycluster.xyz",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://www.happycluster.xyz/api/mcp"
+},
+{
+"type": "sse",
+"url": "https://www.happycluster.xyz/api/mcp"
+}
+]
+},
+{
+"name": "dir:machai.machanism.org",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://machai.machanism.org/machai-mcp-server/images/mcp-inspector.png"
+},
+{
+"type": "sse",
+"url": "https://machai.machanism.org/machai-mcp-server/images/mcp-inspector.png"
+}
+]
+},
+{
+"name": "dir:law-star.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://api.law-star.com/mcp/point"
+},
+{
+"type": "sse",
+"url": "https://api.law-star.com/mcp/point"
+}
+]
+},
+{
+"name": "dir:milkandminutes.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://milkandminutes.com/.well-known/mcp/server-card.json"
+},
+{
+"type": "streamable-http",
+"url": "https://milkandminutes.com/api/mcp"
+},
+{
+"type": "sse",
+"url": "https://milkandminutes.com/api/mcp"
+}
+]
+},
+{
+"name": "dir:parentingsuite-cardin.web.app",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://parentingsuite-cardin.web.app/mcp"
+},
+{
+"type": "sse",
+"url": "https://parentingsuite-cardin.web.app/mcp"
+}
+]
+},
+{
+"name": "dir:apirufy.ru",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://apirufy.ru/tools/mcp-token-calculator"
+},
+{
+"type": "streamable-http",
+"url": "https://api.apirufy.ru/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://apirufy.ru/mcp/configurator"
+},
+{
+"type": "sse",
+"url": "https://apirufy.ru/mcp/configurator"
+}
+]
+},
+{
+"name": "dir:switchx.gg",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://mcp.switchx.gg/health"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.switchx.gg/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.switchx.gg"
+},
+{
+"type": "sse",
+"url": "https://mcp.switchx.gg"
+}
+]
+},
+{
+"name": "dir:paidmcp.dev",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://paidmcp.dev/mcp/darwin-income"
+},
+{
+"type": "sse",
+"url": "https://paidmcp.dev/mcp/darwin-income"
 }
 ]
 },
@@ -12176,16 +10398,72 @@
 ]
 },
 {
-"name": "dir:musetta.ai",
+"name": "dir:askdba.net",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://musetta.ai/mcp"
+"url": "https://askdba.net/mcp-inside-mysql-mysql-mcp-components-1-0-0-and-mysql-mcp-server-1-9-0"
 },
 {
 "type": "sse",
-"url": "https://musetta.ai/mcp"
+"url": "https://askdba.net/mcp-inside-mysql-mysql-mcp-components-1-0-0-and-mysql-mcp-server-1-9-0"
+}
+]
+},
+{
+"name": "dir:cognivators.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://www.cognivators.com/research/mcp-server-ssrf"
+},
+{
+"type": "sse",
+"url": "https://www.cognivators.com/research/mcp-server-ssrf"
+}
+]
+},
+{
+"name": "dir:freetoolwise.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://www.freetoolwise.com/tools/mcp-config-validator"
+},
+{
+"type": "sse",
+"url": "https://www.freetoolwise.com/tools/mcp-config-validator"
+}
+]
+},
+{
+"name": "dir:workspaceupdates.googleblog.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
+},
+{
+"type": "sse",
+"url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
+}
+]
+},
+{
+"name": "dir:claude.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code"
+},
+{
+"type": "sse",
+"url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code"
 }
 ]
 },
@@ -12200,6 +10478,20 @@
 {
 "type": "sse",
 "url": "https://flymilkbear.com/mcp"
+}
+]
+},
+{
+"name": "dir:musetta.ai",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://musetta.ai/mcp"
+},
+{
+"type": "sse",
+"url": "https://musetta.ai/mcp"
 }
 ]
 },
@@ -12310,20 +10602,6 @@
 ]
 },
 {
-"name": "dir:workspaceupdates.googleblog.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
-},
-{
-"type": "sse",
-"url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
-}
-]
-},
-{
 "name": "dir:eng.snap.com",
 "kind": "remote",
 "remotes": [
@@ -12404,20 +10682,6 @@
 {
 "type": "sse",
 "url": "https://pgdog.dev/blog/mcp"
-}
-]
-},
-{
-"name": "dir:agline.in",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://agline.in/mcp"
-},
-{
-"type": "sse",
-"url": "https://agline.in/mcp"
 }
 ]
 },
@@ -16222,6 +14486,24 @@
 ]
 },
 {
+"name": "dir:datdam.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://datdam.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.datdam.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://datdam.com/sse"
+}
+]
+},
+{
 "name": "dir:gtasks-mcp.com",
 "kind": "remote",
 "remotes": [
@@ -16348,24 +14630,6 @@
 ]
 },
 {
-"name": "dir:colincooper.io",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://colincooper.io/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.colincooper.io/mcp"
-},
-{
-"type": "sse",
-"url": "https://colincooper.io/sse"
-}
-]
-},
-{
 "name": "dir:tgmcp.dev",
 "kind": "remote",
 "remotes": [
@@ -16380,6 +14644,24 @@
 {
 "type": "sse",
 "url": "https://tgmcp.dev/sse"
+}
+]
+},
+{
+"name": "dir:colincooper.io",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://colincooper.io/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.colincooper.io/mcp"
+},
+{
+"type": "sse",
+"url": "https://colincooper.io/sse"
 }
 ]
 },
@@ -16420,24 +14702,6 @@
 ]
 },
 {
-"name": "dir:adsmcp.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://adsmcp.ai/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.adsmcp.ai/mcp"
-},
-{
-"type": "sse",
-"url": "https://adsmcp.ai/sse"
-}
-]
-},
-{
 "name": "dir:ltd.eshway.com",
 "kind": "remote",
 "remotes": [
@@ -16456,20 +14720,20 @@
 ]
 },
 {
-"name": "dir:mcpfinder.dsh.sh",
+"name": "dir:adsmcp.ai",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://mcpfinder.dsh.sh/mcp"
+"url": "https://adsmcp.ai/mcp"
 },
 {
 "type": "streamable-http",
-"url": "https://mcp.mcpfinder.dsh.sh/mcp"
+"url": "https://mcp.adsmcp.ai/mcp"
 },
 {
 "type": "sse",
-"url": "https://mcpfinder.dsh.sh/sse"
+"url": "https://adsmcp.ai/sse"
 }
 ]
 },
@@ -16492,24 +14756,6 @@
 ]
 },
 {
-"name": "dir:wayback-machine.dsh.sh",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://wayback-machine.dsh.sh/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.wayback-machine.dsh.sh/mcp"
-},
-{
-"type": "sse",
-"url": "https://wayback-machine.dsh.sh/sse"
-}
-]
-},
-{
 "name": "dir:yasirshabbir.com",
 "kind": "remote",
 "remotes": [
@@ -16524,6 +14770,24 @@
 {
 "type": "sse",
 "url": "https://yasirshabbir.com/sse"
+}
+]
+},
+{
+"name": "dir:myrlet.fabian4.site",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://myrlet.fabian4.site/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.myrlet.fabian4.site/mcp"
+},
+{
+"type": "sse",
+"url": "https://myrlet.fabian4.site/sse"
 }
 ]
 },
@@ -16600,38 +14864,20 @@
 ]
 },
 {
-"name": "dir:varyzai.com",
+"name": "dir:tools.bitblox.nl",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://varyzai.com/mcp"
+"url": "https://tools.bitblox.nl/mcp"
 },
 {
 "type": "streamable-http",
-"url": "https://mcp.varyzai.com/mcp"
+"url": "https://mcp.tools.bitblox.nl/mcp"
 },
 {
 "type": "sse",
-"url": "https://varyzai.com/sse"
-}
-]
-},
-{
-"name": "dir:weavz.io",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://weavz.io/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.weavz.io/mcp"
-},
-{
-"type": "sse",
-"url": "https://weavz.io/sse"
+"url": "https://tools.bitblox.nl/sse"
 }
 ]
 },
@@ -16650,6 +14896,60 @@
 {
 "type": "sse",
 "url": "https://videodepartment.org/sse"
+}
+]
+},
+{
+"name": "dir:aeropartsbridge.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://aeropartsbridge.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.aeropartsbridge.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://aeropartsbridge.com/sse"
+}
+]
+},
+{
+"name": "dir:co.build",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://co.build/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.co.build/mcp"
+},
+{
+"type": "sse",
+"url": "https://co.build/sse"
+}
+]
+},
+{
+"name": "dir:leadshark.io",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://www.leadshark.io/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.www.leadshark.io/mcp"
+},
+{
+"type": "sse",
+"url": "https://www.leadshark.io/sse"
 }
 ]
 },
@@ -16690,42 +14990,6 @@
 ]
 },
 {
-"name": "dir:sharek.app",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://sharek.app/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.sharek.app/mcp"
-},
-{
-"type": "sse",
-"url": "https://sharek.app/sse"
-}
-]
-},
-{
-"name": "dir:trymontage.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://trymontage.ai/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.trymontage.ai/mcp"
-},
-{
-"type": "sse",
-"url": "https://trymontage.ai/sse"
-}
-]
-},
-{
 "name": "dir:affectionplus.com",
 "kind": "remote",
 "remotes": [
@@ -16744,56 +15008,38 @@
 ]
 },
 {
-"name": "dir:literess.com",
+"name": "dir:weavz.io",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://literess.com/mcp"
+"url": "https://weavz.io/mcp"
 },
 {
 "type": "streamable-http",
-"url": "https://mcp.literess.com/mcp"
+"url": "https://mcp.weavz.io/mcp"
 },
 {
 "type": "sse",
-"url": "https://literess.com/sse"
+"url": "https://weavz.io/sse"
 }
 ]
 },
 {
-"name": "dir:protime.it",
+"name": "dir:varyzai.com",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://protime.it/mcp"
+"url": "https://varyzai.com/mcp"
 },
 {
 "type": "streamable-http",
-"url": "https://mcp.protime.it/mcp"
+"url": "https://mcp.varyzai.com/mcp"
 },
 {
 "type": "sse",
-"url": "https://protime.it/sse"
-}
-]
-},
-{
-"name": "dir:trycloudmail.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://trycloudmail.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.trycloudmail.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://trycloudmail.com/sse"
+"url": "https://varyzai.com/sse"
 }
 ]
 },
@@ -16816,38 +15062,56 @@
 ]
 },
 {
-"name": "dir:arthurcamara.com",
+"name": "dir:rss-feed.dsh.sh",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://arthurcamara.com/mcp"
+"url": "https://rss-feed.dsh.sh/mcp"
 },
 {
 "type": "streamable-http",
-"url": "https://mcp.arthurcamara.com/mcp"
+"url": "https://mcp.rss-feed.dsh.sh/mcp"
 },
 {
 "type": "sse",
-"url": "https://arthurcamara.com/sse"
+"url": "https://rss-feed.dsh.sh/sse"
 }
 ]
 },
 {
-"name": "dir:llms-txt.dsh.sh",
+"name": "dir:devino.ca",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://llms-txt.dsh.sh/mcp"
+"url": "https://devino.ca/mcp"
 },
 {
 "type": "streamable-http",
-"url": "https://mcp.llms-txt.dsh.sh/mcp"
+"url": "https://mcp.devino.ca/mcp"
 },
 {
 "type": "sse",
-"url": "https://llms-txt.dsh.sh/sse"
+"url": "https://devino.ca/sse"
+}
+]
+},
+{
+"name": "dir:literess.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://literess.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.literess.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://literess.com/sse"
 }
 ]
 },
@@ -16888,6 +15152,150 @@
 ]
 },
 {
+"name": "dir:sharek.app",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://sharek.app/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.sharek.app/mcp"
+},
+{
+"type": "sse",
+"url": "https://sharek.app/sse"
+}
+]
+},
+{
+"name": "dir:trymontage.ai",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://trymontage.ai/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.trymontage.ai/mcp"
+},
+{
+"type": "sse",
+"url": "https://trymontage.ai/sse"
+}
+]
+},
+{
+"name": "dir:arthurcamara.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://arthurcamara.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.arthurcamara.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://arthurcamara.com/sse"
+}
+]
+},
+{
+"name": "dir:trycloudmail.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://trycloudmail.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.trycloudmail.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://trycloudmail.com/sse"
+}
+]
+},
+{
+"name": "dir:protime.it",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://protime.it/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.protime.it/mcp"
+},
+{
+"type": "sse",
+"url": "https://protime.it/sse"
+}
+]
+},
+{
+"name": "dir:harvest-office.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://harvest-office.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.harvest-office.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://harvest-office.com/sse"
+}
+]
+},
+{
+"name": "dir:luaren.club",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://luaren.club/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.luaren.club/mcp"
+},
+{
+"type": "sse",
+"url": "https://luaren.club/sse"
+}
+]
+},
+{
+"name": "dir:kkvlabs.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://www.kkvlabs.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.www.kkvlabs.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://www.kkvlabs.com/sse"
+}
+]
+},
+{
 "name": "dir:nexum-mcp.ru",
 "kind": "remote",
 "remotes": [
@@ -16902,24 +15310,6 @@
 {
 "type": "sse",
 "url": "https://nexum-mcp.ru/sse"
-}
-]
-},
-{
-"name": "dir:devino.ca",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://devino.ca/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.devino.ca/mcp"
-},
-{
-"type": "sse",
-"url": "https://devino.ca/sse"
 }
 ]
 },
@@ -16956,24 +15346,6 @@
 {
 "type": "sse",
 "url": "https://spawnmcp.com/sse"
-}
-]
-},
-{
-"name": "dir:thecolony.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://thecolony.ai/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.thecolony.ai/mcp"
-},
-{
-"type": "sse",
-"url": "https://thecolony.ai/sse"
 }
 ]
 },
@@ -17104,24 +15476,6 @@
 ]
 },
 {
-"name": "dir:laxis.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://laxis.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.laxis.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://laxis.com/sse"
-}
-]
-},
-{
 "name": "dir:whimbrelresearch.com",
 "kind": "remote",
 "remotes": [
@@ -17154,6 +15508,24 @@
 {
 "type": "sse",
 "url": "https://pkg.go.dev/sse"
+}
+]
+},
+{
+"name": "dir:laxis.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://laxis.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.laxis.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://laxis.com/sse"
 }
 ]
 },
@@ -17338,42 +15710,6 @@
 ]
 },
 {
-"name": "dir:workit.automagik.si",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://workit.automagik.si/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.workit.automagik.si/mcp"
-},
-{
-"type": "sse",
-"url": "https://workit.automagik.si/sse"
-}
-]
-},
-{
-"name": "dir:mcp-hub.ni-c.de",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp-hub.ni-c.de/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.mcp-hub.ni-c.de/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp-hub.ni-c.de/sse"
-}
-]
-},
-{
 "name": "dir:uplinkcrate.com",
 "kind": "remote",
 "remotes": [
@@ -17428,6 +15764,24 @@
 ]
 },
 {
+"name": "dir:foro.sh",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://foro.sh/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.foro.sh/mcp"
+},
+{
+"type": "sse",
+"url": "https://foro.sh/sse"
+}
+]
+},
+{
 "name": "dir:aljal.kr",
 "kind": "remote",
 "remotes": [
@@ -17446,20 +15800,20 @@
 ]
 },
 {
-"name": "dir:foro.sh",
+"name": "dir:mcp-hub.ni-c.de",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://foro.sh/mcp"
+"url": "https://mcp-hub.ni-c.de/mcp"
 },
 {
 "type": "streamable-http",
-"url": "https://mcp.foro.sh/mcp"
+"url": "https://mcp.mcp-hub.ni-c.de/mcp"
 },
 {
 "type": "sse",
-"url": "https://foro.sh/sse"
+"url": "https://mcp-hub.ni-c.de/sse"
 }
 ]
 },
@@ -17590,24 +15944,6 @@
 ]
 },
 {
-"name": "dir:chinataxmcp.caixiaoyun.com.cn",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://chinataxmcp.caixiaoyun.com.cn/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.chinataxmcp.caixiaoyun.com.cn/mcp"
-},
-{
-"type": "sse",
-"url": "https://chinataxmcp.caixiaoyun.com.cn/sse"
-}
-]
-},
-{
 "name": "dir:kitepon.dev",
 "kind": "remote",
 "remotes": [
@@ -17622,6 +15958,24 @@
 {
 "type": "sse",
 "url": "https://kitepon.dev/sse"
+}
+]
+},
+{
+"name": "dir:chinataxmcp.caixiaoyun.com.cn",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://chinataxmcp.caixiaoyun.com.cn/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.chinataxmcp.caixiaoyun.com.cn/mcp"
+},
+{
+"type": "sse",
+"url": "https://chinataxmcp.caixiaoyun.com.cn/sse"
 }
 ]
 },
@@ -17662,20 +16016,20 @@
 ]
 },
 {
-"name": "dir:opensource.yoda.digital",
+"name": "dir:scuttled.net",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://opensource.yoda.digital/mcp"
+"url": "https://scuttled.net/mcp"
 },
 {
 "type": "streamable-http",
-"url": "https://mcp.opensource.yoda.digital/mcp"
+"url": "https://mcp.scuttled.net/mcp"
 },
 {
 "type": "sse",
-"url": "https://opensource.yoda.digital/sse"
+"url": "https://scuttled.net/sse"
 }
 ]
 },
@@ -17698,20 +16052,20 @@
 ]
 },
 {
-"name": "dir:scuttled.net",
+"name": "dir:opensource.yoda.digital",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://scuttled.net/mcp"
+"url": "https://opensource.yoda.digital/mcp"
 },
 {
 "type": "streamable-http",
-"url": "https://mcp.scuttled.net/mcp"
+"url": "https://mcp.opensource.yoda.digital/mcp"
 },
 {
 "type": "sse",
-"url": "https://scuttled.net/sse"
+"url": "https://opensource.yoda.digital/sse"
 }
 ]
 },
@@ -17734,60 +16088,6 @@
 ]
 },
 {
-"name": "dir:youtu.be",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://youtu.be/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.youtu.be/mcp"
-},
-{
-"type": "sse",
-"url": "https://youtu.be/sse"
-}
-]
-},
-{
-"name": "dir:tailerd.se",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.tailerd.se/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.www.tailerd.se/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.tailerd.se/sse"
-}
-]
-},
-{
-"name": "dir:dev-techlens.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://dev-techlens.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.dev-techlens.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://dev-techlens.com/sse"
-}
-]
-},
-{
 "name": "dir:raymonddeoliveira.com",
 "kind": "remote",
 "remotes": [
@@ -17802,60 +16102,6 @@
 {
 "type": "sse",
 "url": "https://www.raymonddeoliveira.com/sse"
-}
-]
-},
-{
-"name": "dir:avalux.io",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://avalux.io/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.avalux.io/mcp"
-},
-{
-"type": "sse",
-"url": "https://avalux.io/sse"
-}
-]
-},
-{
-"name": "dir:agints.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://agints.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.agints.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://agints.com/sse"
-}
-]
-},
-{
-"name": "dir:eazewebit.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://eazewebit.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.eazewebit.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://eazewebit.com/sse"
 }
 ]
 },
@@ -17878,6 +16124,60 @@
 ]
 },
 {
+"name": "dir:youtu.be",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://youtu.be/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.youtu.be/mcp"
+},
+{
+"type": "sse",
+"url": "https://youtu.be/sse"
+}
+]
+},
+{
+"name": "dir:skills.sh",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://www.skills.sh/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.www.skills.sh/mcp"
+},
+{
+"type": "sse",
+"url": "https://www.skills.sh/sse"
+}
+]
+},
+{
+"name": "dir:gotolstoy.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://www.gotolstoy.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.www.gotolstoy.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://www.gotolstoy.com/sse"
+}
+]
+},
+{
 "name": "dir:tendle.ai",
 "kind": "remote",
 "remotes": [
@@ -17892,6 +16192,96 @@
 {
 "type": "sse",
 "url": "https://tendle.ai/sse"
+}
+]
+},
+{
+"name": "dir:unsay.edycu.dev",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://unsay.edycu.dev/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.unsay.edycu.dev/mcp"
+},
+{
+"type": "sse",
+"url": "https://unsay.edycu.dev/sse"
+}
+]
+},
+{
+"name": "dir:avalux.io",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://avalux.io/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.avalux.io/mcp"
+},
+{
+"type": "sse",
+"url": "https://avalux.io/sse"
+}
+]
+},
+{
+"name": "dir:ztccloud.ai",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://ztccloud.ai/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.ztccloud.ai/mcp"
+},
+{
+"type": "sse",
+"url": "https://ztccloud.ai/sse"
+}
+]
+},
+{
+"name": "dir:dev-techlens.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://dev-techlens.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.dev-techlens.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://dev-techlens.com/sse"
+}
+]
+},
+{
+"name": "dir:eazewebit.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://eazewebit.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.eazewebit.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://eazewebit.com/sse"
 }
 ]
 },
@@ -17932,96 +16322,6 @@
 ]
 },
 {
-"name": "dir:gotolstoy.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.gotolstoy.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.www.gotolstoy.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.gotolstoy.com/sse"
-}
-]
-},
-{
-"name": "dir:unsay.edycu.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://unsay.edycu.dev/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.unsay.edycu.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://unsay.edycu.dev/sse"
-}
-]
-},
-{
-"name": "dir:184.194.40.87.sslip.io",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://184.194.40.87.sslip.io/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.184.194.40.87.sslip.io/mcp"
-},
-{
-"type": "sse",
-"url": "https://184.194.40.87.sslip.io/sse"
-}
-]
-},
-{
-"name": "dir:ztccloud.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://ztccloud.ai/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.ztccloud.ai/mcp"
-},
-{
-"type": "sse",
-"url": "https://ztccloud.ai/sse"
-}
-]
-},
-{
-"name": "dir:acces.poirierlavoie.ca",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://acces.poirierlavoie.ca/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.acces.poirierlavoie.ca/mcp"
-},
-{
-"type": "sse",
-"url": "https://acces.poirierlavoie.ca/sse"
-}
-]
-},
-{
 "name": "dir:replyze.chat",
 "kind": "remote",
 "remotes": [
@@ -18040,20 +16340,20 @@
 ]
 },
 {
-"name": "dir:demo.knowingly.dpdns.org",
+"name": "dir:acces.poirierlavoie.ca",
 "kind": "remote",
 "remotes": [
 {
 "type": "streamable-http",
-"url": "https://demo.knowingly.dpdns.org/mcp"
+"url": "https://acces.poirierlavoie.ca/mcp"
 },
 {
 "type": "streamable-http",
-"url": "https://mcp.demo.knowingly.dpdns.org/mcp"
+"url": "https://mcp.acces.poirierlavoie.ca/mcp"
 },
 {
 "type": "sse",
-"url": "https://demo.knowingly.dpdns.org/sse"
+"url": "https://acces.poirierlavoie.ca/sse"
 }
 ]
 },
@@ -18112,6 +16412,546 @@
 ]
 },
 {
+"name": "dir:pebblestonecms.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://pebblestonecms.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.pebblestonecms.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://pebblestonecms.com/sse"
+}
+]
+},
+{
+"name": "dir:notedis.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://notedis.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.notedis.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://notedis.com/sse"
+}
+]
+},
+{
+"name": "dir:hackwing.domij.info",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://hackwing.domij.info/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.hackwing.domij.info/mcp"
+},
+{
+"type": "sse",
+"url": "https://hackwing.domij.info/sse"
+}
+]
+},
+{
+"name": "dir:agentsplit.net",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://agentsplit.net/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.agentsplit.net/mcp"
+},
+{
+"type": "sse",
+"url": "https://agentsplit.net/sse"
+}
+]
+},
+{
+"name": "dir:telosplatforms.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://telosplatforms.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.telosplatforms.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://telosplatforms.com/sse"
+}
+]
+},
+{
+"name": "dir:santaclaude.quest",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://santaclaude.quest/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.santaclaude.quest/mcp"
+},
+{
+"type": "sse",
+"url": "https://santaclaude.quest/sse"
+}
+]
+},
+{
+"name": "dir:dropem.now",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://dropem.now/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.dropem.now/mcp"
+},
+{
+"type": "sse",
+"url": "https://dropem.now/sse"
+}
+]
+},
+{
+"name": "dir:sniperp.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://sniperp.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.sniperp.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://sniperp.com/sse"
+}
+]
+},
+{
+"name": "dir:katelabs.io",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://katelabs.io/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.katelabs.io/mcp"
+},
+{
+"type": "sse",
+"url": "https://katelabs.io/sse"
+}
+]
+},
+{
+"name": "dir:getbutterfly.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://getbutterfly.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.getbutterfly.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://getbutterfly.com/sse"
+}
+]
+},
+{
+"name": "dir:swift.org",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://www.swift.org/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.www.swift.org/mcp"
+},
+{
+"type": "sse",
+"url": "https://www.swift.org/sse"
+}
+]
+},
+{
+"name": "dir:raspberrytrades.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://raspberrytrades.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.raspberrytrades.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://raspberrytrades.com/sse"
+}
+]
+},
+{
+"name": "dir:fanzen.app",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://fanzen.app/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.fanzen.app/mcp"
+},
+{
+"type": "sse",
+"url": "https://fanzen.app/sse"
+}
+]
+},
+{
+"name": "dir:opentools.ai",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://opentools.ai/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.opentools.ai/mcp"
+},
+{
+"type": "sse",
+"url": "https://opentools.ai/sse"
+}
+]
+},
+{
+"name": "dir:agentid.live",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://agentid.live/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.agentid.live/mcp"
+},
+{
+"type": "sse",
+"url": "https://agentid.live/sse"
+}
+]
+},
+{
+"name": "dir:warmstart.pl",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://warmstart.pl/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.warmstart.pl/mcp"
+},
+{
+"type": "sse",
+"url": "https://warmstart.pl/sse"
+}
+]
+},
+{
+"name": "dir:turf.build",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://turf.build/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.turf.build/mcp"
+},
+{
+"type": "sse",
+"url": "https://turf.build/sse"
+}
+]
+},
+{
+"name": "dir:workspace.google.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://workspace.google.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.workspace.google.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://workspace.google.com/sse"
+}
+]
+},
+{
+"name": "dir:whiteboard.build",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://whiteboard.build/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.whiteboard.build/mcp"
+},
+{
+"type": "sse",
+"url": "https://whiteboard.build/sse"
+}
+]
+},
+{
+"name": "dir:usereticle.app",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://usereticle.app/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.usereticle.app/mcp"
+},
+{
+"type": "sse",
+"url": "https://usereticle.app/sse"
+}
+]
+},
+{
+"name": "dir:coderats.llc",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://coderats.llc/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.coderats.llc/mcp"
+},
+{
+"type": "sse",
+"url": "https://coderats.llc/sse"
+}
+]
+},
+{
+"name": "dir:typerion.dev",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://typerion.dev/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.typerion.dev/mcp"
+},
+{
+"type": "sse",
+"url": "https://typerion.dev/sse"
+}
+]
+},
+{
+"name": "dir:9lives.run",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://9lives.run/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.9lives.run/mcp"
+},
+{
+"type": "sse",
+"url": "https://9lives.run/sse"
+}
+]
+},
+{
+"name": "dir:fixbugs.ai",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://fixbugs.ai/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.fixbugs.ai/mcp"
+},
+{
+"type": "sse",
+"url": "https://fixbugs.ai/sse"
+}
+]
+},
+{
+"name": "dir:impulselabs.ai",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://www.impulselabs.ai/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.www.impulselabs.ai/mcp"
+},
+{
+"type": "sse",
+"url": "https://www.impulselabs.ai/sse"
+}
+]
+},
+{
+"name": "dir:silentdonor.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://www.silentdonor.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.www.silentdonor.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://www.silentdonor.com/sse"
+}
+]
+},
+{
+"name": "dir:watchdog.io",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://watchdog.io/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.watchdog.io/mcp"
+},
+{
+"type": "sse",
+"url": "https://watchdog.io/sse"
+}
+]
+},
+{
+"name": "dir:threads.swerdlow.dev",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://threads.swerdlow.dev/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.threads.swerdlow.dev/mcp"
+},
+{
+"type": "sse",
+"url": "https://threads.swerdlow.dev/sse"
+}
+]
+},
+{
+"name": "dir:michaelcgood.com",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://www.michaelcgood.com/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.www.michaelcgood.com/mcp"
+},
+{
+"type": "sse",
+"url": "https://www.michaelcgood.com/sse"
+}
+]
+},
+{
+"name": "dir:helio.mihaicristian.dev",
+"kind": "remote",
+"remotes": [
+{
+"type": "streamable-http",
+"url": "https://helio.mihaicristian.dev/mcp"
+},
+{
+"type": "streamable-http",
+"url": "https://mcp.helio.mihaicristian.dev/mcp"
+},
+{
+"type": "sse",
+"url": "https://helio.mihaicristian.dev/sse"
+}
+]
+},
+{
 "name": "dir:zhiyuanv.com",
 "kind": "remote",
 "remotes": [
@@ -18126,24 +16966,6 @@
 {
 "type": "sse",
 "url": "https://www.zhiyuanv.com/sse"
-}
-]
-},
-{
-"name": "dir:mosaio.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.mosaio.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.www.mosaio.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.mosaio.com/sse"
 }
 ]
 },
@@ -18382,24 +17204,6 @@
 ]
 },
 {
-"name": "dir:128.computer",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://128.computer/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.128.computer/mcp"
-},
-{
-"type": "sse",
-"url": "https://128.computer/sse"
-}
-]
-},
-{
 "name": "dir:superglass.dev",
 "kind": "remote",
 "remotes": [
@@ -18436,24 +17240,6 @@
 ]
 },
 {
-"name": "dir:play.agentflit.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://play.agentflit.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.play.agentflit.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://play.agentflit.com/sse"
-}
-]
-},
-{
 "name": "dir:vibealloy.app",
 "kind": "remote",
 "remotes": [
@@ -18468,24 +17254,6 @@
 {
 "type": "sse",
 "url": "https://vibealloy.app/sse"
-}
-]
-},
-{
-"name": "dir:eremoterra.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://eremoterra.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.eremoterra.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://eremoterra.com/sse"
 }
 ]
 },
@@ -18742,24 +17510,6 @@
 ]
 },
 {
-"name": "dir:bot2botlabs.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://bot2botlabs.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.bot2botlabs.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://bot2botlabs.com/sse"
-}
-]
-},
-{
 "name": "dir:redcopilot.certifiedkarma.com",
 "kind": "remote",
 "remotes": [
@@ -18882,24 +17632,6 @@
 {
 "type": "sse",
 "url": "https://apps.apple.com/sse"
-}
-]
-},
-{
-"name": "dir:word-of-model.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://word-of-model.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.word-of-model.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://word-of-model.com/sse"
 }
 ]
 },
@@ -19080,24 +17812,6 @@
 {
 "type": "sse",
 "url": "https://fieldmappings.com/sse"
-}
-]
-},
-{
-"name": "dir:mexos.app",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mexos.app/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.mexos.app/mcp"
-},
-{
-"type": "sse",
-"url": "https://mexos.app/sse"
 }
 ]
 },
@@ -19534,42 +18248,6 @@
 ]
 },
 {
-"name": "dir:claude.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://claude.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.claude.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://claude.com/sse"
-}
-]
-},
-{
-"name": "dir:lanternpromos.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://lanternpromos.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.lanternpromos.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://lanternpromos.com/sse"
-}
-]
-},
-{
 "name": "dir:bloque.run",
 "kind": "remote",
 "remotes": [
@@ -19822,60 +18500,6 @@
 ]
 },
 {
-"name": "dir:plumcalc.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://plumcalc.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.plumcalc.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://plumcalc.com/sse"
-}
-]
-},
-{
-"name": "dir:mcpfolio.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.mcpfolio.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.www.mcpfolio.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.mcpfolio.com/sse"
-}
-]
-},
-{
-"name": "dir:codeyam.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://codeyam.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.codeyam.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://codeyam.com/sse"
-}
-]
-},
-{
 "name": "dir:mcpwatch.io",
 "kind": "remote",
 "remotes": [
@@ -20088,24 +18712,6 @@
 {
 "type": "sse",
 "url": "https://polypane.app/sse"
-}
-]
-},
-{
-"name": "dir:hissingkitty.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://hissingkitty.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.hissingkitty.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://hissingkitty.com/sse"
 }
 ]
 },
@@ -20628,24 +19234,6 @@
 {
 "type": "sse",
 "url": "https://www.marqpm.com/sse"
-}
-]
-},
-{
-"name": "dir:approximategrace.church",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://approximategrace.church/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.approximategrace.church/mcp"
-},
-{
-"type": "sse",
-"url": "https://approximategrace.church/sse"
 }
 ]
 },
@@ -21208,24 +19796,6 @@
 ]
 },
 {
-"name": "dir:statebase.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://statebase.dev/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.statebase.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://statebase.dev/sse"
-}
-]
-},
-{
 "name": "dir:noderesearch.app",
 "kind": "remote",
 "remotes": [
@@ -21312,24 +19882,6 @@
 {
 "type": "sse",
 "url": "https://intelsupreme.com/sse"
-}
-]
-},
-{
-"name": "dir:userrank.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://app.userrank.ai/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.app.userrank.ai/mcp"
-},
-{
-"type": "sse",
-"url": "https://app.userrank.ai/sse"
 }
 ]
 },
@@ -21568,24 +20120,6 @@
 ]
 },
 {
-"name": "dir:pghacker-mcp.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://pghacker-mcp.dev/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.pghacker-mcp.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://pghacker-mcp.dev/sse"
-}
-]
-},
-{
 "name": "dir:orbitdesktop.com",
 "kind": "remote",
 "remotes": [
@@ -21726,42 +20260,6 @@
 {
 "type": "sse",
 "url": "https://mytuya.com/sse"
-}
-]
-},
-{
-"name": "dir:rivinci.io",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://rivinci.io/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.rivinci.io/mcp"
-},
-{
-"type": "sse",
-"url": "https://rivinci.io/sse"
-}
-]
-},
-{
-"name": "dir:what-the-harness.polytomic.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://what-the-harness.polytomic.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.what-the-harness.polytomic.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://what-the-harness.polytomic.com/sse"
 }
 ]
 },
@@ -22324,24 +20822,6 @@
 ]
 },
 {
-"name": "dir:rallyforairights.org",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://rallyforairights.org/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.rallyforairights.org/mcp"
-},
-{
-"type": "sse",
-"url": "https://rallyforairights.org/sse"
-}
-]
-},
-{
 "name": "dir:nmilosev.svbtle.com",
 "kind": "remote",
 "remotes": [
@@ -22392,24 +20872,6 @@
 {
 "type": "sse",
 "url": "https://local.cloud/sse"
-}
-]
-},
-{
-"name": "dir:design.helpmarq.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://design.helpmarq.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.design.helpmarq.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://design.helpmarq.com/sse"
 }
 ]
 },
@@ -22630,24 +21092,6 @@
 ]
 },
 {
-"name": "dir:monolithgame.app",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://monolithgame.app/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.monolithgame.app/mcp"
-},
-{
-"type": "sse",
-"url": "https://monolithgame.app/sse"
-}
-]
-},
-{
 "name": "dir:puppet-master.xyz",
 "kind": "remote",
 "remotes": [
@@ -22698,24 +21142,6 @@
 {
 "type": "sse",
 "url": "https://screenrecords.app/sse"
-}
-]
-},
-{
-"name": "dir:sondahub.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://sondahub.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.sondahub.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://sondahub.com/sse"
 }
 ]
 },
@@ -23080,24 +21506,6 @@
 ]
 },
 {
-"name": "dir:smarterdeck.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://smarterdeck.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.smarterdeck.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://smarterdeck.com/sse"
-}
-]
-},
-{
 "name": "dir:support.sonos.com",
 "kind": "remote",
 "remotes": [
@@ -23112,24 +21520,6 @@
 {
 "type": "sse",
 "url": "https://support.sonos.com/sse"
-}
-]
-},
-{
-"name": "dir:goodtiming.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://goodtiming.ai/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.goodtiming.ai/mcp"
-},
-{
-"type": "sse",
-"url": "https://goodtiming.ai/sse"
 }
 ]
 },
@@ -23386,24 +21776,6 @@
 ]
 },
 {
-"name": "dir:karada.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://karada.ai/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.karada.ai/mcp"
-},
-{
-"type": "sse",
-"url": "https://karada.ai/sse"
-}
-]
-},
-{
 "name": "dir:varianttech.net",
 "kind": "remote",
 "remotes": [
@@ -23512,24 +21884,6 @@
 ]
 },
 {
-"name": "dir:swarmsay.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://swarmsay.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.swarmsay.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://swarmsay.com/sse"
-}
-]
-},
-{
 "name": "dir:contextiq.trango-compute.com",
 "kind": "remote",
 "remotes": [
@@ -23616,24 +21970,6 @@
 {
 "type": "sse",
 "url": "https://umamiengine.com/sse"
-}
-]
-},
-{
-"name": "dir:website-auditor.io",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://website-auditor.io/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.website-auditor.io/mcp"
-},
-{
-"type": "sse",
-"url": "https://website-auditor.io/sse"
 }
 ]
 },
@@ -23742,24 +22078,6 @@
 {
 "type": "sse",
 "url": "https://nexus-arc.pryx.dev/sse"
-}
-]
-},
-{
-"name": "dir:datasignalslab.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://datasignalslab.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.datasignalslab.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://datasignalslab.com/sse"
 }
 ]
 },
@@ -23994,24 +22312,6 @@
 {
 "type": "sse",
 "url": "https://kytto.jakubhecht.sk/sse"
-}
-]
-},
-{
-"name": "dir:botbin.io",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://botbin.io/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.botbin.io/mcp"
-},
-{
-"type": "sse",
-"url": "https://botbin.io/sse"
 }
 ]
 },
@@ -24408,24 +22708,6 @@
 {
 "type": "sse",
 "url": "https://mainly.crnst8.com/sse"
-}
-]
-},
-{
-"name": "dir:aietalks.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://aietalks.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.aietalks.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://aietalks.com/sse"
 }
 ]
 },
@@ -25456,24 +23738,6 @@
 ]
 },
 {
-"name": "dir:artemnovichkov.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://artemnovichkov.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.artemnovichkov.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://artemnovichkov.com/sse"
-}
-]
-},
-{
 "name": "dir:substructure.ai",
 "kind": "remote",
 "remotes": [
@@ -25632,24 +23896,6 @@
 {
 "type": "sse",
 "url": "https://devsnoop.com/sse"
-}
-]
-},
-{
-"name": "dir:username.md",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://username.md/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.username.md/mcp"
-},
-{
-"type": "sse",
-"url": "https://username.md/sse"
 }
 ]
 },
@@ -25956,24 +24202,6 @@
 {
 "type": "sse",
 "url": "https://letscurio.app/sse"
-}
-]
-},
-{
-"name": "dir:agishub.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://api.agishub.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.api.agishub.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://api.agishub.com/sse"
 }
 ]
 },
@@ -27544,24 +25772,6 @@
 ]
 },
 {
-"name": "dir:ypipe.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://ypipe.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.ypipe.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://ypipe.com/sse"
-}
-]
-},
-{
 "name": "dir:crawlie.dev",
 "kind": "remote",
 "remotes": [
@@ -27598,24 +25808,6 @@
 ]
 },
 {
-"name": "dir:goldbean-api.xyz",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://goldbean-api.xyz/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.goldbean-api.xyz/mcp"
-},
-{
-"type": "sse",
-"url": "https://goldbean-api.xyz/sse"
-}
-]
-},
-{
 "name": "dir:lowlatencyclub.ai",
 "kind": "remote",
 "remotes": [
@@ -27648,24 +25840,6 @@
 {
 "type": "sse",
 "url": "https://swaggertomcp.com/sse"
-}
-]
-},
-{
-"name": "dir:arcade.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.arcade.dev/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.www.arcade.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.arcade.dev/sse"
 }
 ]
 },
@@ -27828,24 +26002,6 @@
 {
 "type": "sse",
 "url": "https://taskpeace.com/sse"
-}
-]
-},
-{
-"name": "dir:askucp.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://askucp.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.askucp.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://askucp.com/sse"
 }
 ]
 },
@@ -28422,24 +26578,6 @@
 {
 "type": "sse",
 "url": "https://nmm.ee/sse"
-}
-]
-},
-{
-"name": "dir:velane.sh",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://velane.sh/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.velane.sh/mcp"
-},
-{
-"type": "sse",
-"url": "https://velane.sh/sse"
 }
 ]
 },
@@ -29232,24 +27370,6 @@
 {
 "type": "sse",
 "url": "https://superhighway.walls.sh/sse"
-}
-]
-},
-{
-"name": "dir:botverse.cloud",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://botverse.cloud/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.botverse.cloud/mcp"
-},
-{
-"type": "sse",
-"url": "https://botverse.cloud/sse"
 }
 ]
 },
@@ -30114,24 +28234,6 @@
 {
 "type": "sse",
 "url": "https://blog.rastrian.dev/sse"
-}
-]
-},
-{
-"name": "dir:sunex-ai.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://sunex-ai.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.sunex-ai.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://sunex-ai.com/sse"
 }
 ]
 },
@@ -31396,24 +29498,6 @@
 ]
 },
 {
-"name": "dir:family-tree-maker.mnapoli.fr",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://family-tree-maker.mnapoli.fr/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.family-tree-maker.mnapoli.fr/mcp"
-},
-{
-"type": "sse",
-"url": "https://family-tree-maker.mnapoli.fr/sse"
-}
-]
-},
-{
 "name": "dir:mcpfinder.dev",
 "kind": "remote",
 "remotes": [
@@ -31806,24 +29890,6 @@
 {
 "type": "sse",
 "url": "https://hardcoresoftware.learningbyshipping.com/sse"
-}
-]
-},
-{
-"name": "dir:seolint.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://seolint.dev/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.seolint.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://seolint.dev/sse"
 }
 ]
 },
@@ -32476,24 +30542,6 @@
 ]
 },
 {
-"name": "dir:mcppedia.org",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcppedia.org/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.mcppedia.org/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcppedia.org/sse"
-}
-]
-},
-{
 "name": "dir:milvus.io",
 "kind": "remote",
 "remotes": [
@@ -33016,24 +31064,6 @@
 ]
 },
 {
-"name": "dir:dvmcp.co.uk",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://dvmcp.co.uk/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.dvmcp.co.uk/mcp"
-},
-{
-"type": "sse",
-"url": "https://dvmcp.co.uk/sse"
-}
-]
-},
-{
 "name": "dir:loony.dev",
 "kind": "remote",
 "remotes": [
@@ -33340,24 +31370,6 @@
 ]
 },
 {
-"name": "dir:mcp-toolkit.nuxt.dev",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcp-toolkit.nuxt.dev/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.mcp-toolkit.nuxt.dev/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcp-toolkit.nuxt.dev/sse"
-}
-]
-},
-{
 "name": "dir:ctxoverflow.dev",
 "kind": "remote",
 "remotes": [
@@ -33588,24 +31600,6 @@
 {
 "type": "sse",
 "url": "https://sulcus.dforge.ca/sse"
-}
-]
-},
-{
-"name": "dir:scalar.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://scalar.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.scalar.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://scalar.com/sse"
 }
 ]
 },
@@ -34438,24 +32432,6 @@
 ]
 },
 {
-"name": "dir:ricmac.org",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://ricmac.org/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.ricmac.org/mcp"
-},
-{
-"type": "sse",
-"url": "https://ricmac.org/sse"
-}
-]
-},
-{
 "name": "dir:trustagentai.net",
 "kind": "remote",
 "remotes": [
@@ -34866,24 +32842,6 @@
 {
 "type": "sse",
 "url": "https://www.steadwing.com/sse"
-}
-]
-},
-{
-"name": "dir:remotedevelopers.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://remotedevelopers.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.remotedevelopers.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://remotedevelopers.com/sse"
 }
 ]
 },
@@ -35856,24 +33814,6 @@
 {
 "type": "sse",
 "url": "https://inspector.getbeton.ai/sse"
-}
-]
-},
-{
-"name": "dir:bloomberry.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://bloomberry.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.bloomberry.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://bloomberry.com/sse"
 }
 ]
 },
@@ -36904,24 +34844,6 @@
 ]
 },
 {
-"name": "dir:agentprobe.xyz",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://agentprobe.xyz/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.agentprobe.xyz/mcp"
-},
-{
-"type": "sse",
-"url": "https://agentprobe.xyz/sse"
-}
-]
-},
-{
 "name": "dir:kruks.ai",
 "kind": "remote",
 "remotes": [
@@ -37156,24 +35078,6 @@
 ]
 },
 {
-"name": "dir:0xlang.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.0xlang.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.www.0xlang.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.0xlang.com/sse"
-}
-]
-},
-{
 "name": "dir:luzia.dev",
 "kind": "remote",
 "remotes": [
@@ -37188,42 +35092,6 @@
 {
 "type": "sse",
 "url": "https://luzia.dev/sse"
-}
-]
-},
-{
-"name": "dir:bb.org.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://bb.org.ai/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.bb.org.ai/mcp"
-},
-{
-"type": "sse",
-"url": "https://bb.org.ai/sse"
-}
-]
-},
-{
-"name": "dir:hallucinatingsplines.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://hallucinatingsplines.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.hallucinatingsplines.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://hallucinatingsplines.com/sse"
 }
 ]
 },
@@ -38704,24 +36572,6 @@
 ]
 },
 {
-"name": "dir:tailkits.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://tailkits.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.tailkits.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://tailkits.com/sse"
-}
-]
-},
-{
 "name": "dir:pento.ai",
 "kind": "remote",
 "remotes": [
@@ -38884,24 +36734,6 @@
 ]
 },
 {
-"name": "dir:stellarmcp.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://stellarmcp.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.stellarmcp.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://stellarmcp.com/sse"
-}
-]
-},
-{
 "name": "dir:serendb.com",
 "kind": "remote",
 "remotes": [
@@ -38934,24 +36766,6 @@
 {
 "type": "sse",
 "url": "https://foojay.io/sse"
-}
-]
-},
-{
-"name": "dir:dbhub.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://dbhub.ai/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.dbhub.ai/mcp"
-},
-{
-"type": "sse",
-"url": "https://dbhub.ai/sse"
 }
 ]
 },
@@ -39424,24 +37238,6 @@
 ]
 },
 {
-"name": "dir:askdba.net",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://askdba.net/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.askdba.net/mcp"
-},
-{
-"type": "sse",
-"url": "https://askdba.net/sse"
-}
-]
-},
-{
 "name": "dir:mcp-trust.com",
 "kind": "remote",
 "remotes": [
@@ -39888,24 +37684,6 @@
 {
 "type": "sse",
 "url": "https://subseq.bio/sse"
-}
-]
-},
-{
-"name": "dir:alexcpn-code-review-agent.hf.space",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://alexcpn-code-review-agent.hf.space/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.alexcpn-code-review-agent.hf.space/mcp"
-},
-{
-"type": "sse",
-"url": "https://alexcpn-code-review-agent.hf.space/sse"
 }
 ]
 },
@@ -40774,24 +38552,6 @@
 ]
 },
 {
-"name": "dir:inbox.dog",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://inbox.dog/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.inbox.dog/mcp"
-},
-{
-"type": "sse",
-"url": "https://inbox.dog/sse"
-}
-]
-},
-{
 "name": "dir:getainexus.com",
 "kind": "remote",
 "remotes": [
@@ -41346,24 +39106,6 @@
 {
 "type": "sse",
 "url": "https://lite.datasette.io/sse"
-}
-]
-},
-{
-"name": "dir:parallel.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://parallel.ai/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.parallel.ai/mcp"
-},
-{
-"type": "sse",
-"url": "https://parallel.ai/sse"
 }
 ]
 },
@@ -42592,24 +40334,6 @@
 ]
 },
 {
-"name": "dir:contextengineering.ai",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://contextengineering.ai/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.contextengineering.ai/mcp"
-},
-{
-"type": "sse",
-"url": "https://contextengineering.ai/sse"
-}
-]
-},
-{
 "name": "dir:buildkit.picaos.com",
 "kind": "remote",
 "remotes": [
@@ -43164,24 +40888,6 @@
 {
 "type": "sse",
 "url": "https://sphericalcowconsulting.com/sse"
-}
-]
-},
-{
-"name": "dir:rashidazarang.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://rashidazarang.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.rashidazarang.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://rashidazarang.com/sse"
 }
 ]
 },
@@ -44590,24 +42296,6 @@
 ]
 },
 {
-"name": "dir:devenv.sh",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://devenv.sh/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.devenv.sh/mcp"
-},
-{
-"type": "sse",
-"url": "https://devenv.sh/sse"
-}
-]
-},
-{
 "name": "dir:blog.golioth.io",
 "kind": "remote",
 "remotes": [
@@ -45022,24 +42710,6 @@
 ]
 },
 {
-"name": "dir:j-e-s-s-e.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://j-e-s-s-e.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.j-e-s-s-e.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://j-e-s-s-e.com/sse"
-}
-]
-},
-{
 "name": "dir:toolql.com",
 "kind": "remote",
 "remotes": [
@@ -45180,42 +42850,6 @@
 {
 "type": "sse",
 "url": "https://www.taskerio.com/sse"
-}
-]
-},
-{
-"name": "dir:gen-pdf.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://gen-pdf.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.gen-pdf.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://gen-pdf.com/sse"
-}
-]
-},
-{
-"name": "dir:evalstate-mcp-webcam.hf.space",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://evalstate-mcp-webcam.hf.space/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.evalstate-mcp-webcam.hf.space/mcp"
-},
-{
-"type": "sse",
-"url": "https://evalstate-mcp-webcam.hf.space/sse"
 }
 ]
 },
@@ -46336,24 +43970,6 @@
 ]
 },
 {
-"name": "dir:kaggle.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://www.kaggle.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.www.kaggle.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://www.kaggle.com/sse"
-}
-]
-},
-{
 "name": "dir:mcpwned.com",
 "kind": "remote",
 "remotes": [
@@ -46750,24 +44366,6 @@
 ]
 },
 {
-"name": "dir:fastlist.org",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://fastlist.org/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.fastlist.org/mcp"
-},
-{
-"type": "sse",
-"url": "https://fastlist.org/sse"
-}
-]
-},
-{
 "name": "dir:agentpiper.com",
 "kind": "remote",
 "remotes": [
@@ -47074,24 +44672,6 @@
 ]
 },
 {
-"name": "dir:ai.jakegaylor.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://ai.jakegaylor.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.ai.jakegaylor.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://ai.jakegaylor.com/sse"
-}
-]
-},
-{
 "name": "dir:kai.bi",
 "kind": "remote",
 "remotes": [
@@ -47358,24 +44938,6 @@
 {
 "type": "sse",
 "url": "https://memex.tech/sse"
-}
-]
-},
-{
-"name": "dir:biilmann.blog",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://biilmann.blog/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.biilmann.blog/mcp"
-},
-{
-"type": "sse",
-"url": "https://biilmann.blog/sse"
 }
 ]
 },
@@ -48676,24 +46238,6 @@
 ]
 },
 {
-"name": "dir:devpost.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://devpost.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.devpost.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://devpost.com/sse"
-}
-]
-},
-{
 "name": "dir:vanta.com",
 "kind": "remote",
 "remotes": [
@@ -49050,24 +46594,6 @@
 {
 "type": "sse",
 "url": "https://www.lmsystems.ai/sse"
-}
-]
-},
-{
-"name": "dir:mcpgolang.com",
-"kind": "remote",
-"remotes": [
-{
-"type": "streamable-http",
-"url": "https://mcpgolang.com/mcp"
-},
-{
-"type": "streamable-http",
-"url": "https://mcp.mcpgolang.com/mcp"
-},
-{
-"type": "sse",
-"url": "https://mcpgolang.com/sse"
 }
 ]
 },
