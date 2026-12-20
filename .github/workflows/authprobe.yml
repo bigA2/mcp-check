@@ -2,8 +2,10 @@ name: authprobe
 # 20 Dec 2026: how a user connects to each sign-in MCP server (OAuth self-registration / own app / API key). No sign-in, no keys.
 on:
   workflow_dispatch:
-    inputs: { limit: { description: 'smoke test: only the first N rows', default: '' } }
-env: { LIMIT: '${{ inputs.limit }}', LIST: authprobe_list.json }
+    inputs:
+      limit: { description: 'smoke test: only the first N rows', default: '' }
+      list: { description: 'list file', default: 'authprobe_list.json' }
+env: { LIMIT: '${{ inputs.limit }}', LIST: '${{ inputs.list }}' }
 permissions: {}
 jobs:
   probe:
